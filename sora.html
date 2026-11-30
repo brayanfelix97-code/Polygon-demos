@@ -1,812 +1,1145 @@
 <!doctype html>
+<!--
+DIRECTION CONTRACT · SŌRA そら (Impeccable New-Work)
+THESIS: Full-bleed Japanese Neo-Pop seasonal drink drop posters on pure gallery white and electric cobalt blue, paired with an instant Quick-Order Drawer for both cold-bar café pickup and shipped Uji matcha kits. Refuses the Atelier skincare cadence (no announcement ribbon, no full-bleed model hero, no 3-col bento, no 4-col generic card grid).
+OWN-WORLD: Pure Gallery White (#ffffff) + committed 40% Electric Yves Klein Cobalt (#1245b8) surfaces, vibrant Matcha (#5eb822), Berry Pink (#f4a4be), and Mango (#f7a616). Type: Unbounded (300/800 contrast) + Noto Sans JP hiragana drink stamps + Archivo counter UI. Drinks-only photography; zero human models.
+STORY: Visitor lands on a 50/50 split drop poster stage, taps 3 seasonal drink drops live, browses oversized campaign posters, explores the solid-cobalt Japanese Counter Menu Board with live drink preview, and adds pickup cups or Subscribe-15% matcha tins in one tap.
+FIRST VIEWPORT: Minimal sticky pill header (SŌRA そら, bare nav, Pickup/Ship toggle, Cobalt ORDER button) over a 50/50 split stage: left gallery-white poster headline + 3-drop switcher + primary Order CTA; right solid electric cobalt showcase holding the active seasonal drink poster and layer pills.
+FORM: Japanese Pop-Café Poster Lookbook & Counter Menu Board (brief-pinned over degraded seed d175f051, index 4). Note: Image-gen API is currently on quota cooldown, so original unbranded drink photos stand in cleanly until clear plastic U-cup renders are swapped in via Shopify image pickers.
+-->
 <html lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>SŌRA 2.0 — Tropical Matcha Latte, Iced Coffee &amp; Café Shopify Theme</title>
+    <title>SŌRA そら · Iced Matcha, Coffee Frappé &amp; Tropical Drinks Bar</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Caveat:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Noto+Sans+JP:wght@500;700&family=Unbounded:wght@300;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/sora-theme.css">
-    <style>
-      .demo-bar {
-        position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%); z-index: 9400;
-        display: flex; align-items: center; flex-wrap: nowrap; gap: 7px;
-        padding: 8px 14px; border-radius: 999px;
-        background: rgba(12, 44, 74, 0.94); color: #f6fbfe;
-        backdrop-filter: blur(12px); box-shadow: 0 18px 42px rgba(0,0,0,0.32);
-        font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase;
-        max-width: calc(100vw - 24px); overflow-x: auto; scrollbar-width: none;
-      }
-      .demo-bar::-webkit-scrollbar { display: none; }
-      .demo-btn {
-        display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px; border-radius: 999px;
-        border: 1px solid rgba(255,255,255,0.24); background: rgba(255,255,255,0.09); color: #fff;
-        font-size: 0.68rem; font-weight: 700; cursor: pointer; white-space: nowrap; flex-shrink: 0;
-      }
-      .demo-btn.is-active { background: #fff; color: #0c2c4a; }
-      .demo-dot { width: 9px; height: 9px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.5); }
-      .demo-sep { width: 1px; height: 18px; background: rgba(255,255,255,0.22); flex-shrink: 0; }
-      @media (max-width: 760px) {
-        .demo-bar { left: 10px; right: 10px; bottom: 10px; transform: none; width: auto; border-radius: 14px; padding: 7px 10px; }
-        .demo-bar > span { display: none; }
-      }
-    </style>
   </head>
 
   <body>
-    <div class="s-announce">FREE COASTAL SHIPPING OVER $55 · SUBSCRIBE &amp; SAVE 15% ON MATCHA &amp; COLD-BAR KITS · FIRST-HARVEST UJI</div>
+    <div class="k-scroll-bar" id="KScrollBar" aria-hidden="true"></div>
+    <!-- MINIMAL FLOATING NAV RAIL -->
+    <header class="k-nav-bar">
+      <div class="k-wrap k-nav-bar__inner">
+        <div style="display:flex;align-items:center;gap:12px;">
+          <button type="button" class="k-burger" data-kmob-open aria-label="Open menu">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+          <a href="#top" class="k-brand">SŌRA <span>そら</span></a>
+        </div>
 
-    <header class="s-header">
-      <div class="s-container s-header__inner">
-        <button type="button" class="s-menu-btn" data-smenu-open aria-label="Open menu">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-        </button>
-        <nav class="s-nav">
-          <a href="#menu">Cold Bar</a>
-          <a href="#subscribe">Subscribe</a>
-          <a href="#guides">Pour Guides</a>
-          <a href="#club">Coastal Club</a>
-          <a href="#cafes">Cafés</a>
+        <nav class="k-links" aria-label="Primary navigation">
+          <a href="sora-menu.html">Full Menu</a>
+          <a href="#drops">Seasonal Drops</a>
+          <a href="#coldbar">Cold Bar</a>
+          <a href="#club-discount">Get 15% Off</a>
+          <a href="#bars">Pickup Bars</a>
         </nav>
-        <a href="#top" class="s-logo">SŌRA<span class="s-logo__leaf" aria-hidden="true"></span></a>
-        <div class="s-header__right">
-          <button type="button" class="s-bag-btn" data-sbag-open>
-            Bag <span class="s-bag-count" data-sbag-count>0</span>
+
+        <div class="k-nav-actions">
+          <a href="#club-discount" class="k-disc-pill">Get 15% Off</a>
+          <div class="k-mode-pill" role="group" aria-label="Fulfillment mode">
+            <button type="button" class="k-mode-btn is-active" data-kmode="pickup">Pickup · 6m</button>
+            <button type="button" class="k-mode-btn" data-kmode="ship">Ship Kits</button>
+          </div>
+          <button type="button" class="k-order-btn" data-kbag-open>
+            Order <span class="k-order-count" data-kbag-count>0</span>
           </button>
         </div>
       </div>
     </header>
 
-    <!-- MOBILE NAVIGATION DRAWER -->
-    <div class="s-mobnav" id="SMobNav" aria-hidden="true">
-      <div class="s-mobnav__bg" data-smenu-close></div>
-      <aside class="s-mobnav__panel" role="dialog" aria-modal="true" aria-label="Navigation menu">
-        <div class="s-mobnav__head">
-          <span class="s-logo" style="font-size:1.38rem;">SŌRA<span class="s-logo__leaf"></span></span>
-          <button type="button" data-smenu-close style="background:none;border:none;font-size:1.25rem;cursor:pointer;" aria-label="Close menu">✕</button>
+    <!-- MOBILE MENU DRAWER -->
+    <div class="k-mobnav" id="KMobNav" aria-hidden="true">
+      <div class="k-mobnav__bg" data-kmob-close></div>
+      <aside class="k-mobnav__panel" role="dialog" aria-modal="true" aria-label="Menu">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <span class="k-brand" style="color:#ffffff;">SŌRA <span style="color:rgba(255,255,255,0.8);">そら</span></span>
+          <button type="button" data-kmob-close style="background:none;border:none;color:#ffffff;cursor:pointer;" aria-label="Close">✕</button>
         </div>
-        <nav class="s-mobnav__links">
-          <a href="#menu" data-smenu-close>Cold Bar Bestsellers</a>
-          <a href="sora-product.html?item=mango">Mango Coco Matcha Kit</a>
-          <a href="sora-product.html?item=strawberry">Strawberry Cloud Matcha</a>
-          <a href="sora-product.html?item=frappe">Iced Caramel Coco Frappé</a>
-          <a href="sora-product.html?item=tin">Uji First-Harvest Tin</a>
-          <a href="#guides" data-smenu-close>Pour &amp; Whisk Guides</a>
-          <a href="#cafes" data-smenu-close>Coastal Café Bars</a>
+        <nav class="k-mobnav__links">
+          <a href="sora-menu.html">Entire Menu (12 Items)</a>
+          <a href="#drops" data-kmob-close>Seasonal Drops</a>
+          <a href="#coldbar" data-kmob-close>Cold Bar Board</a>
+          <a href="#pantry" data-kmob-close>At-Home Matcha Kits</a>
+          <a href="#club-discount" data-kmob-close>Join Club · Get 15% Off</a>
+          <a href="#bars" data-kmob-close>Pickup Bars</a>
         </nav>
-        <div class="s-mobnav__foot">
-          <a href="#subscribe" data-smenu-close class="s-btn s-btn--primary s-btn--full" style="min-height:44px;">Subscribe &amp; Save 15%</a>
-          <span style="font-size:0.72rem;color:var(--s-muted);text-align:center;">Free Shipping Over $55 · Fresh Harvest Guarantee</span>
-        </div>
       </aside>
     </div>
 
     <main id="top">
-      <!-- COASTAL TROPICAL MATCHA & COLD DRINKS HERO -->
-      <section class="s-hero">
-        <div class="s-hero__media">
-          <img id="SHeroImg" src="sora-demo-images/happy-model.jpg" alt="Smiling model enjoying iced matcha latte and tropical drink by the ocean">
-          <div class="s-hero__scrim"></div>
-        </div>
-        <div class="s-container s-hero__inner">
-          <div class="s-hero__content">
-            <span class="s-hero__pill"><strong>NEW DROP</strong> Coastal Matcha &amp; Tropical Cold Pours</span>
-            <h1 class="s-hero__title">
-              SUNLIT SIPS
-              <span class="s-hero__script">Matcha &amp; Tropical Pours</span>
+      <!-- FIRST VIEWPORT: 50/50 GALLERY WHITE × ELECTRIC COBALT POP POSTER STAGE -->
+      <section class="k-stage">
+        <div class="k-stage__left">
+          <div class="k-stage__meta">
+            <span class="k-jp">うじ抹茶 · コールドバー 2026</span>
+            <span id="KStageTemp">ICED · 16OZ TO-GO CUP</span>
+          </div>
+
+          <div class="k-stage__copy">
+            <h1 class="k-stage__title">
+              ICED MATCHA
+              <span class="k-thin" id="KStageSubhead">MANGO COCO DROP</span>
             </h1>
-            <p class="s-hero__sub">
-              Vibrant Uji ceremonial matcha lattes, creamy coconut coffee frappés, and real-fruit tropical pours — whisked cold, delivered fresh.
+            <p class="k-stage__desc" id="KStageDesc">
+              Electric first-harvest Uji matcha layered over ripe Alphonso mango puree, cold coconut milk, and thick whipped coco cloud foam. Served ice-cold in our signature to-go cup.
             </p>
-            <div class="s-hero__actions">
-              <a href="#menu" class="s-btn s-btn--sun">Shop Cold Bar &rarr;</a>
-              <a href="#subscribe" class="s-btn s-btn--glass">Subscribe &amp; Save 15%</a>
-            </div>
-            <div class="s-hero__rating">
-              <span>★★★★★</span> 4.9 · 14,200+ happy coastal sips
+            <div class="k-stage__cta-row">
+              <button type="button" class="k-btn k-btn--cobalt" id="KStageOrderBtn">Order This Drop · $7.50</button>
+              <a href="sora-menu.html" class="k-btn k-btn--outline">Full Cold Bar Menu</a>
             </div>
           </div>
 
-          <div class="s-hero__float">
-            <div class="s-callout-row">
-              <span class="s-callout">Uji Cloud Matcha ⤵</span>
+          <!-- 3-DROP LIVE SWITCHER -->
+          <div class="k-drops-nav" role="tablist" aria-label="Featured seasonal drinks">
+            <button type="button" class="k-drop-tab is-active" data-kdrop="mango" role="tab" aria-selected="true">
+              <small>マンゴー</small>
+              <strong>Mango Coco Matcha</strong>
+              <span>$7.50 · Iced 16oz</span>
+            </button>
+            <button type="button" class="k-drop-tab" data-kdrop="berry" role="tab" aria-selected="false">
+              <small>いちご</small>
+              <strong>Berry Cloud Matcha</strong>
+              <span>$7.75 · Iced 16oz</span>
+            </button>
+            <button type="button" class="k-drop-tab" data-kdrop="frappe" role="tab" aria-selected="false">
+              <small>フラッペ</small>
+              <strong>Caramel Coco Frappé</strong>
+              <span>$7.25 · Blended 16oz</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="k-stage__right">
+          <div class="k-stage__motif" aria-hidden="true"></div>
+          <div class="k-poster-frame">
+            <img id="KStageImg" data-kscroll="hero" src="sora-demo-images/mango-matcha.jpg" alt="Mango Coco Matcha iced layered drink">
+            <span class="k-poster-frame__stamp" id="KStageStamp">SEASONAL DROP 01</span>
+            <span class="k-poster-frame__jp" id="KStageJp">マンゴー抹茶</span>
+          </div>
+          <div class="k-poster-caption">
+            <div>
+              <strong id="KStageCapTitle">Mango Coco Matcha</strong>
+              <span id="KStageCapSub">Uji Ceremonial · Plant-Based</span>
             </div>
-            <div class="s-hcard">
-              <div class="s-hcard__top">
-                <img src="sora-demo-images/mango-matcha.jpg" alt="Mango Coco Matcha Kit">
+            <div class="k-layer-pills" id="KStageLayers">
+              <span class="k-layer-pill">Coco Foam</span>
+              <span class="k-layer-pill">Uji Matcha</span>
+              <span class="k-layer-pill">Mango Puree</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: FULL-BLEED SEASONAL DROP POSTER WALL (GALLERY WHITE) -->
+      <section id="drops" class="k-drops-section k-ambient">
+        <!-- 3D Faceted Ice Cube -->
+        <span class="k-float-orb k-float-ice" data-icon-kind="ice" data-kparallax="-0.18" style="right:24px;top:64px;" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none">
+            <path d="M32 6L54 18V46L32 58L10 46V18L32 6Z" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+            <path d="M32 6V32M32 32L54 18M32 32L10 18M32 32V58" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.72"/>
+            <path d="M18 22L28 27.5" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-opacity="0.85"/>
+            <path d="M39 36L47 31.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.5"/>
+          </svg>
+        </span>
+        <!-- Iced To-Go Coffee Cup -->
+        <span class="k-float-orb k-float-cup" data-icon-kind="coffee" data-kparallax="0.16" style="left:20px;bottom:84px;" aria-hidden="true">
+          <svg viewBox="0 0 64 78" fill="none">
+            <path d="M38 4L34 22" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+            <ellipse cx="32" cy="22" rx="20" ry="5.5" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="2.2"/>
+            <path d="M13 23L16 58C16.8 66 23.5 72 32 72C40.5 72 47.2 66 48 58L51 23" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+            <path d="M16 44C23 41 28 48 34 45C40 42 44 46 49 44" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <rect x="22" y="30" width="9" height="9" rx="2" transform="rotate(-12 22 30)" fill="currentColor" fill-opacity="0.22" stroke="currentColor" stroke-width="1.6"/>
+            <rect x="35" y="32" width="8" height="8" rx="2" transform="rotate(14 35 32)" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1.6"/>
+          </svg>
+        </span>
+        <!-- Matcha Tea Leaf -->
+        <span class="k-float-orb k-float-leaf" data-icon-kind="matcha" data-kparallax="0.14" style="left:22px;top:48px;" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none">
+            <path d="M12 52C12 26 28 12 52 12C52 36 38 52 12 52Z" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+            <path d="M12 52L42 22M26 38L24 27M34 30L43 32" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <div class="k-wrap">
+          <!-- FEATURE POSTER: GIANT COBALT HEART + BERRY CLOUD DROP -->
+          <article class="k-poster-feature" data-kreveal>
+            <div class="k-poster-feature__copy">
+              <span class="k-jp-badge">いちご · LIMITED DROP</span>
+              <h2 class="k-thin-head">
+                BERRY CLOUD
+                <strong>MATCHA &amp; LATTE</strong>
+              </h2>
+              <p class="k-copy">
+                Crushed ruby strawberry puree, chilled oat-coconut milk over pebble ice, electric Kyoto matcha, and whipped berry cloud foam topped with coconut flakes.
+              </p>
+              <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:8px;">
+                <button type="button" class="k-btn k-btn--cobalt" data-kadd="Berry Cloud Matcha" data-kvar="16oz Iced · Regular Ice · Oat Milk" data-kprice="775" data-kimg="sora-demo-images/strawberry-matcha.jpg">Order Berry Cloud · $7.75</button>
+                <a href="sora-product.html?item=berry" class="k-btn k-btn--outline">Customize Cup</a>
+              </div>
+            </div>
+
+            <div class="k-poster-feature__visual">
+              <svg class="k-heart-bg" data-kscroll="heart" viewBox="0 0 200 180" fill="none" aria-hidden="true">
+                <path d="M100 168C96 164 14 114 14 58C14 27 38 6 66 6C83 6 95 16 100 28C105 16 117 6 134 6C162 6 186 27 186 58C186 114 104 164 100 168Z" fill="var(--k-cobalt)"/>
+              </svg>
+              <div class="k-poster-feature__img" data-kscroll="lift">
+                <img src="sora-demo-images/strawberry-matcha.jpg" alt="Layered Strawberry Cloud Matcha iced drink">
+              </div>
+            </div>
+          </article>
+
+          <!-- 2-UP BOLD POSTER DIPTYCH -->
+          <div class="k-diptych">
+            <article class="k-poster-card k-poster-card--cobalt" data-kreveal style="--kstagger:0ms;">
+              <div class="k-poster-card__top">
                 <div>
-                  <small>Most Loved</small>
-                  <strong>Mango Coco Matcha</strong>
-                  <span>$38.00 · 15 Pours</span>
+                  <span class="k-jp" style="color:var(--k-matcha);">抹茶スプラッシュ</span>
+                  <h3 class="k-poster-card__title">PURE UJI<br>SPLASH</h3>
                 </div>
+                <span class="k-price-lg">$6.75</span>
               </div>
-              <button type="button" class="s-hcard__btn" data-sadd="Mango Coco Matcha Kit" data-svar="15-Pour Tropical Kit" data-sprice="3800" data-simg="sora-demo-images/mango-matcha.jpg">Add to Bag</button>
+              <div class="k-poster-card__photo">
+                <img data-kscroll="zoom" src="sora-demo-images/hero-spill.jpg" alt="Vibrant ceremonial matcha splash" style="object-position:82% 52%;">
+              </div>
+              <div class="k-poster-card__foot">
+                <span class="k-copy k-copy--inv">Stone-milled first harvest · Zero bitterness</span>
+                <button type="button" class="k-btn k-btn--white" style="min-height:42px;padding:0 18px;" data-kadd="Pure Uji Matcha Cloud" data-kvar="16oz Iced · Oat Milk" data-kprice="675" data-kimg="sora-demo-images/iced-matcha.jpg">+ Order</button>
+              </div>
+            </article>
+
+            <article class="k-poster-card k-poster-card--ice" data-kreveal style="--kstagger:130ms;">
+              <div class="k-poster-card__top">
+                <div>
+                  <span class="k-jp" style="color:var(--k-cobalt);">ココナッツフラッペ</span>
+                  <h3 class="k-poster-card__title" style="color:var(--k-cobalt);">CARAMEL COCO<br>FRAPPÉ</h3>
+                </div>
+                <span class="k-price-lg" style="color:var(--k-cobalt);">$7.25</span>
+              </div>
+              <div class="k-poster-card__photo">
+                <img data-kscroll="zoom" src="sora-demo-images/iced-frappe.jpg" alt="Caramel Coconut Iced Coffee Frappé">
+              </div>
+              <div class="k-poster-card__foot">
+                <span class="k-copy">Double espresso · Salted caramel · Cold foam</span>
+                <button type="button" class="k-btn k-btn--cobalt" style="min-height:42px;padding:0 18px;" data-kadd="Caramel Coco Frappé" data-kvar="16oz Blended · Cold Foam" data-kprice="725" data-kimg="sora-demo-images/iced-frappe.jpg">+ Order</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: FULL-BLEED ELECTRIC COBALT JAPANESE COUNTER MENU BOARD -->
+      <section id="coldbar" class="k-menu-band k-ambient">
+        <!-- 3D Faceted Ice Cube (White on Cobalt) -->
+        <span class="k-float-orb k-float-orb--inv k-float-ice" data-icon-kind="ice" data-kparallax="0.16" style="left:20px;bottom:62px;" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none">
+            <path d="M32 6L54 18V46L32 58L10 46V18L32 6Z" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+            <path d="M32 6V32M32 32L54 18M32 32L10 18M32 32V58" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.72"/>
+            <path d="M18 22L28 27.5" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <!-- Bamboo Matcha Whisk (Chasen) -->
+        <span class="k-float-orb k-float-orb--inv k-float-matcha" data-icon-kind="matcha" data-kparallax="-0.15" style="right:22px;top:44px;" aria-hidden="true">
+          <svg viewBox="0 0 64 76" fill="none">
+            <rect x="24" y="6" width="16" height="18" rx="4" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="2.2"/>
+            <path d="M23 24H41" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+            <path d="M24 24C14 36 12 52 16 64C22 68 42 68 48 64C52 52 50 36 40 24" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+            <path d="M28 24C24 40 24 54 25 66M32 24V67M36 24C40 40 40 54 39 66" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <div class="k-wrap">
+          <div class="k-menu-top" data-kreveal>
+            <div>
+              <span class="k-jp" class="k-jp-sub" style="color:var(--k-berry);margin-bottom:8px;">コールドバー · メニュー</span>
+              <h2 class="k-menu-title">COLD BAR BOARD</h2>
+            </div>
+            <div class="k-filters" role="tablist" aria-label="Filter drink categories">
+              <button type="button" class="k-filter is-active" data-kcat="all">All Pours</button>
+              <button type="button" class="k-filter" data-kcat="matcha">Matcha Bar</button>
+              <button type="button" class="k-filter" data-kcat="tropical">Tropical</button>
+              <button type="button" class="k-filter" data-kcat="coffee">Iced &amp; Frappé</button>
             </div>
           </div>
-        </div>
-      </section>
 
-      <!-- MARQUEE -->
-      <div class="s-marquee">
-        <div class="s-marquee__track">
-          <span class="s-marquee__item">FIRST-HARVEST UJI MATCHA</span>
-          <span class="s-marquee__item">✦</span>
-          <span class="s-marquee__item">MANGO &amp; BERRY CLOUD LATTES</span>
-          <span class="s-marquee__item">✦</span>
-          <span class="s-marquee__item">ICED COCO ESPRESSO FRAPPÉS</span>
-          <span class="s-marquee__item">✦</span>
-          <span class="s-marquee__item">SUBSCRIBE &amp; SAVE 15%</span>
-          <span class="s-marquee__item">✦</span>
-          <span class="s-marquee__item">FREE SHIPPING OVER $55</span>
-          <span class="s-marquee__item">✦</span>
-          <span class="s-marquee__item">FIRST-HARVEST UJI MATCHA</span>
-          <span class="s-marquee__item">✦</span>
-          <span class="s-marquee__item">MANGO &amp; BERRY CLOUD LATTES</span>
-          <span class="s-marquee__item">✦</span>
-          <span class="s-marquee__item">ICED COCO ESPRESSO FRAPPÉS</span>
-          <span class="s-marquee__item">✦</span>
-          <span class="s-marquee__item">SUBSCRIBE &amp; SAVE 15%</span>
-        </div>
-      </div>
-
-      <!-- ASYMMETRIC TROPICAL CATEGORY BENTO GRID -->
-      <section class="s-section" style="padding-bottom: 18px; border-bottom: none;">
-        <div class="s-container">
-          <div class="s-bento">
-            <a href="sora-product.html?item=mango" class="s-bento__item" data-reveal style="--stagger:0ms;">
-              <img src="sora-demo-images/mango-matcha.jpg" alt="Mango & Tropical Matcha">
-              <span class="s-bento__label">Tropical Matcha &rarr;</span>
-            </a>
-            <a href="sora-product.html?item=tin" class="s-bento__item" data-reveal style="--stagger:70ms;">
-              <img src="sora-demo-images/hero-spill.jpg" alt="Ceremonial Uji Splash" style="object-position: 80% 52%;">
-              <span class="s-bento__label">Ceremonial Uji Tins</span>
-            </a>
-            <a href="sora-product.html?item=frappe" class="s-bento__item" data-reveal style="--stagger:140ms;">
-              <img src="sora-demo-images/iced-frappe.jpg" alt="Iced & Frappé Coffee">
-              <span class="s-bento__label">Iced &amp; Frappé Coffee</span>
-            </a>
-            <a href="sora-product.html?item=strawberry" class="s-bento__item" data-reveal style="--stagger:210ms;">
-              <img src="sora-demo-images/strawberry-matcha.jpg" alt="Strawberry Cloud Matcha">
-              <span class="s-bento__label">Berry Cloud Lattes &rarr;</span>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <!-- COLD BAR BESTSELLERS WITH VISUAL INTENSITY BARS & FLAVOR PILLS -->
-      <section id="menu" class="s-section">
-        <div class="s-container">
-          <div class="s-head s-head--center" data-reveal>
-            <span class="s-kicker">COLD BAR &amp; PANTRY FAVORITES</span>
-            <h2 class="s-title">Pour Your <span class="s-underline">Happy Hour</span></h2>
-            <p class="s-sub">Ceremonial Kyoto matcha kits, iced coconut lattes, and creamy coastal frappés ready in 60 seconds.</p>
-          </div>
-
-          <div class="s-grid-4">
-            <article class="s-pcard" data-reveal style="--stagger:0ms;">
-              <a href="sora-product.html?item=mango" class="s-pcard__media">
-                <img src="sora-demo-images/mango-matcha.jpg" alt="Mango Coco Matcha Kit">
-                <span class="s-pcard__tag s-pcard__tag--sun">Best Seller</span>
-              </a>
-              <div class="s-pcard__body">
-                <a href="sora-product.html?item=mango" class="s-pcard__title">Mango Coco Matcha</a>
-                <p class="s-pcard__sub">Alphonso mango nectar, whipped coconut cream &amp; Uji matcha.</p>
-                <div class="s-notes">
-                  <span class="s-note">Juicy Mango</span>
-                  <span class="s-note">Coco Foam</span>
-                  <span class="s-note">Uji Leaf</span>
+          <div class="k-board-grid">
+            <div class="k-board-list" id="KBoardList">
+              <div class="k-board-row is-active" data-kitem="mango" data-ktags="all matcha tropical">
+                <img class="k-row-bg" src="sora-demo-images/mango-matcha.jpg" alt="Mango Coco Matcha">
+                <span class="k-row-scrim" aria-hidden="true"></span>
+                <div class="k-row-top">
+                  <div>
+                    <div class="k-board-row__name"><strong>Mango Coco Matcha</strong><small>マンゴー抹茶</small></div>
+                    <p class="k-board-row__notes">Alphonso mango puree · Coconut oat milk · Uji ceremonial top · Whipped coco flakes</p>
+                  </div>
+                  <span class="k-board-row__price">$7.50</span>
+                  <button type="button" class="k-plus-btn" data-kadd="Mango Coco Matcha" data-kvar="16oz Iced · Coco Foam" data-kprice="750" data-kimg="sora-demo-images/mango-matcha.jpg" aria-label="Add Mango Coco Matcha">+</button>
                 </div>
-                <div class="s-meter">
-                  <div class="s-meter__row"><span>Tropical Vibe</span><span>Sweet &amp; Bright</span></div>
-                  <div class="s-meter__track"><span class="s-meter__fill s-meter__fill--sun" style="width:88%;"></span></div>
-                </div>
-                <div class="s-pcard__price"><span>$38.00</span><s>$44.00</s></div>
-                <button type="button" class="s-btn s-btn--primary s-btn--full" style="min-height:42px;margin-top:auto;" data-sadd="Mango Coco Matcha Kit" data-svar="15-Pour Tropical Kit" data-sprice="3800" data-simg="sora-demo-images/mango-matcha.jpg">Add to Bag</button>
-              </div>
-            </article>
-
-            <article class="s-pcard" data-reveal style="--stagger:70ms;">
-              <a href="sora-product.html?item=strawberry" class="s-pcard__media">
-                <img src="sora-demo-images/strawberry-matcha.jpg" alt="Strawberry Cloud Matcha">
-                <span class="s-pcard__tag s-pcard__tag--matcha">Viral Hit</span>
-              </a>
-              <div class="s-pcard__body">
-                <a href="sora-product.html?item=strawberry" class="s-pcard__title">Strawberry Cloud Matcha</a>
-                <p class="s-pcard__sub">Crushed sun-ripened berry puree under silky emerald matcha.</p>
-                <div class="s-notes">
-                  <span class="s-note">Ruby Berry</span>
-                  <span class="s-note">Toasted Coco</span>
-                  <span class="s-note">Creamy</span>
-                </div>
-                <div class="s-meter">
-                  <div class="s-meter__row"><span>Creaminess</span><span>Velvet Cloud</span></div>
-                  <div class="s-meter__track"><span class="s-meter__fill" style="width:92%;"></span></div>
-                </div>
-                <div class="s-pcard__price"><span>$38.00</span></div>
-                <button type="button" class="s-btn s-btn--outline s-btn--full" style="min-height:42px;margin-top:auto;" data-sadd="Strawberry Cloud Matcha" data-svar="15-Pour Berry Kit" data-sprice="3800" data-simg="sora-demo-images/strawberry-matcha.jpg">Add to Bag</button>
-              </div>
-            </article>
-
-            <article class="s-pcard" data-reveal style="--stagger:140ms;">
-              <a href="sora-product.html?item=frappe" class="s-pcard__media">
-                <img src="sora-demo-images/iced-frappe.jpg" alt="Iced Caramel Coco Frappé">
-                <span class="s-pcard__tag">Iced Coffee</span>
-              </a>
-              <div class="s-pcard__body">
-                <a href="sora-product.html?item=frappe" class="s-pcard__title">Caramel Coco Frappé</a>
-                <p class="s-pcard__sub">Cold-blended espresso concentrate, oat milk &amp; salted caramel.</p>
-                <div class="s-notes">
-                  <span class="s-note">Salted Caramel</span>
-                  <span class="s-note">Cold Foam</span>
-                  <span class="s-note">Cacao</span>
-                </div>
-                <div class="s-meter">
-                  <div class="s-meter__row"><span>Energy Kick</span><span>Double Shot</span></div>
-                  <div class="s-meter__track"><span class="s-meter__fill s-meter__fill--ocean" style="width:94%;"></span></div>
-                </div>
-                <div class="s-pcard__price"><span>$34.00</span></div>
-                <button type="button" class="s-btn s-btn--outline s-btn--full" style="min-height:42px;margin-top:auto;" data-sadd="Caramel Coco Frappé Pack" data-svar="12-Pour Cold Coffee Pack" data-sprice="3400" data-simg="sora-demo-images/iced-frappe.jpg">Add to Bag</button>
-              </div>
-            </article>
-
-            <article class="s-pcard" data-reveal style="--stagger:210ms;">
-              <a href="sora-product.html?item=tin" class="s-pcard__media">
-                <img src="sora-demo-images/matcha-tin.jpg" alt="Uji First-Harvest Ceremonial Matcha Tin">
-                <span class="s-pcard__tag s-pcard__tag--matcha">Uji · Grade A</span>
-              </a>
-              <div class="s-pcard__body">
-                <a href="sora-product.html?item=tin" class="s-pcard__title">Uji Ceremonial Tin</a>
-                <p class="s-pcard__sub">Single-cultivar shade-grown stone-milled matcha from Kyoto.</p>
-                <div class="s-notes">
-                  <span class="s-note">Sweet Umami</span>
-                  <span class="s-note">Pistachio</span>
-                  <span class="s-note">Zero Bitterness</span>
-                </div>
-                <div class="s-meter">
-                  <div class="s-meter__row"><span>Calm Focus</span><span>L-Theanine Rich</span></div>
-                  <div class="s-meter__track"><span class="s-meter__fill" style="width:96%;"></span></div>
-                </div>
-                <div class="s-pcard__price"><span>$36.00</span><s>$42.00</s></div>
-                <button type="button" class="s-btn s-btn--outline s-btn--full" style="min-height:42px;margin-top:auto;" data-sadd="Uji Ceremonial Matcha Tin" data-svar="30g First-Harvest Tin" data-sprice="3600" data-simg="sora-demo-images/matcha-tin.jpg">Add to Bag</button>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- SIGNATURE BUY BOX WITH SUBSCRIBE & SAVE 15% VS ONE-TIME TOGGLE -->
-      <section id="subscribe" class="s-section s-section--tint">
-        <div class="s-container">
-          <div class="s-buy-grid">
-            <div data-reveal>
-              <div class="s-gallery-main">
-                <img id="SMainImg" src="sora-demo-images/matcha-tin.jpg" alt="SORA First-Harvest Uji Ceremonial Matcha Tin" style="object-position: 50% 50%;">
-              </div>
-              <div class="s-thumbs">
-                <button type="button" class="s-thumb is-active" data-sthumb="sora-demo-images/matcha-tin.jpg" data-spos="50% 50%"><img src="sora-demo-images/matcha-tin.jpg" alt="Matcha Tin"></button>
-                <button type="button" class="s-thumb" data-sthumb="sora-demo-images/hero-spill.jpg" data-spos="84% 52%"><img src="sora-demo-images/hero-spill.jpg" alt="Matcha Splash" style="object-position:84% 52%;"></button>
-                <button type="button" class="s-thumb" data-sthumb="sora-demo-images/iced-matcha.jpg" data-spos="50% 50%"><img src="sora-demo-images/iced-matcha.jpg" alt="Iced Matcha"></button>
-                <button type="button" class="s-thumb" data-sthumb="sora-demo-images/whisk-kit.jpg" data-spos="50% 50%"><img src="sora-demo-images/whisk-kit.jpg" alt="Bamboo Whisk Kit"></button>
-              </div>
-            </div>
-
-            <div class="s-buy-info" data-reveal style="--stagger:90ms;">
-              <span class="s-badge-live"><span class="s-dot"></span>Spring Harvest · Freshly Stone-Milled in Uji</span>
-              <h2 class="s-title">First-Harvest Uji Ceremonial Matcha</h2>
-              <div class="s-buy-price">
-                <strong id="SBuyPrice">$30.60</strong>
-                <s id="SBuyCompare">$36.00</s>
-                <span class="s-save-pill" id="SBuySave">Save 15%</span>
-              </div>
-              <p class="s-sub" style="margin:0;">
-                Electric emerald color, zero bitterness, and naturally creamy pistachio-sweet finish — made for iced cloud lattes, mango matcha, and calm crash-free focus.
-              </p>
-
-              <!-- Size Selector -->
-              <div>
-                <div style="font-size:0.72rem;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:var(--s-muted);margin-bottom:8px;">Select Size</div>
-                <div class="s-size-row">
-                  <button type="button" class="s-size-btn is-active" data-ssize="30g" data-sbase="3600">30g Tin (15–20 Pours)</button>
-                  <button type="button" class="s-size-btn" data-ssize="100g" data-sbase="8800">100g Barista Pouch (Save 20%)</button>
-                </div>
-              </div>
-
-              <!-- Subscribe & Save 15% vs One-Time Toggle -->
-              <div class="s-sub-box">
-                <div class="s-sub-opt is-active" data-splan="sub" role="button" tabindex="0">
-                  <div class="s-sub-opt__top">
-                    <div class="s-sub-opt__left">
-                      <span class="s-radio"></span>
-                      <strong>Subscribe &amp; Save 15%</strong>
-                      <span class="s-sub-tag">Most Popular</span>
+                <div class="k-row-expand">
+                  <div class="k-row-expand__inner">
+                    <div class="k-row-expand__content">
+                      <p class="k-row-expand__desc">Alphonso mango puree · Coconut oat milk · Uji ceremonial top · Whipped coco flakes</p>
+                      <div class="k-row-expand__acts">
+                        <button type="button" class="k-btn k-btn--white" data-kadd="Mango Coco Matcha" data-kvar="16oz Iced · Coco Foam" data-kprice="750" data-kimg="sora-demo-images/mango-matcha.jpg">Order Cup · $7.50</button>
+                        <a href="sora-product.html?item=mango" class="k-btn k-btn--outline" style="border-color:rgba(255,255,255,0.65);color:#ffffff;">Customize</a>
+                      </div>
                     </div>
-                    <strong id="SSubPlanPrice">$30.60</strong>
-                  </div>
-                  <div class="s-sub-meta" id="SSubMeta">
-                    <select class="s-select" id="SFreq" aria-label="Delivery frequency">
-                      <option value="Every 30 Days">Deliver every 30 days (recommended)</option>
-                      <option value="Every 45 Days">Deliver every 45 days</option>
-                      <option value="Every 60 Days">Deliver every 60 days</option>
-                    </select>
-                    <span>✓ Free bamboo scoop on 1st order · Skip or cancel anytime in 1 click</span>
                   </div>
                 </div>
+              </div>
 
-                <div class="s-sub-opt" data-splan="once" role="button" tabindex="0">
-                  <div class="s-sub-opt__top">
-                    <div class="s-sub-opt__left">
-                      <span class="s-radio"></span>
-                      <strong>One-Time Purchase</strong>
+              <div class="k-board-row" data-kitem="berry" data-ktags="all matcha tropical">
+                <img class="k-row-bg" src="sora-demo-images/strawberry-matcha.jpg" alt="XOXO Berry Cloud Matcha">
+                <span class="k-row-scrim" aria-hidden="true"></span>
+                <div class="k-row-top">
+                  <div>
+                    <div class="k-board-row__name"><strong>XOXO Berry Cloud Matcha</strong><small>いちごクラウド</small></div>
+                    <p class="k-board-row__notes">Crushed ruby strawberry · Chilled oat milk · Electric Kyoto matcha · Pink cloud foam</p>
+                  </div>
+                  <span class="k-board-row__price">$7.75</span>
+                  <button type="button" class="k-plus-btn" data-kadd="XOXO Berry Cloud Matcha" data-kvar="16oz Iced · Berry Foam" data-kprice="775" data-kimg="sora-demo-images/strawberry-matcha.jpg" aria-label="Add Berry Cloud Matcha">+</button>
+                </div>
+                <div class="k-row-expand">
+                  <div class="k-row-expand__inner">
+                    <div class="k-row-expand__content">
+                      <p class="k-row-expand__desc">Crushed ruby strawberry · Chilled oat milk · Electric Kyoto matcha · Pink cloud foam</p>
+                      <div class="k-row-expand__acts">
+                        <button type="button" class="k-btn k-btn--white" data-kadd="XOXO Berry Cloud Matcha" data-kvar="16oz Iced · Berry Foam" data-kprice="775" data-kimg="sora-demo-images/strawberry-matcha.jpg">Order Cup · $7.75</button>
+                        <a href="sora-product.html?item=berry" class="k-btn k-btn--outline" style="border-color:rgba(255,255,255,0.65);color:#ffffff;">Customize</a>
+                      </div>
                     </div>
-                    <strong id="SOncePlanPrice">$36.00</strong>
                   </div>
                 </div>
               </div>
 
-              <button type="button" class="s-btn s-btn--primary s-btn--full" id="SMainAdd">Subscribe &amp; Add to Bag — $30.60</button>
-
-              <!-- Visual Tasting & Calm Energy Profile -->
-              <div class="s-tasting-box">
-                <div class="s-meter">
-                  <div class="s-meter__row"><span>Sweet Umami</span><span>95%</span></div>
-                  <div class="s-meter__track"><span class="s-meter__fill" style="width:95%;"></span></div>
+              <div class="k-board-row" data-kitem="oat" data-ktags="all matcha">
+                <img class="k-row-bg" src="sora-demo-images/iced-matcha.jpg" alt="Signature Iced Matcha Latte">
+                <span class="k-row-scrim" aria-hidden="true"></span>
+                <div class="k-row-top">
+                  <div>
+                    <div class="k-board-row__name"><strong>Signature Iced Matcha Latte</strong><small>アイス抹茶ラテ</small></div>
+                    <p class="k-board-row__notes">Double-whisked first-harvest Uji · Barista oat milk · Optional Madagascar vanilla</p>
+                  </div>
+                  <span class="k-board-row__price">$6.75</span>
+                  <button type="button" class="k-plus-btn" data-kadd="Signature Iced Matcha Latte" data-kvar="16oz Iced · Oat Milk" data-kprice="675" data-kimg="sora-demo-images/iced-matcha.jpg" aria-label="Add Iced Matcha Latte">+</button>
                 </div>
-                <div class="s-meter">
-                  <div class="s-meter__row"><span>Silky Cloud Froth</span><span>94%</span></div>
-                  <div class="s-meter__track"><span class="s-meter__fill" style="width:94%;"></span></div>
-                </div>
-                <div class="s-meter">
-                  <div class="s-meter__row"><span>Calm Focus (L-Theanine)</span><span>96%</span></div>
-                  <div class="s-meter__track"><span class="s-meter__fill s-meter__fill--ocean" style="width:96%;"></span></div>
-                </div>
-                <div class="s-meter">
-                  <div class="s-meter__row"><span>Bitterness</span><span>5% · Ultra Smooth</span></div>
-                  <div class="s-meter__track"><span class="s-meter__fill s-meter__fill--sun" style="width:12%;"></span></div>
+                <div class="k-row-expand">
+                  <div class="k-row-expand__inner">
+                    <div class="k-row-expand__content">
+                      <p class="k-row-expand__desc">Double-whisked first-harvest Uji · Barista oat milk · Optional Madagascar vanilla</p>
+                      <div class="k-row-expand__acts">
+                        <button type="button" class="k-btn k-btn--white" data-kadd="Signature Iced Matcha Latte" data-kvar="16oz Iced · Oat Milk" data-kprice="675" data-kimg="sora-demo-images/iced-matcha.jpg">Order Cup · $6.75</button>
+                        <a href="sora-product.html?item=oat" class="k-btn k-btn--outline" style="border-color:rgba(255,255,255,0.65);color:#ffffff;">Customize</a>
+                      </div>
+                    </div>
+                  </div>
                 </div>
               </div>
+
+              <div class="k-board-row" data-kitem="frappe" data-ktags="all coffee">
+                <img class="k-row-bg" src="sora-demo-images/iced-frappe.jpg" alt="Caramel Coco Espresso Frappé">
+                <span class="k-row-scrim" aria-hidden="true"></span>
+                <div class="k-row-top">
+                  <div>
+                    <div class="k-board-row__name"><strong>Caramel Coco Espresso Frappé</strong><small>キャラメルフラッペ</small></div>
+                    <p class="k-board-row__notes">Blended double espresso · Toasted coconut cream · Sea-salt caramel swirl · Cocoa dust</p>
+                  </div>
+                  <span class="k-board-row__price">$7.25</span>
+                  <button type="button" class="k-plus-btn" data-kadd="Caramel Coco Espresso Frappé" data-kvar="16oz Blended · Cold Foam" data-kprice="725" data-kimg="sora-demo-images/iced-frappe.jpg" aria-label="Add Caramel Coco Frappé">+</button>
+                </div>
+                <div class="k-row-expand">
+                  <div class="k-row-expand__inner">
+                    <div class="k-row-expand__content">
+                      <p class="k-row-expand__desc">Blended double espresso · Toasted coconut cream · Sea-salt caramel swirl · Cocoa dust</p>
+                      <div class="k-row-expand__acts">
+                        <button type="button" class="k-btn k-btn--white" data-kadd="Caramel Coco Espresso Frappé" data-kvar="16oz Blended · Cold Foam" data-kprice="725" data-kimg="sora-demo-images/iced-frappe.jpg">Order Cup · $7.25</button>
+                        <a href="sora-product.html?item=frappe" class="k-btn k-btn--outline" style="border-color:rgba(255,255,255,0.65);color:#ffffff;">Customize</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="k-board-row" data-kitem="dirty" data-ktags="all matcha coffee">
+                <img class="k-row-bg" src="sora-demo-images/hero-spill.jpg" alt="Dirty Brown-Sugar Matcha" style="object-position:82% 52%;">
+                <span class="k-row-scrim" aria-hidden="true"></span>
+                <div class="k-row-top">
+                  <div>
+                    <div class="k-board-row__name"><strong>Dirty Brown-Sugar Matcha</strong><small>ダーティー抹茶</small></div>
+                    <p class="k-board-row__notes">Caramelized brown sugar glaze · Espresso shot · Vibrant Uji matcha cascade over ice</p>
+                  </div>
+                  <span class="k-board-row__price">$7.95</span>
+                  <button type="button" class="k-plus-btn" data-kadd="Dirty Brown-Sugar Matcha" data-kvar="16oz Iced · Espresso + Uji" data-kprice="795" data-kimg="sora-demo-images/hero-spill.jpg" aria-label="Add Dirty Matcha">+</button>
+                </div>
+                <div class="k-row-expand">
+                  <div class="k-row-expand__inner">
+                    <div class="k-row-expand__content">
+                      <p class="k-row-expand__desc">Caramelized brown sugar glaze · Espresso shot · Vibrant Uji matcha cascade over ice</p>
+                      <div class="k-row-expand__acts">
+                        <button type="button" class="k-btn k-btn--white" data-kadd="Dirty Brown-Sugar Matcha" data-kvar="16oz Iced · Espresso + Uji" data-kprice="795" data-kimg="sora-demo-images/hero-spill.jpg">Order Cup · $7.95</button>
+                        <a href="sora-product.html?item=dirty" class="k-btn k-btn--outline" style="border-color:rgba(255,255,255,0.65);color:#ffffff;">Customize</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- STICKY LIVE CUP PREVIEW -->
+            <aside class="k-preview" aria-live="polite">
+              <div class="k-preview__img">
+                <img id="KPrevImg" src="sora-demo-images/mango-matcha.jpg" alt="Selected menu drink">
+              </div>
+              <div class="k-preview__body">
+                <div class="k-preview__head">
+                  <h3 id="KPrevTitle">Mango Coco Matcha</h3>
+                  <strong id="KPrevPrice" style="font-family:var(--k-display);">$7.50</strong>
+                </div>
+                <p id="KPrevDesc" class="k-copy">Layered tropical mango nectar, chilled coconut milk, and freshly whisked ceremonial Uji matcha.</p>
+                <div class="k-bars">
+                  <div>
+                    <div class="k-bar__lbl"><span>Sweetness</span><span id="KPrevSweetTxt">75%</span></div>
+                    <div class="k-bar__track"><span class="k-bar__fill" id="KPrevSweet" style="transform:scaleX(0.75);"></span></div>
+                  </div>
+                  <div>
+                    <div class="k-bar__lbl"><span>Calm Energy</span><span id="KPrevCafTxt">88%</span></div>
+                    <div class="k-bar__track"><span class="k-bar__fill k-bar__fill--matcha" id="KPrevCaf" style="transform:scaleX(0.88);"></span></div>
+                  </div>
+                </div>
+                <div style="display:flex;gap:8px;margin-top:4px;">
+                  <button type="button" class="k-btn k-btn--cobalt k-btn--full" style="min-height:44px;" id="KPrevAdd">Add to Order · $7.50</button>
+                  <a id="KPrevLink" href="sora-product.html?item=mango" class="k-btn k-btn--outline" style="min-height:44px;padding:0 16px;">Details</a>
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div style="margin-top:28px;text-align:center;">
+            <a href="sora-menu.html" class="k-btn k-btn--white">View Entire Menu (12 Drinks &amp; Kits) &rarr;</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: AT-HOME MATCHA PANTRY & SUBSCRIBE 15% (HYBRID DTC) -->
+      <section id="pantry" class="k-pantry-band k-ambient">
+        <!-- Iced To-Go Coffee Cup -->
+        <span class="k-float-orb k-float-cup" data-icon-kind="coffee" data-kparallax="-0.16" style="right:26px;top:36px;" aria-hidden="true">
+          <svg viewBox="0 0 64 78" fill="none">
+            <path d="M38 4L34 22" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+            <ellipse cx="32" cy="22" rx="20" ry="5.5" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="2.2"/>
+            <path d="M13 23L16 58C16.8 66 23.5 72 32 72C40.5 72 47.2 66 48 58L51 23" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+            <path d="M16 44C23 41 28 48 34 45C40 42 44 46 49 44" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <rect x="22" y="30" width="9" height="9" rx="2" transform="rotate(-12 22 30)" fill="currentColor" fill-opacity="0.22" stroke="currentColor" stroke-width="1.6"/>
+          </svg>
+        </span>
+        <!-- Matcha Bamboo Whisk -->
+        <span class="k-float-orb k-float-matcha" data-icon-kind="matcha" data-kparallax="0.14" style="left:22px;bottom:34px;" aria-hidden="true">
+          <svg viewBox="0 0 64 76" fill="none">
+            <rect x="24" y="6" width="16" height="18" rx="4" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="2.2"/>
+            <path d="M23 24H41" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+            <path d="M24 24C14 36 12 52 16 64C22 68 42 68 48 64C52 52 50 36 40 24" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+            <path d="M28 24C24 40 24 54 25 66M32 24V67M36 24C40 40 40 54 39 66" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <div class="k-wrap k-pantry-grid" data-kreveal>
+          <div class="k-pantry-media">
+            <img data-kscroll="up" src="sora-demo-images/matcha-tin.jpg" alt="SORA Ceremonial Uji Matcha 30g Tin">
+            <img data-kscroll="down" src="sora-demo-images/whisk-kit.jpg" alt="Handcrafted Bamboo Whisk and Ceramic Bowl Kit">
+          </div>
+
+          <div>
+            <span class="k-jp-badge">ホームバー · NATIONWIDE SHIPPING</span>
+            <h2 class="k-thin-head" style="margin-top:8px;">
+              WHISK SŌRA
+              <strong>AT HOME</strong>
+            </h2>
+            <p class="k-copy" style="margin-top:14px;">
+              The exact shade-grown first-harvest Uji ceremonial matcha poured in our bars, sealed in airtight 30g tins and shipped nationwide. Free shipping over $55.
+            </p>
+
+            <div class="k-sub-pills" role="radiogroup" aria-label="Purchase frequency">
+              <button type="button" class="k-sub-pill is-active" data-kpantry="sub">
+                <strong>Subscribe &amp; Save 15%</strong>
+                <span>$30.60 / every 30 days · Skip anytime</span>
+              </button>
+              <button type="button" class="k-sub-pill" data-kpantry="once">
+                <strong>One-Time Tin (30g)</strong>
+                <span>$36.00 · 15–20 iced pours</span>
+              </button>
+            </div>
+
+            <div style="display:flex;flex-wrap:wrap;gap:12px;">
+              <button type="button" class="k-btn k-btn--cobalt" id="KPantryAdd">Subscribe &amp; Add Tin · $30.60</button>
+              <button type="button" class="k-btn k-btn--outline" data-kadd="Bamboo Whisk & Bowl Kit" data-kvar="Chawan + 80-Prong Whisk + Scoop" data-kprice="4800" data-kimg="sora-demo-images/whisk-kit.jpg">+ Add Whisk Kit ($48)</button>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- VISUAL POUR & COLD-BAR GUIDES -->
-      <section id="guides" class="s-section">
-        <div class="s-container">
-          <div class="s-head s-head--center" data-reveal>
-            <span class="s-kicker">60-SECOND BARISTA RECIPES</span>
-            <h2 class="s-title">Crafted to <span class="s-underline">Chill</span></h2>
-            <p class="s-sub">Every order includes our illustrated tropical recipe cards — whisk iced matcha, fruit clouds &amp; frappés at home.</p>
-          </div>
-
-          <div class="s-grid-3 s-grid-3--stack">
-            <article class="s-guide-card" data-reveal style="--stagger:0ms;">
-              <div class="s-guide-card__media">
-                <img src="sora-demo-images/iced-matcha.jpg" alt="Iced Cloud Matcha Latte Guide">
-                <span class="s-guide-card__num">01 · ICED MATCHA LATTE</span>
-              </div>
-              <div class="s-guide-card__body">
-                <h3>Iced Oat Cloud Matcha</h3>
-                <p>Whisk 2 bamboo scoops in 60ml warm water until micro-foamed, then cascade slowly over chilled oat milk and clear ice.</p>
-                <div class="s-ratios">
-                  <span class="s-ratio">3g Uji Matcha</span>
-                  <span class="s-ratio">160ml Oat Milk</span>
-                  <span class="s-ratio">78°C Whisk</span>
-                </div>
-              </div>
-            </article>
-
-            <article class="s-guide-card" data-reveal style="--stagger:90ms;">
-              <div class="s-guide-card__media">
-                <img src="sora-demo-images/mango-matcha.jpg" alt="Mango Coco Matcha Guide">
-                <span class="s-guide-card__num">02 · TROPICAL LAYERED</span>
-              </div>
-              <div class="s-guide-card__body">
-                <h3>Mango Coconut Matcha</h3>
-                <p>Spoon ripe mango-passionfruit nectar into a tall glass, pack with ice, pour cold coconut milk, and crown with frothy matcha.</p>
-                <div class="s-ratios">
-                  <span class="s-ratio">40ml Mango Puree</span>
-                  <span class="s-ratio">Coco Milk</span>
-                  <span class="s-ratio">2g Uji Top</span>
-                </div>
-              </div>
-            </article>
-
-            <article class="s-guide-card" data-reveal style="--stagger:180ms;">
-              <div class="s-guide-card__media">
-                <img src="sora-demo-images/iced-frappe.jpg" alt="Caramel Espresso Frappé Guide">
-                <span class="s-guide-card__num">03 · BLENDED FRAPPÉ</span>
-              </div>
-              <div class="s-guide-card__body">
-                <h3>Caramel Coco Frappé</h3>
-                <p>Swirl sea-salt caramel down a chilled glass, blend double-shot cold coffee with coconut milk &amp; ice, and finish with cold foam.</p>
-                <div class="s-ratios">
-                  <span class="s-ratio">Double Shot</span>
-                  <span class="s-ratio">Caramel Swirl</span>
-                  <span class="s-ratio">Blended Ice</span>
-                </div>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- JOYFUL COASTAL CLUB (HAPPY MODELS & GOOD VIBES!) -->
-      <section id="club" class="s-section s-section--tint">
-        <div class="s-container">
-          <div class="s-head s-head--center" data-reveal>
-            <span class="s-kicker">#SORACOASTALCLUB · GOOD MOOD ENERGY</span>
-            <h2 class="s-title">Made for Sunny <span class="s-underline">Mornings</span></h2>
-            <p class="s-sub">Jitter-free calm energy from Kyoto matcha + icy tropical refreshment — zero synthetic syrups, 100% sunshine mood.</p>
-          </div>
-
-          <div class="s-vibe-grid">
-            <div class="s-vibe-hero" data-reveal>
-              <img src="sora-demo-images/happy-friends.jpg" alt="Two happy friends clinking iced matcha latte and caramel coffee frappé by the beach">
-              <div class="s-vibe-overlay">
-                <span class="s-kicker" style="margin-bottom:4px;">REAL FRUIT · ZERO CRASH · PURE JOY</span>
-                <h3 style="margin:0;font-family:var(--s-font-display);font-size:1.45rem;font-weight:800;">“Iced matcha for her, caramel coco frappé for him — our favorite ritual after the beach.”</h3>
-              </div>
-            </div>
-
-            <div class="s-vibe-side">
-              <div class="s-vibe-pair">
-                <div class="s-vibe-photo" data-reveal style="--stagger:80ms;">
-                  <img src="sora-demo-images/whisk-kit.jpg" alt="Handmade matcha whisking ritual">
-                </div>
-                <div class="s-vibe-photo" data-reveal style="--stagger:150ms;">
-                  <img src="sora-demo-images/strawberry-matcha.jpg" alt="Iced Strawberry Matcha by the sea">
-                </div>
-              </div>
-
-              <div class="s-vibe-stats">
-                <div class="s-vibe-stat" data-reveal style="--stagger:60ms;">
-                  <strong>100%</strong>
-                  <span>First-Harvest Uji</span>
-                </div>
-                <div class="s-vibe-stat" data-reveal style="--stagger:120ms;">
-                  <strong>6 hrs</strong>
-                  <span>Calm Energy</span>
-                </div>
-                <div class="s-vibe-stat" data-reveal style="--stagger:180ms;">
-                  <strong>14K+</strong>
-                  <span>5-Star Reviews</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- EDITORIAL ORIGIN & TROPICAL CAFÉ LOCATIONS SPLIT-SCREEN -->
-      <section id="cafes" class="s-section">
-        <div class="s-container">
-          <div class="s-loc-grid">
-            <div class="s-loc-media" data-reveal>
-              <img id="SLocImg" src="sora-demo-images/cafe-tropical.jpg" alt="SORA Tropical Coastal Matcha and Cold Coffee Bar">
-              <span class="s-loc-pill" id="SLocBadge">OPEN DAILY · 7AM – 6PM</span>
-            </div>
-
-            <div data-reveal style="--stagger:90ms;">
-              <span class="s-kicker">VISIT OUR COASTAL MATCHA BARS</span>
-              <h2 class="s-title">From Uji Tea Fields to <span class="s-underline">Sunlit Bars</span></h2>
-              <p class="s-sub">
-                Walk in sandy-footed for hand-whisked ceremonial matcha, blended coconut coffee frappés, and seasonal tropical fruit clouds.
+      <!-- JOIN NOW TO GET 15% OFF INTERACTIVE DISCOUNT TOOL -->
+      <section id="club-discount" class="k-club-band">
+        <div class="k-wrap">
+          <div class="k-club-card" data-kreveal>
+            <div>
+              <span class="k-jp-sub" style="color:var(--k-berry);margin-bottom:8px;">メンバー特典 · SŌRA CLUB</span>
+              <h2 class="k-menu-title">JOIN NOW.<br>GET 15% OFF.</h2>
+              <p class="k-copy k-copy--inv" style="margin-top:14px;">
+                Unlock an instant 15% promo code for your first iced matcha pour or at-home tin, plus early access to limited seasonal drops.
               </p>
-
-              <div class="s-loc-tabs">
-                <button type="button" class="s-loc-tab is-active" data-sloc="bali">Canggu, Bali</button>
-                <button type="button" class="s-loc-tab" data-sloc="tulum">Tulum Beach</button>
-                <button type="button" class="s-loc-tab" data-sloc="miami">Miami Beach</button>
+              <div class="k-club-perks">
+                <span class="k-club-perk">15% Off First Order</span>
+                <span class="k-club-perk">Free Birthday Cup</span>
+                <span class="k-club-perk">Early Drop Access</span>
               </div>
+            </div>
 
-              <div class="s-loc-card">
-                <h3 id="SLocName">SŌRA Canggu — Echo Beach Bar</h3>
-                <p id="SLocAddr" style="margin:0;font-size:0.88rem;color:var(--s-muted);">Jl. Pantai Batu Mejan 88, Canggu, Bali · Steps from the surf break.</p>
-                <div class="s-loc-row"><span>Signature Cold Pour</span><strong id="SLocDrink" style="color:var(--s-matcha);">Mango Coco Matcha Cloud</strong></div>
-                <div class="s-loc-row"><span>Hours</span><strong id="SLocHours">Daily · 7:00 AM – 6:00 PM</strong></div>
+            <div class="k-club-panel">
+              <form class="k-club-form" id="KClubForm">
+                <div class="k-jp-sub" style="color:var(--k-cobalt);font-family:var(--k-display);font-size:0.72rem;letter-spacing:0.06em;text-transform:uppercase;">1. Pick your favorite pour</div>
+                <div class="k-club-vibes" role="group" aria-label="Favorite drink">
+                  <button type="button" class="k-vibe-chip is-active" data-kvibe="Iced Matcha">Iced Matcha</button>
+                  <button type="button" class="k-vibe-chip" data-kvibe="Tropical Clouds">Tropical Clouds</button>
+                  <button type="button" class="k-vibe-chip" data-kvibe="Coffee Frappés">Coffee Frappés</button>
+                </div>
+                <div class="k-jp-sub" style="color:var(--k-cobalt);font-family:var(--k-display);font-size:0.72rem;letter-spacing:0.06em;text-transform:uppercase;margin-top:4px;">2. Unlock instant promo code</div>
+                <input type="email" class="k-club-input" id="KClubEmail" placeholder="Enter your email address" required>
+                <button type="submit" class="k-btn k-btn--cobalt k-btn--full">Unlock My 15% Discount</button>
+              </form>
+
+              <div class="k-club-unlocked" id="KClubUnlocked" aria-live="polite">
+                <strong style="font-family:var(--k-display);font-size:0.86rem;color:var(--k-cobalt);">WELCOME TO SŌRA CLUB · 15% UNLOCKED</strong>
+                <div class="k-code-row">
+                  <span class="k-code-val">SORA15</span>
+                  <button type="button" class="k-copy-btn" id="KCopyCode">Copy Code</button>
+                </div>
+                <button type="button" class="k-btn k-btn--cobalt k-btn--full" id="KApplyDisc">Apply 15% Off to My Order</button>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- REVIEWS -->
-      <section class="s-section s-section--tint">
-        <div class="s-container">
-          <div class="s-head s-head--center" data-reveal>
-            <span class="s-kicker">4.9 / 5.0 VERIFIED TASTERS</span>
-            <h2 class="s-title">Obsessed After Sip One</h2>
+      <!-- SECTION 5: CAFÉ PICKUP BARS -->
+      <section id="bars" class="k-bars-band k-ambient">
+        <!-- 3D Faceted Ice Cube -->
+        <span class="k-float-orb k-float-ice" data-icon-kind="ice" data-kparallax="-0.22" style="right:24px;top:38px;" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none">
+            <path d="M32 6L54 18V46L32 58L10 46V18L32 6Z" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+            <path d="M32 6V32M32 32L54 18M32 32L10 18M32 32V58" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.72"/>
+            <path d="M18 22L28 27.5" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <!-- Matcha Tea Leaf -->
+        <span class="k-float-orb k-float-leaf" data-icon-kind="matcha" data-kparallax="0.2" style="left:18px;bottom:28px;" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none">
+            <path d="M12 52C12 26 28 12 52 12C52 36 38 52 12 52Z" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+            <path d="M12 52L42 22M26 38L24 27M34 30L43 32" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <div class="k-wrap">
+          <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:14px;">
+            <div>
+              <span class="k-jp-badge">店舗 · ORDER AHEAD READY IN 6 MINS</span>
+              <h2 class="k-thin-head" style="margin-top:6px;"><strong>COLD BAR LOCATIONS</strong></h2>
+            </div>
+            <span class="k-copy">Skip the line · pick up at the blue counter.</span>
           </div>
-          <div class="s-grid-3 s-grid-3--stack">
-            <article class="s-review" data-reveal style="--stagger:0ms;">
-              <div style="color:var(--s-sun);letter-spacing:0.1em;">★★★★★</div>
-              <p>“The Mango Coco Matcha kit tastes straight out of a beach bar in Tulum. Zero grassy bitterness and the color is neon green!”</p>
-              <div class="s-review__foot"><strong>Camila V.</strong><span style="color:var(--s-matcha);font-weight:700;">✓ Verified Buyer</span></div>
-            </article>
-            <article class="s-review" data-reveal style="--stagger:90ms;">
-              <div style="color:var(--s-sun);letter-spacing:0.1em;">★★★★★</div>
-              <p>“I switched from $8 daily coffee shop runs to subscribing every 30 days. Saves me a fortune and the caramel frappé pack is unreal.”</p>
-              <div class="s-review__foot"><strong>Mateo R.</strong><span style="color:var(--s-matcha);font-weight:700;">✓ Verified Subscriber</span></div>
-            </article>
-            <article class="s-review" data-reveal style="--stagger:180ms;">
-              <div style="color:var(--s-sun);letter-spacing:0.1em;">★★★★★</div>
-              <p>“The Strawberry Cloud Matcha literally made my whole morning. Super smooth energy with zero coffee jitters.”</p>
-              <div class="s-review__foot"><strong>Chloe K.</strong><span style="color:var(--s-matcha);font-weight:700;">✓ Verified Buyer</span></div>
-            </article>
-          </div>
-        </div>
-      </section>
 
-      <!-- FAQ -->
-      <section id="faq" class="s-section">
-        <div class="s-container">
-          <div class="s-head s-head--center" data-reveal>
-            <span class="s-kicker">QUESTIONS</span>
-            <h2 class="s-title">Frequently Asked</h2>
-          </div>
-          <div class="s-faq-list">
-            <details class="s-faq" open><summary>What makes First-Harvest Uji ceremonial matcha taste sweeter?</summary><div class="s-faq__body">Our leaves are shade-grown for 28 days in Uji, Kyoto, boosting natural L-theanine and chlorophyll so every iced latte tastes creamy and vibrant — never bitter or chalky.</div></details>
-            <details class="s-faq"><summary>Can I pause or swap my Subscribe &amp; Save 15% flavors anytime?</summary><div class="s-faq__body">Yes! Swap between Uji Ceremonial, Mango Coco, Strawberry Cloud, or Caramel Frappé — or skip/cancel with one click before renewal.</div></details>
-            <details class="s-faq"><summary>Are all tropical fruit &amp; coconut pours dairy-free?</summary><div class="s-faq__body">100% plant-based and dairy-free friendly — engineered to froth smoothly with oat, coconut, or almond milk over ice.</div></details>
+          <div class="k-bars-grid">
+            <div class="k-bar-loc" data-kreveal style="--kstagger:0ms;">
+              <span class="k-jp" class="k-jp-sub" style="color:var(--k-cobalt);">渋谷 · TOKYO</span>
+              <h3>Shibuya Blue Counter</h3>
+              <p>1-18-4 Jinnan, Shibuya-ku · Full iced matcha &amp; seasonal strawberry foam counter.</p>
+              <div class="k-bar-loc__hours"><span>Daily · 8AM – 8PM</span><span style="color:var(--k-matcha);">● Open Now</span></div>
+            </div>
+            <div class="k-bar-loc" data-kreveal style="--kstagger:100ms;">
+              <span class="k-jp" class="k-jp-sub" style="color:var(--k-cobalt);">ローマ · CDMX</span>
+              <h3>Roma Norte Cold Bar</h3>
+              <p>Colima 168, Roma Norte · Mango Coco Matcha &amp; blended caramel frappé terrace.</p>
+              <div class="k-bar-loc__hours"><span>Daily · 7:30AM – 7PM</span><span style="color:var(--k-matcha);">● Open Now</span></div>
+            </div>
+            <div class="k-bar-loc" data-kreveal style="--kstagger:200ms;">
+              <span class="k-jp" class="k-jp-sub" style="color:var(--k-cobalt);">マイアミ · MIAMI</span>
+              <h3>Wynwood Pop Kiosk</h3>
+              <p>2420 NW 2nd Ave, Miami · Grab-and-go plastic to-go cups &amp; Uji tin pantry.</p>
+              <div class="k-bar-loc__hours"><span>Daily · 8AM – 9PM</span><span style="color:var(--k-matcha);">● Open Now</span></div>
+            </div>
           </div>
         </div>
       </section>
     </main>
 
-    <footer class="s-footer">
-      <div class="s-container">
-        <div class="s-footer__grid">
+    <!-- MONUMENTAL ELECTRIC COBALT FOOTER -->
+    <footer class="k-footer">
+      <div class="k-wrap">
+        <div class="k-footer__top">
           <div>
-            <span class="s-logo" style="color:#ffffff;">SŌRA<span class="s-logo__leaf"></span></span>
-            <p style="color:rgba(246,251,254,0.72);font-size:0.88rem;margin-top:12px;">100% Original Shopify OS 2.0 Theme by Polygon Branding — designed for matcha bars, iced coffee cafés, boba &amp; tropical beverage brands.</p>
+            <span class="k-brand" style="color:#ffffff;">SŌRA <span style="color:rgba(255,255,255,0.8);">そら</span></span>
+            <p class="k-copy k-copy--inv" style="margin-top:12px;">
+              100% Original Shopify OS 2.0 Theme by Polygon Branding · crafted for matcha bars, iced coffee cafés, frappé counters &amp; modern drink brands.
+            </p>
           </div>
-          <div><h4>Cold Bar</h4><ul><li><a href="#menu">Mango Coco Matcha</a></li><li><a href="#menu">Strawberry Cloud</a></li><li><a href="#menu">Caramel Frappé</a></li><li><a href="#subscribe">Subscribe &amp; Save</a></li></ul></div>
-          <div><h4>Explore</h4><ul><li><a href="#guides">Pour Guides</a></li><li><a href="#club">Coastal Club</a></li><li><a href="#cafes">Café Locations</a></li><li><a href="atelier.html">View Atelier Theme &rarr;</a></li></ul></div>
           <div>
-            <h4>Join The Coastal Club</h4>
-            <p style="color:rgba(246,251,254,0.72);font-size:0.85rem;margin:0;">Get 15% off your first tropical matcha kit.</p>
-            <form class="s-news" onsubmit="event.preventDefault();alert('Demo club signup captured!');"><input type="email" placeholder="Email address" required><button type="submit" class="s-btn s-btn--sun" style="min-height:44px;padding:0 18px;">Join</button></form>
+            <h4>Cold Bar</h4>
+            <ul>
+              <li><a href="#drops">Seasonal Drops</a></li>
+              <li><a href="#coldbar">Matcha Menu</a></li>
+              <li><a href="#coldbar">Iced &amp; Frappé</a></li>
+              <li><a href="#pantry">At-Home Tins</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Bars</h4>
+            <ul>
+              <li><a href="#bars">Shibuya, Tokyo</a></li>
+              <li><a href="#bars">Roma Norte, CDMX</a></li>
+              <li><a href="#bars">Wynwood, Miami</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Drop Alerts</h4>
+            <p class="k-copy k-copy--inv">First dibs on limited berry &amp; mango seasonal cups.</p>
+            <form class="k-news" onsubmit="event.preventDefault();alert('Subscribed to SORA drop alerts!');">
+              <input type="email" placeholder="you@email.com" required>
+              <button type="submit" class="k-btn k-btn--white" style="min-height:44px;padding:0 18px;">Join</button>
+            </form>
           </div>
         </div>
-        <div style="padding-top:24px;font-size:0.78rem;color:rgba(246,251,254,0.52);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;">
-          <span>&copy; 2026 SŌRA · By Polygon Branding</span><span>100% Original Shopify OS 2.0 Theme</span>
+
+        <div class="k-footer__giant">SŌRA<span>そら</span></div>
+
+        <div class="k-footer__bot">
+          <span>&copy; 2026 SŌRA そら · By Polygon Branding</span>
+          <span>100% Original Shopify OS 2.0 Theme · Zero Paid Apps</span>
         </div>
       </div>
     </footer>
 
-    <!-- SLIDE-OUT BAG DRAWER -->
-    <div class="s-drawer" id="SBagDrawer" aria-hidden="true">
-      <div class="s-drawer__bg" data-sbag-close></div>
-      <aside class="s-drawer__panel" role="dialog" aria-modal="true" aria-label="Your Bag">
-        <div class="s-drawer__head">
-          <h2 class="s-serif" style="font-size:1.5rem;margin:0;">Your Bag (<span data-sbag-count>0</span>)</h2>
-          <button type="button" data-sbag-close style="background:none;border:none;font-size:1.2rem;cursor:pointer;">✕</button>
+    <!-- FLOATING SHOPIFY THEME CUSTOMIZER PREVIEWER (COLOR, SPLASHES & MOTION) -->
+    <button type="button" class="k-cust-trigger" id="KCustBtn" aria-expanded="false" aria-controls="KCustPanel">
+      <span class="k-cust-trigger__dot" aria-hidden="true"></span>Customize Theme
+    </button>
+    <aside class="k-cust-panel" id="KCustPanel" role="dialog" aria-label="Theme customization preview">
+      <div class="k-cust-head">
+        <strong>Shopify Theme Settings</strong>
+        <button type="button" id="KCustClose" style="background:none;border:none;cursor:pointer;color:var(--k-ink);" aria-label="Close customizer">✕</button>
+      </div>
+      <div class="k-cust-sec">
+        <label>Brand Color Palette</label>
+        <div class="k-cust-grid">
+          <button type="button" class="k-cbtn is-active" data-theme-pal="cobalt"><i style="background:#1245b8;"></i>Cobalt Pop</button>
+          <button type="button" class="k-cbtn" data-theme-pal="matcha"><i style="background:#1f6f3b;"></i>Kyoto Matcha</button>
+          <button type="button" class="k-cbtn" data-theme-pal="berry"><i style="background:#c42b62;"></i>Berry Cloud</button>
+          <button type="button" class="k-cbtn" data-theme-pal="espresso"><i style="background:#382215;"></i>Espresso Bar</button>
         </div>
-        <div class="s-drawer__ship">
-          <div id="SShipTxt">Add <strong>$55.00</strong> more for Free Coastal Shipping</div>
-          <div class="s-ship-track"><span class="s-ship-fill" id="SShipFill" style="width:0%;"></span></div>
+      </div>
+      <div class="k-cust-sec">
+        <label>Background Café Icons</label>
+        <div class="k-cust-grid">
+          <button type="button" class="k-cbtn is-active" data-bg-set="all">All Café Icons</button>
+          <button type="button" class="k-cbtn" data-bg-set="ice">Ice Cubes</button>
+          <button type="button" class="k-cbtn" data-bg-set="matcha">Matcha Icons</button>
+          <button type="button" class="k-cbtn" data-bg-set="coffee">Coffee Cups</button>
+          <button type="button" class="k-cbtn" data-bg-set="off">Off</button>
         </div>
-        <div class="s-drawer__body" id="SBagItems"></div>
-        <div class="s-drawer__foot">
-          <div style="display:flex;justify-content:space-between;font-size:1rem;"><span>Subtotal</span><strong id="SBagSub">$0.00</strong></div>
-          <button type="button" class="s-btn s-btn--primary s-btn--full" onclick="alert('In Shopify, this opens Shopify Checkout!')">Proceed to Checkout</button>
+      </div>
+      <div class="k-cust-sec">
+        <label>Icon Accent Color</label>
+        <div class="k-cust-grid">
+          <button type="button" class="k-cbtn is-active" data-icon-col="matcha"><i style="background:#5eb822;"></i>Matcha</button>
+          <button type="button" class="k-cbtn" data-icon-col="cobalt"><i style="background:#1245b8;"></i>Cobalt</button>
+          <button type="button" class="k-cbtn" data-icon-col="berry"><i style="background:#e86b99;"></i>Berry</button>
+          <button type="button" class="k-cbtn" data-icon-col="coffee"><i style="background:#7a431d;"></i>Coffee</button>
+        </div>
+      </div>
+      <div class="k-cust-sec">
+        <label>Scroll Motion</label>
+        <div class="k-cust-grid">
+          <button type="button" class="k-cbtn is-active" data-motion-lvl="playful">Playful</button>
+          <button type="button" class="k-cbtn" data-motion-lvl="subtle">Subtle</button>
+          <button type="button" class="k-cbtn" data-motion-lvl="off">Off</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- QUICK-ORDER DRAWER (HYBRID PICKUP + DTC SHIPPING) -->
+    <div class="k-drawer" id="KBagDrawer" aria-hidden="true">
+      <div class="k-drawer__bg" data-kbag-close></div>
+      <aside class="k-drawer__panel" role="dialog" aria-modal="true" aria-label="Quick Order Bag">
+        <div class="k-drawer__head">
+          <h2 class="k-price-lg" style="margin:0;color:var(--k-cobalt);">YOUR ORDER (<span data-kbag-count>0</span>)</h2>
+          <button type="button" data-kbag-close style="background:none;border:none;cursor:pointer;color:var(--k-ink);" aria-label="Close order drawer">✕</button>
+        </div>
+        <div class="k-drawer__bar">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+            <span id="KShipTxt">Pickup ready in <strong>6 mins</strong> · Or free shipping on kits over $55</span>
+          </div>
+          <div class="k-mode-pill" style="width:100%;display:grid;grid-template-columns:1fr 1fr;margin-bottom:8px;" role="group" aria-label="Order fulfillment">
+            <button type="button" class="k-mode-btn is-active" data-kmode="pickup">Pickup · 6m</button>
+            <button type="button" class="k-mode-btn" data-kmode="ship">Ship Kits</button>
+          </div>
+          <div class="k-drawer__track"><span class="k-drawer__fill" id="KShipFill" style="transform:scaleX(0.25);"></span></div>
+        </div>
+        <div class="k-drawer__body" id="KBagItems"></div>
+        <div class="k-drawer__foot">
+          <div class="k-disc-row" id="KDiscRow" style="display:none;">
+            <span>SŌRA Club (SORA15 · 15% Off)</span>
+            <span id="KDiscAmt">-$0.00</span>
+          </div>
+          <div class="k-price-lg" style="display:flex;justify-content:space-between;">
+            <span>Subtotal</span><strong id="KBagSub">$0.00</strong>
+          </div>
+          <button type="button" class="k-btn k-btn--cobalt k-btn--full" id="KCheckoutBtn" onclick="alert('In Shopify, this opens Express Checkout or Pickup Confirmation!')">Confirm 6-Min Pickup Order</button>
         </div>
       </aside>
     </div>
 
-    <!-- FLOATING 1-CLICK PALETTE + HERO CREATIVE SWITCHER -->
-    <div class="demo-bar">
-      <span>Style:</span>
-      <button type="button" class="demo-btn is-active" data-spal="coastal"><span class="demo-dot" style="background:#0d62b2;"></span>Coastal Surf</button>
-      <button type="button" class="demo-btn" data-spal="tulum"><span class="demo-dot" style="background:#2d6a3e;"></span>Tulum Sand</button>
-      <button type="button" class="demo-btn" data-spal="berry"><span class="demo-dot" style="background:#d94f70;"></span>Berry Matcha</button>
-      <button type="button" class="demo-btn" data-spal="midnight"><span class="demo-dot" style="background:#12181c;"></span>Midnight Café</button>
-      <span class="demo-sep"></span>
-      <button type="button" class="demo-btn" id="SHeroToggle">Hero: Splash Art ✦</button>
-    </div>
-
     <script>
       (function () {
-        // 1-Click Brand Palettes
-        const PALETTES = {
-          coastal:  { dark: false, bg:'#f6fbfe', surf:'#e8f4fb', card:'#ffffff', ink:'#0c2c4a', muted:'#43627d', ocean:'#0d62b2', matcha:'#2f8b28', sun:'#f59a1a' },
-          tulum:    { dark: false, bg:'#faf6ee', surf:'#f2eadc', card:'#ffffff', ink:'#1a231c', muted:'#5b675e', ocean:'#2d6a3e', matcha:'#2d6a3e', sun:'#d98236' },
-          berry:    { dark: false, bg:'#fff8f9', surf:'#fcebef', card:'#ffffff', ink:'#2d1620', muted:'#704c5a', ocean:'#c83d63', matcha:'#2f8b28', sun:'#f4972a' },
-          midnight: { dark: true,  bg:'#10161a', surf:'#182127', card:'#1c262d', ink:'#f4f7f9', muted:'#a4b7c4', ocean:'#58b947', matcha:'#48a832', sun:'#f5a623' }
+        const DROPS = {
+          mango: {
+            sub: 'MANGO COCO DROP',
+            desc: 'Electric first-harvest Uji matcha layered over ripe Alphonso mango puree, cold coconut milk, and thick whipped coco cloud foam. Served ice-cold in our signature to-go cup.',
+            img: 'sora-demo-images/mango-matcha.jpg',
+            stamp: 'SEASONAL DROP 01',
+            jp: 'マンゴー抹茶',
+            title: 'Mango Coco Matcha',
+            capSub: 'Uji Ceremonial · Plant-Based',
+            layers: ['Coco Foam', 'Uji Matcha', 'Mango Puree'],
+            price: 750,
+            temp: 'ICED · 16OZ TO-GO CUP'
+          },
+          berry: {
+            sub: 'XOXO BERRY CLOUD',
+            desc: 'Crushed ruby strawberry puree, chilled coconut oat milk over clear ice, vibrant ceremonial matcha, and whipped berry foam dusted with coconut flakes.',
+            img: 'sora-demo-images/strawberry-matcha.jpg',
+            stamp: 'SEASONAL DROP 02',
+            jp: 'いちごクラウド',
+            title: 'XOXO Berry Cloud Matcha',
+            capSub: 'Real Ruby Strawberry · Oat Cloud',
+            layers: ['Pink Foam', 'Uji Matcha', 'Berry Puree'],
+            price: 775,
+            temp: 'ICED · 16OZ TO-GO CUP'
+          },
+          frappe: {
+            sub: 'CARAMEL COCO FRAPPÉ',
+            desc: 'Double-shot cold espresso blended silky-smooth with toasted coconut oat milk, golden sea-salt caramel ribbons, and velvety cocoa cold foam.',
+            img: 'sora-demo-images/iced-frappe.jpg',
+            stamp: 'COLD COFFEE DROP 03',
+            jp: 'ココナッツフラッペ',
+            title: 'Caramel Coco Frappé',
+            capSub: 'Double Espresso · Cold Foam',
+            layers: ['Cocoa Foam', 'Caramel Swirl', 'Cold Coffee'],
+            price: 725,
+            temp: 'BLENDED · 16OZ TO-GO CUP'
+          }
         };
-        document.querySelectorAll('[data-spal]').forEach((btn) => {
-          btn.addEventListener('click', () => {
-            document.querySelectorAll('[data-spal]').forEach((b) => b.classList.remove('is-active'));
-            btn.classList.add('is-active');
-            const p = PALETTES[btn.dataset.spal];
-            document.documentElement.classList.toggle('is-dark', p.dark);
-            const r = document.documentElement.style;
-            r.setProperty('--s-bg', p.bg); r.setProperty('--s-surface', p.surf);
-            r.setProperty('--s-card', p.card); r.setProperty('--s-ink', p.ink);
-            r.setProperty('--s-muted', p.muted); r.setProperty('--s-ocean', p.ocean);
-            r.setProperty('--s-matcha', p.matcha); r.setProperty('--s-sun', p.sun);
-          });
-        });
 
-        // 1-Click Hero Creative Toggle (Happy Coastal Model <-> Dynamic Matcha Splash)
-        let splashMode = false;
-        const heroImg = document.getElementById('SHeroImg');
-        const heroBtn = document.getElementById('SHeroToggle');
-        if (heroBtn && heroImg) {
-          heroBtn.addEventListener('click', () => {
-            splashMode = !splashMode;
-            heroImg.src = splashMode ? 'sora-demo-images/hero-spill.jpg' : 'sora-demo-images/happy-model.jpg';
-            heroBtn.textContent = splashMode ? 'Hero: Coastal Model ✦' : 'Hero: Splash Art ✦';
-          });
-        }
+        const MENU = {
+          mango:  { title:'Mango Coco Matcha', price:750, img:'sora-demo-images/mango-matcha.jpg', desc:'Layered tropical mango nectar, chilled coconut milk, and freshly whisked ceremonial Uji matcha.', sweet:75, caf:88, url:'sora-product.html?item=mango' },
+          berry:  { title:'XOXO Berry Cloud Matcha', price:775, img:'sora-demo-images/strawberry-matcha.jpg', desc:'Crushed ruby strawberry puree, cold oat milk, Kyoto matcha, and fluffy pink cloud foam.', sweet:82, caf:84, url:'sora-product.html?item=berry' },
+          oat:    { title:'Signature Iced Matcha Latte', price:675, img:'sora-demo-images/iced-matcha.jpg', desc:'Pure double-whisked first-harvest Uji ceremonial matcha cascaded into silky barista oat milk.', sweet:35, caf:94, url:'sora-product.html?item=oat' },
+          frappe: { title:'Caramel Coco Espresso Frappé', price:725, img:'sora-demo-images/iced-frappe.jpg', desc:'Double-shot cold coffee blended with coconut cream, salted caramel, and cocoa cold foam.', sweet:78, caf:96, url:'sora-product.html?item=frappe' },
+          dirty:  { title:'Dirty Brown-Sugar Matcha', price:795, img:'sora-demo-images/hero-spill.jpg', desc:'Dark brown-sugar glaze + pulled espresso + vibrant electric matcha splash over ice.', sweet:68, caf:98, url:'sora-product.html?item=dirty' }
+        };
 
-        // Gallery Thumbs
-        const mainImg = document.getElementById('SMainImg');
-        document.querySelectorAll('[data-sthumb]').forEach((t) => {
-          t.addEventListener('click', () => {
-            document.querySelectorAll('[data-sthumb]').forEach((x) => x.classList.remove('is-active'));
-            t.classList.add('is-active');
-            mainImg.src = t.dataset.sthumb;
-            mainImg.style.objectPosition = t.dataset.spos || '50% 50%';
-          });
-        });
-
-        // Subscribe & Save 15% vs One-Time Calculator
-        let baseCents = 3600;
-        let sizeLabel = '30g Tin';
-        let plan = 'sub';
         const fmt = (c) => '$' + (c / 100).toFixed(2);
-        const buyPrice = document.getElementById('SBuyPrice');
-        const buyComp = document.getElementById('SBuyCompare');
-        const buySave = document.getElementById('SBuySave');
-        const subPlanPrice = document.getElementById('SSubPlanPrice');
-        const oncePlanPrice = document.getElementById('SOncePlanPrice');
-        const subMeta = document.getElementById('SSubMeta');
-        const mainAdd = document.getElementById('SMainAdd');
-        const freqSel = document.getElementById('SFreq');
+        let activeDrop = DROPS.mango;
+        let activeMenu = MENU.mango;
+        let pantryPlan = 'sub';
 
-        function syncBuyBox() {
-          const subCents = Math.round(baseCents * 0.85);
-          subPlanPrice.textContent = fmt(subCents);
-          oncePlanPrice.textContent = fmt(baseCents);
-          if (plan === 'sub') {
-            buyPrice.textContent = fmt(subCents);
-            buyComp.textContent = fmt(baseCents);
-            buyComp.style.display = 'inline';
-            buySave.style.display = 'inline-block';
-            subMeta.style.display = 'flex';
-            mainAdd.textContent = 'Subscribe & Add to Bag — ' + fmt(subCents);
-          } else {
-            buyPrice.textContent = fmt(baseCents);
-            buyComp.style.display = 'none';
-            buySave.style.display = 'none';
-            subMeta.style.display = 'none';
-            mainAdd.textContent = 'Add to Bag — ' + fmt(baseCents);
+        // 1. Hero 3-Drop Live Switcher
+        const stageImg = document.getElementById('KStageImg');
+        document.querySelectorAll('[data-kdrop]').forEach((tab) => {
+          tab.addEventListener('click', () => {
+            document.querySelectorAll('[data-kdrop]').forEach((t) => {
+              const on = t === tab;
+              t.classList.toggle('is-active', on);
+              t.setAttribute('aria-selected', String(on));
+            });
+            activeDrop = DROPS[tab.dataset.kdrop];
+            stageImg.src = activeDrop.img;
+            document.getElementById('KStageSubhead').textContent = activeDrop.sub;
+            document.getElementById('KStageDesc').textContent = activeDrop.desc;
+            document.getElementById('KStageStamp').textContent = activeDrop.stamp;
+            document.getElementById('KStageJp').textContent = activeDrop.jp;
+            document.getElementById('KStageCapTitle').textContent = activeDrop.title;
+            document.getElementById('KStageCapSub').textContent = activeDrop.capSub;
+            document.getElementById('KStageTemp').textContent = activeDrop.temp;
+            document.getElementById('KStageLayers').innerHTML = activeDrop.layers.map((l) => `<span class="k-layer-pill">${l}</span>`).join('');
+            document.getElementById('KStageOrderBtn').textContent = 'Order This Drop · ' + fmt(activeDrop.price);
+          });
+        });
+
+        // 2. Cold Bar Board Filter & Live Sticky Cup Preview / Mobile Staggered Accordion
+        document.querySelectorAll('[data-kcat]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            document.querySelectorAll('[data-kcat]').forEach((b) => b.classList.toggle('is-active', b === btn));
+            const cat = btn.dataset.kcat;
+            let firstVisible = null;
+            document.querySelectorAll('.k-board-row').forEach((row) => {
+              const show = row.dataset.ktags.includes(cat);
+              row.style.display = show ? '' : 'none';
+              if (show && !firstVisible) firstVisible = row;
+            });
+            if (firstVisible) showPreview(firstVisible.dataset.kitem, firstVisible);
+          });
+        });
+
+        function showPreview(key, rowEl) {
+          activeMenu = MENU[key] || MENU.mango;
+          document.querySelectorAll('.k-board-row').forEach((r) => r.classList.toggle('is-active', r === rowEl));
+          const pImg = document.getElementById('KPrevImg');
+          pImg.src = activeMenu.img;
+          pImg.style.objectPosition = key === 'dirty' ? '82% 52%' : '50% 50%';
+          document.getElementById('KPrevTitle').textContent = activeMenu.title;
+          document.getElementById('KPrevPrice').textContent = fmt(activeMenu.price);
+          document.getElementById('KPrevDesc').textContent = activeMenu.desc;
+          document.getElementById('KPrevSweetTxt').textContent = activeMenu.sweet + '%';
+          document.getElementById('KPrevSweet').style.transform = 'scaleX(' + (activeMenu.sweet / 100) + ')';
+          document.getElementById('KPrevCafTxt').textContent = activeMenu.caf + '%';
+          document.getElementById('KPrevCaf').style.transform = 'scaleX(' + (activeMenu.caf / 100) + ')';
+          document.getElementById('KPrevAdd').textContent = 'Add to Order · ' + fmt(activeMenu.price);
+          document.getElementById('KPrevLink').href = activeMenu.url;
+        }
+        document.querySelectorAll('.k-board-row').forEach((row) => {
+          row.addEventListener('mouseenter', () => { if (window.innerWidth > 760) showPreview(row.dataset.kitem, row); });
+          row.addEventListener('click', (e) => { if (!e.target.closest('button, a')) showPreview(row.dataset.kitem, row); });
+        });
+
+        // 3. Pantry Subscribe & Save 15% Toggle
+        const pantryAdd = document.getElementById('KPantryAdd');
+        document.querySelectorAll('[data-kpantry]').forEach((pill) => {
+          pill.addEventListener('click', () => {
+            pantryPlan = pill.dataset.kpantry;
+            document.querySelectorAll('[data-kpantry]').forEach((p) => p.classList.toggle('is-active', p === pill));
+            pantryAdd.textContent = pantryPlan === 'sub' ? 'Subscribe & Add Tin · $30.60' : 'Add 30g Uji Tin · $36.00';
+          });
+        });
+
+        // 4. Pickup / Ship Mode Pill (syncs header + bag drawer + jumps to section)
+        let shipMode = localStorage.getItem('sora_mode') || 'pickup';
+        function applyShipMode(mode, shouldScroll) {
+          shipMode = mode;
+          localStorage.setItem('sora_mode', mode);
+          document.querySelectorAll('[data-kmode]').forEach((x) => x.classList.toggle('is-active', x.dataset.kmode === mode));
+          const tempEl = document.getElementById('KStageTemp');
+          if (tempEl) tempEl.textContent = mode === 'ship' ? 'NATIONWIDE SHIPPING · FREE $55+' : activeDrop.temp;
+          const ckBtn = document.getElementById('KCheckoutBtn');
+          if (ckBtn) ckBtn.textContent = mode === 'ship' ? 'Checkout Shipped Order' : 'Confirm 6-Min Pickup Order';
+          renderBag();
+          if (shouldScroll) {
+            const target = document.getElementById(mode === 'ship' ? 'pantry' : 'coldbar');
+            if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
           }
         }
-        document.querySelectorAll('[data-ssize]').forEach((b) => {
+        document.querySelectorAll('[data-kmode]').forEach((b) => {
           b.addEventListener('click', () => {
-            document.querySelectorAll('[data-ssize]').forEach((x) => x.classList.toggle('is-active', x === b));
-            baseCents = Number(b.dataset.sbase);
-            sizeLabel = b.dataset.ssize === '100g' ? '100g Barista Pouch' : '30g Tin';
-            syncBuyBox();
-          });
-        });
-        document.querySelectorAll('[data-splan]').forEach((opt) => {
-          opt.addEventListener('click', (e) => {
-            if (e.target.tagName === 'SELECT') return;
-            plan = opt.dataset.splan;
-            document.querySelectorAll('[data-splan]').forEach((x) => x.classList.toggle('is-active', x === opt));
-            syncBuyBox();
-          });
-        });
-        syncBuyBox();
-
-        // Café Locations Tabs
-        const LOCS = {
-          bali:  { badge:'OPEN DAILY · 7AM – 6PM', name:'SŌRA Canggu — Echo Beach Bar', addr:'Jl. Pantai Batu Mejan 88, Canggu, Bali · Steps from the surf break.', drink:'Mango Coco Matcha Cloud', hours:'Daily · 7:00 AM – 6:00 PM', img:'sora-demo-images/cafe-tropical.jpg' },
-          tulum: { badge:'OPEN DAILY · 8AM – 7PM', name:'SŌRA Tulum — Zona Hotelera', addr:'Carr. Tulum-Boca Paila Km 7.5, Quintana Roo · Open-air palm courtyard.', drink:'Strawberry Cloud Matcha', hours:'Daily · 8:00 AM – 7:00 PM', img:'sora-demo-images/happy-model.jpg' },
-          miami: { badge:'OPEN DAILY · 7:30AM – 8PM', name:'SŌRA Miami — South of Fifth', addr:'214 Ocean Drive, Miami Beach · Cold-bar matcha & espresso frappé lounge.', drink:'Salted Caramel Coco Frappé', hours:'Daily · 7:30 AM – 8:00 PM', img:'sora-demo-images/happy-friends.jpg' }
-        };
-        document.querySelectorAll('[data-sloc]').forEach((tab) => {
-          tab.addEventListener('click', () => {
-            document.querySelectorAll('[data-sloc]').forEach((x) => x.classList.toggle('is-active', x === tab));
-            const l = LOCS[tab.dataset.sloc];
-            document.getElementById('SLocBadge').textContent = l.badge;
-            document.getElementById('SLocName').textContent = l.name;
-            document.getElementById('SLocAddr').textContent = l.addr;
-            document.getElementById('SLocDrink').textContent = l.drink;
-            document.getElementById('SLocHours').textContent = l.hours;
-            document.getElementById('SLocImg').src = l.img;
+            const insideDrawer = !!b.closest('#KBagDrawer');
+            applyShipMode(b.dataset.kmode, !insideDrawer);
           });
         });
 
-        // Bag Drawer + Mobile Nav
+        // 5. Quick-Order Bag Drawer, Live 15% Club Discount & Mobile Nav
         const bag = [];
-        const drawer = document.getElementById('SBagDrawer');
-        const mobNav = document.getElementById('SMobNav');
-        const itemsEl = document.getElementById('SBagItems');
-        const subEl = document.getElementById('SBagSub');
-        const shipTxt = document.getElementById('SShipTxt');
-        const shipFill = document.getElementById('SShipFill');
+        let discountActive = localStorage.getItem('sora_disc_15') === '1';
+        const drawer = document.getElementById('KBagDrawer');
+        const mobNav = document.getElementById('KMobNav');
         const openBag = () => { drawer.classList.add('is-open'); drawer.setAttribute('aria-hidden', 'false'); };
         const closeBag = () => { drawer.classList.remove('is-open'); drawer.setAttribute('aria-hidden', 'true'); };
-        const openMenu = () => { mobNav.classList.add('is-open'); mobNav.setAttribute('aria-hidden', 'false'); };
-        const closeMenu = () => { mobNav.classList.remove('is-open'); mobNav.setAttribute('aria-hidden', 'true'); };
+        const openMob = () => { mobNav.classList.add('is-open'); mobNav.setAttribute('aria-hidden', 'false'); };
+        const closeMob = () => { mobNav.classList.remove('is-open'); mobNav.setAttribute('aria-hidden', 'true'); };
 
         document.addEventListener('click', (e) => {
-          if (e.target.closest('[data-sbag-open]')) openBag();
-          if (e.target.closest('[data-sbag-close]')) closeBag();
-          if (e.target.closest('[data-smenu-open]')) openMenu();
-          if (e.target.closest('[data-smenu-close]')) closeMenu();
+          if (e.target.closest('[data-kbag-open]')) openBag();
+          if (e.target.closest('[data-kbag-close]')) closeBag();
+          if (e.target.closest('[data-kmob-open]')) openMob();
+          if (e.target.closest('[data-kmob-close]')) closeMob();
         });
-        document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeBag(); closeMenu(); } });
+        document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeBag(); closeMob(); } });
 
         function renderBag() {
           const count = bag.reduce((s, i) => s + i.qty, 0);
-          const total = bag.reduce((s, i) => s + i.price * i.qty, 0);
-          document.querySelectorAll('[data-sbag-count]').forEach((el) => (el.textContent = count));
-          subEl.textContent = fmt(total);
-          if (total >= 5500) {
-            shipTxt.innerHTML = '✓ Free Coastal Express Shipping Unlocked';
-            shipFill.style.width = '100%';
-          } else {
-            shipTxt.innerHTML = 'Add <strong>' + fmt(5500 - total) + '</strong> more for Free Coastal Shipping';
-            shipFill.style.width = Math.round((total / 5500) * 100) + '%';
+          const rawTotal = bag.reduce((s, i) => s + i.price * i.qty, 0);
+          const discCents = discountActive ? Math.round(rawTotal * 0.15) : 0;
+          const total = rawTotal - discCents;
+          document.querySelectorAll('[data-kbag-count]').forEach((el) => (el.textContent = count));
+          document.getElementById('KBagSub').textContent = fmt(total);
+          const dRow = document.getElementById('KDiscRow');
+          if (dRow) {
+            if (discountActive && rawTotal > 0) {
+              dRow.style.display = 'flex';
+              document.getElementById('KDiscAmt').textContent = '-' + fmt(discCents);
+            } else {
+              dRow.style.display = 'none';
+            }
           }
+          const barTxt = document.getElementById('KShipTxt');
+          const barFill = document.getElementById('KShipFill');
+          if (shipMode === 'pickup') {
+            barTxt.innerHTML = 'Blue Counter Pickup · Ready in <strong>6 mins</strong> (No line)';
+            barFill.style.transform = count ? 'scaleX(1)' : 'scaleX(0.25)';
+          } else if (total >= 5500) {
+            barTxt.innerHTML = '✓ Free Nationwide Express Shipping Unlocked';
+            barFill.style.transform = 'scaleX(1)';
+          } else {
+            barTxt.innerHTML = 'Add <strong>' + fmt(5500 - total) + '</strong> more for Free Kit Shipping';
+            barFill.style.transform = 'scaleX(' + Math.min(1, total / 5500) + ')';
+          }
+          const itemsEl = document.getElementById('KBagItems');
           if (!bag.length) {
-            itemsEl.innerHTML = '<p style="text-align:center;color:var(--s-muted);padding:40px 0;">Your bag is empty — pour something fresh.</p>';
+            itemsEl.innerHTML = '<p style="text-align:center;color:var(--k-muted);padding:44px 0;">Your tray is empty · tap any cold cup to add.</p>';
             return;
           }
           itemsEl.innerHTML = bag.map((it, i) => `
-            <div class="s-citem">
+            <div class="k-citem">
               <img src="${it.img}" alt="${it.title}">
               <div style="flex:1;display:flex;flex-direction:column;gap:4px;">
-                <strong style="font-family:var(--s-font-display);font-size:1rem;">${it.title}</strong>
-                <span style="font-size:0.76rem;color:var(--s-muted);">${it.variant}</span>
+                <strong style="font-family:var(--k-display);font-size:0.86rem;color:var(--k-cobalt);">${it.title}</strong>
+                <span style="font-size:0.76rem;color:var(--k-muted);">${it.variant}</span>
                 <div style="display:flex;justify-content:space-between;align-items:center;margin-top:auto;">
-                  <div class="s-qty">
-                    <button type="button" onclick="window._sQty(${i},-1)">−</button>
+                  <div class="k-qty">
+                    <button type="button" onclick="window._kQty(${i},-1)">−</button>
                     <span>${it.qty}</span>
-                    <button type="button" onclick="window._sQty(${i},1)">+</button>
+                    <button type="button" onclick="window._kQty(${i},1)">+</button>
                   </div>
                   <strong>${fmt(it.price * it.qty)}</strong>
                 </div>
               </div>
             </div>`).join('');
         }
+        function popBadges() {
+          document.querySelectorAll('[data-kbag-count]').forEach((el) => {
+            el.classList.remove('is-pop');
+            void el.offsetWidth;
+            el.classList.add('is-pop');
+          });
+        }
         function add(title, variant, price, img) {
           const f = bag.find((x) => x.title === title && x.variant === variant);
           if (f) f.qty++; else bag.push({ title, variant, price, img, qty: 1 });
-          renderBag(); openBag();
+          renderBag(); popBadges(); openBag();
         }
-        window._sQty = (i, d) => { bag[i].qty += d; if (bag[i].qty <= 0) bag.splice(i, 1); renderBag(); };
+        window._kQty = (i, d) => { bag[i].qty += d; if (bag[i].qty <= 0) bag.splice(i, 1); renderBag(); };
 
-        document.querySelectorAll('[data-sadd]').forEach((b) => {
-          b.addEventListener('click', () => add(b.dataset.sadd, b.dataset.svar, Number(b.dataset.sprice), b.dataset.simg));
-        });
-        mainAdd.addEventListener('click', () => {
-          const finalPrice = plan === 'sub' ? Math.round(baseCents * 0.85) : baseCents;
-          const v = plan === 'sub' ? sizeLabel + ' · ' + freqSel.value + ' (-15%)' : sizeLabel + ' · One-Time';
-          add('Uji First-Harvest Matcha', v, finalPrice, 'sora-demo-images/matcha-tin.jpg');
-        });
+        // 6. Scroll Progress Bar, Continuous Scroll-Linked Reveals, Multi-Plane Depth & Floating Café Icons
+        const scrollBar = document.getElementById('KScrollBar');
+        const orbs = Array.from(document.querySelectorAll('[data-kparallax]'));
+        const depthEls = Array.from(document.querySelectorAll('[data-kscroll]'));
+        const revealEls = Array.from(document.querySelectorAll('[data-kreveal]'));
+        document.documentElement.classList.add('k-js-reveal');
+        let rafPending = false;
+        const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
 
-        // Scroll-Reveal Stagger Animations
-        const revealEls = document.querySelectorAll('[data-reveal]');
-        if (revealEls.length && 'IntersectionObserver' in window) {
-          document.documentElement.classList.add('js-reveal');
-          const io = new IntersectionObserver((entries) => {
-            entries.forEach((entry) => {
-              if (entry.isIntersecting) { entry.target.classList.add('is-visible'); io.unobserve(entry.target); }
-            });
-          }, { threshold: 0.02, rootMargin: '0px 0px -10px 0px' });
+        function onScrollFrame() {
+          rafPending = false;
+          const vh = window.innerHeight || 800;
+          const docH = document.documentElement.scrollHeight;
+          const max = Math.max(1, docH - vh);
+          const prog = clamp(window.scrollY / max, 0, 1);
+          if (scrollBar) scrollBar.style.transform = 'scaleX(' + prog + ')';
+
+          const mode = document.documentElement.getAttribute('data-motion') || 'playful';
+          if (mode === 'off') {
+            orbs.forEach((o) => { o.style.transform = ''; });
+            depthEls.forEach((el) => { el.style.transform = ''; });
+            revealEls.forEach((el) => { el._kTy = 0; el.style.opacity = ''; el.style.transform = ''; });
+            return;
+          }
+
+          const mult = mode === 'subtle' ? 0.35 : 1;
+          const atBottom = window.scrollY + vh >= docH - 40;
+
+          // Continuous scroll-scrubbed reveal + opacity as each section enters viewport (feedback-free)
           revealEls.forEach((el) => {
-            if (el.getBoundingClientRect().top < window.innerHeight * 0.96) el.classList.add('is-visible');
-            else io.observe(el);
+            const rect = el.getBoundingClientRect();
+            const baseTop = rect.top - (el._kTy || 0);
+            const staggerMs = parseFloat(el.style.getPropertyValue('--kstagger')) || 0;
+            const staggerPx = staggerMs * 0.35;
+            // Scrubs smoothly 0 -> 1 as element travels from bottom edge up to mid-lower viewport
+            const raw = atBottom
+              ? 1
+              : clamp((vh * 0.98 - baseTop - staggerPx) / (vh * 0.44), 0, 1);
+            const eased = 1 - Math.pow(1 - raw, 2.1);
+
+            const minOp = mode === 'subtle' ? 0.38 : 0.06;
+            const maxY = mode === 'subtle' ? 22 : 58;
+            const minSc = mode === 'subtle' ? 0.985 : 0.94;
+
+            const op = minOp + (1 - minOp) * eased;
+            const ty = maxY * (1 - eased);
+            const sc = minSc + (1 - minSc) * eased;
+            el._kTy = ty;
+
+            el.style.opacity = op.toFixed(3);
+            el.style.transform = `translate3d(0, ${ty.toFixed(1)}px, 0) scale(${sc.toFixed(3)})`;
+          });
+
+          // Floating 3D ice cubes, iced coffee cups & matcha icons — noticeable parallax + drift + rotation
+          orbs.forEach((orb, idx) => {
+            const rect = orb.parentElement.getBoundingClientRect();
+            const norm = clamp((vh * 0.5 - (rect.top + rect.height * 0.5)) / vh, -1.2, 1.2);
+            const speed = Number(orb.dataset.kparallax || 0.16);
+            const dir = speed >= 0 ? 1 : -1;
+            const y = norm * Math.abs(speed) * 620 * dir * mult;
+            const x = Math.sin(norm * 2.2 + idx * 1.4) * 20 * mult;
+            const rot = norm * 32 * dir * mult;
+            const sc = 1 + Math.sin(norm * 1.8 + idx) * 0.09 * mult;
+            orb.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0) rotate(${rot.toFixed(1)}deg) scale(${sc.toFixed(3)})`;
+          });
+
+          // Multi-plane scroll depth on posters, giant heart & pantry cards
+          depthEls.forEach((el) => {
+            const kind = el.dataset.kscroll;
+            const host = el.closest('section, article, .k-poster-card, .k-poster-feature, .k-pantry-media') || el;
+            const rect = host.getBoundingClientRect();
+            const p = clamp((vh - rect.top) / (vh + rect.height), 0, 1);
+            const c = (p - 0.5) * 2;
+
+            if (kind === 'hero') {
+              const hp = clamp(window.scrollY / Math.max(1, vh * 0.9), 0, 1);
+              const ty = hp * 42 * mult;
+              const sc = 1 + hp * 0.09 * mult;
+              el.style.transform = `translate3d(0, ${ty.toFixed(1)}px, 0) scale(${sc.toFixed(3)})`;
+            } else if (kind === 'heart') {
+              const sc = 1 + c * 0.14 * mult;
+              const rot = c * 14 * mult;
+              const ty = c * -26 * mult;
+              el.style.transform = `translate3d(0, ${ty.toFixed(1)}px, 0) rotate(${rot.toFixed(1)}deg) scale(${sc.toFixed(3)})`;
+            } else if (kind === 'lift') {
+              const ty = c * -42 * mult;
+              const rot = c * -2.2 * mult;
+              el.style.transform = `translate3d(0, ${ty.toFixed(1)}px, 0) rotate(${rot.toFixed(2)}deg)`;
+            } else if (kind === 'zoom') {
+              const sc = 1.04 + c * 0.07 * mult;
+              const ty = c * 18 * mult;
+              el.style.transform = `translate3d(0, ${ty.toFixed(1)}px, 0) scale(${sc.toFixed(3)})`;
+            } else if (kind === 'up' || kind === 'down') {
+              const sign = kind === 'up' ? -1 : 1;
+              const ty = c * 38 * sign * mult;
+              el.style.transform = `translate3d(0, ${ty.toFixed(1)}px, 0)`;
+            }
           });
         }
-        renderBag();
+        window.addEventListener('scroll', () => {
+          if (!rafPending) { rafPending = true; requestAnimationFrame(onScrollFrame); }
+        }, { passive: true });
+        window.addEventListener('resize', () => {
+          if (!rafPending) { rafPending = true; requestAnimationFrame(onScrollFrame); }
+        }, { passive: true });
+        onScrollFrame();
+
+        // 7. Live Shopify Merchant Theme Customizer Previewer
+        const THEME_PALS = {
+          cobalt:   { cobalt:'#1245b8', deep:'#0b2f85', soft:'#e6eeff', ice:'#f3f6fc', ink:'#0c1733', muted:'#4b5d82' },
+          matcha:   { cobalt:'#1f6f3b', deep:'#144c27', soft:'#e6f7eb', ice:'#f3faf5', ink:'#0f2617', muted:'#4b6b56' },
+          berry:    { cobalt:'#c42b62', deep:'#8a1a43', soft:'#fde7ef', ice:'#fff5f8', ink:'#2d101b', muted:'#7d4a5d' },
+          espresso: { cobalt:'#382215', deep:'#21120a', soft:'#f5ebe2', ice:'#faf6f2', ink:'#1f130c', muted:'#6e5749' }
+        };
+        const ICON_COLS = {
+          matcha: '#5eb822',
+          cobalt: '#1245b8',
+          berry:  '#e86b99',
+          coffee: '#7a431d'
+        };
+        const custBtn = document.getElementById('KCustBtn');
+        const custPanel = document.getElementById('KCustPanel');
+        const custClose = document.getElementById('KCustClose');
+        const toggleCust = (open) => {
+          custPanel.classList.toggle('is-open', open);
+          custBtn.setAttribute('aria-expanded', String(open));
+        };
+        custBtn.addEventListener('click', () => toggleCust(!custPanel.classList.contains('is-open')));
+        custClose.addEventListener('click', () => toggleCust(false));
+
+        function setPalette(k) {
+          const p = THEME_PALS[k] || THEME_PALS.cobalt;
+          const r = document.documentElement.style;
+          r.setProperty('--k-cobalt', p.cobalt); r.setProperty('--k-cobalt-deep', p.deep);
+          r.setProperty('--k-cobalt-soft', p.soft); r.setProperty('--k-ice', p.ice);
+          r.setProperty('--k-ink', p.ink); r.setProperty('--k-muted', p.muted);
+          document.querySelectorAll('[data-theme-pal]').forEach((b) => b.classList.toggle('is-active', b.dataset.themePal === k));
+          localStorage.setItem('sora_pal', k);
+        }
+        function setBgSet(k) {
+          document.documentElement.setAttribute('data-bgset', k);
+          document.querySelectorAll('[data-bg-set]').forEach((b) => b.classList.toggle('is-active', b.dataset.bgSet === k));
+          localStorage.setItem('sora_bgset', k);
+        }
+        function setIconCol(k) {
+          document.documentElement.style.setProperty('--k-splash', ICON_COLS[k] || ICON_COLS.matcha);
+          document.querySelectorAll('[data-icon-col]').forEach((b) => b.classList.toggle('is-active', b.dataset.iconCol === k));
+          localStorage.setItem('sora_iconcol', k);
+        }
+        function setMotion(k, interactive) {
+          document.documentElement.setAttribute('data-motion', k);
+          document.querySelectorAll('[data-motion-lvl]').forEach((b) => b.classList.toggle('is-active', b.dataset.motionLvl === k));
+          localStorage.setItem('sora_motion', k);
+          if (interactive) {
+            document.documentElement.classList.add('k-motion-switching');
+            setTimeout(() => document.documentElement.classList.remove('k-motion-switching'), 520);
+          }
+          onScrollFrame();
+        }
+
+        document.querySelectorAll('[data-theme-pal]').forEach((b) => b.addEventListener('click', () => setPalette(b.dataset.themePal)));
+        document.querySelectorAll('[data-bg-set]').forEach((b) => b.addEventListener('click', () => setBgSet(b.dataset.bgSet)));
+        document.querySelectorAll('[data-icon-col]').forEach((b) => b.addEventListener('click', () => setIconCol(b.dataset.iconCol)));
+        document.querySelectorAll('[data-motion-lvl]').forEach((b) => b.addEventListener('click', () => setMotion(b.dataset.motionLvl, true)));
+        setPalette(localStorage.getItem('sora_pal') || 'cobalt');
+        setBgSet(localStorage.getItem('sora_bgset') || 'all');
+        setIconCol(localStorage.getItem('sora_iconcol') || 'matcha');
+        setMotion(localStorage.getItem('sora_motion') || 'playful', false);
+
+        // Join Now 15% Discount Club Tool
+        document.querySelectorAll('[data-kvibe]').forEach((c) => {
+          c.addEventListener('click', () => {
+            document.querySelectorAll('[data-kvibe]').forEach((x) => x.classList.toggle('is-active', x === c));
+          });
+        });
+        const clubForm = document.getElementById('KClubForm');
+        const clubUnlocked = document.getElementById('KClubUnlocked');
+        if (clubForm && clubUnlocked) {
+          if (discountActive) { clubForm.style.display = 'none'; clubUnlocked.classList.add('is-open'); }
+          clubForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            discountActive = true;
+            localStorage.setItem('sora_disc_15', '1');
+            clubForm.style.display = 'none';
+            clubUnlocked.classList.add('is-open');
+            renderBag();
+          });
+        }
+        const copyBtn = document.getElementById('KCopyCode');
+        if (copyBtn) copyBtn.addEventListener('click', () => {
+          if (navigator.clipboard) navigator.clipboard.writeText('SORA15').catch(() => {});
+          copyBtn.textContent = 'Copied ✓';
+          setTimeout(() => (copyBtn.textContent = 'Copy Code'), 2000);
+        });
+        const applyBtn = document.getElementById('KApplyDisc');
+        if (applyBtn) applyBtn.addEventListener('click', () => {
+          discountActive = true;
+          localStorage.setItem('sora_disc_15', '1');
+          renderBag(); openBag();
+        });
+
+        document.querySelectorAll('[data-kadd]').forEach((b) => {
+          b.addEventListener('click', (e) => {
+            e.stopPropagation();
+            add(b.dataset.kadd, b.dataset.kvar, Number(b.dataset.kprice), b.dataset.kimg, e);
+          });
+        });
+        document.getElementById('KStageOrderBtn').addEventListener('click', (e) => {
+          add(activeDrop.title, '16oz Iced To-Go Cup', activeDrop.price, activeDrop.img, e);
+        });
+        document.getElementById('KPrevAdd').addEventListener('click', (e) => {
+          add(activeMenu.title, '16oz Iced To-Go Cup', activeMenu.price, activeMenu.img, e);
+        });
+        pantryAdd.addEventListener('click', (e) => {
+          if (pantryPlan === 'sub') add('Uji Ceremonial Matcha (30g)', 'Subscribe · Every 30 Days (-15%)', 3060, 'sora-demo-images/matcha-tin.jpg', e);
+          else add('Uji Ceremonial Matcha (30g)', 'One-Time Airtight Tin', 3600, 'sora-demo-images/matcha-tin.jpg', e);
+        });
+        applyShipMode(shipMode, false);
       })();
     </script>
   </body>
