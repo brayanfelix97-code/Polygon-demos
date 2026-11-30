@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Polygon Branding — Live Shopify OS 2.0 Theme Demos (2026–2027)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+      background: #08090d; color: #ffffff; min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 48px 20px 72px; }
+    .top { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px; margin-bottom: 42px; }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; letter-spacing: 0.14em; font-size: 0.95rem; text-transform: uppercase; }
+    .brand img { width: 38px; height: 38px; border-radius: 9px; }
+    .pill {
+      padding: 7px 14px; border-radius: 999px; font-size: 0.72rem; font-weight: 800;
+      letter-spacing: 0.12em; text-transform: uppercase;
+      background: rgba(149, 242, 92, 0.14); border: 1px solid #95f25c; color: #95f25c;
+    }
+    h1 { font-size: clamp(2.1rem, 5vw, 3.6rem); font-weight: 900; letter-spacing: -0.03em; line-height: 1.04; margin-bottom: 12px; }
+    .sub { color: #aeb4c2; font-size: 1.05rem; max-width: 58ch; margin-bottom: 38px; line-height: 1.55; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; }
+    .card {
+      background: #12141c; border: 1px solid rgba(255,255,255,0.14); border-radius: 16px;
+      overflow: hidden; display: flex; flex-direction: column;
+      transition: transform 180ms ease, border-color 180ms ease;
+    }
+    .card:hover { transform: translateY(-4px); border-color: #ffffff; }
+    .thumb { aspect-ratio: 16 / 10; overflow: hidden; background: #0a0b0f; }
+    .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .body { padding: 20px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+    .tag { font-size: 0.68rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #95f25c; }
+    .body h2 { font-size: 1.45rem; font-weight: 800; }
+    .body p { font-size: 0.9rem; color: #aeb4c2; line-height: 1.5; }
+    .acts { display: flex; gap: 10px; margin-top: auto; padding-top: 8px; }
+    .btn {
+      flex: 1; text-align: center; padding: 12px 14px; border-radius: 10px; text-decoration: none;
+      font-size: 0.78rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase;
+    }
+    .btn--pri { background: #ffffff; color: #08090d; }
+    .btn--sec { background: rgba(255,255,255,0.08); color: #ffffff; border: 1px solid rgba(255,255,255,0.2); }
+    footer { margin-top: 52px; padding-top: 22px; border-top: 1px solid rgba(255,255,255,0.12); color: #7e8494; font-size: 0.82rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <div class="brand"><img src="assets/logo-icon.png" alt="Polygon Branding"><span>Polygon Branding</span></div>
+      <span class="pill">2026–2027 · Live Interactive Demos</span>
+    </div>
+    <h1>Test Our Shopify OS 2.0 Themes Live.</h1>
+    <p class="sub">Click any theme below to test the desktop &amp; mobile layout, 1-click color palettes, product detail pages, shoppable lookbooks, and slide-out cart drawer before purchasing on Etsy.</p>
+
+    <div class="grid">
+      <article class="card">
+        <div class="thumb"><img src="kinetic-demo-images/hero.jpg" alt="KINETIC 2.0 Streetwear Theme"></div>
+        <div class="body">
+          <span class="tag">Urban Streetwear &amp; Drops</span>
+          <h2>KINETIC 2.0</h2>
+          <p>Brutalist drop storefront with S/M/L/XL quick-size cards, shoppable lookbook hotspots, 2-piece fit bundles &amp; mobile menu.</p>
+          <div class="acts">
+            <a href="streetwear.html" class="btn btn--pri">Live Demo &rarr;</a>
+            <a href="kinetic-product.html?item=hoodie" class="btn btn--sec">Product Page</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb"><img src="atelier-demo-images/hero.jpg" alt="ATELIER 2.0 Luxury Beauty Theme"></div>
+        <div class="body">
+          <span class="tag">Luxury Beauty &amp; Boutique</span>
+          <h2>ATELIER 2.0</h2>
+          <p>Quiet-luxury editorial theme with category bento grid, interactive shelfie pins, ritual duo bundles &amp; slide-out bag drawer.</p>
+          <div class="acts">
+            <a href="atelier.html" class="btn btn--pri">Live Demo &rarr;</a>
+            <a href="atelier-product.html?item=serum" class="btn btn--sec">Product Page</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb"><img src="product-images/00-original-hero-black-widescreen.jpg" alt="VOLT 2.0 Dark Tech Theme"></div>
+        <div class="body">
+          <span class="tag">Dark Tech &amp; 1-Product</span>
+          <h2>VOLT 2.0</h2>
+          <p>High-velocity dark mode theme with 90s CRT static reveal, color swatches, 2-pack gift bundles &amp; comparison tables.</p>
+          <div class="acts">
+            <a href="volt.html" class="btn btn--pri">Live Demo &rarr;</a>
+            <a href="volt-product.html?item=ans13" class="btn btn--sec">Product Page</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <footer>
+      <span>&copy; 2026 Polygon Branding · 100% Original Shopify OS 2.0 Themes</span>
+      <span>Need a custom theme? Message us on Etsy anytime.</span>
+    </footer>
+  </div>
+</body>
+</html>

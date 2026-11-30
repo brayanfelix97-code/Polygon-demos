@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>KINETIC — Urban Streetwear &amp; Drop Shopify 2.0 Theme (Live Preview)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="assets/kinetic-theme.css">
+  <style>
+    .demo-bar {
+      position: fixed;
+      bottom: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 9400;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 9px 16px;
+      border: 1.5px solid #ffffff;
+      background: #0a0a0a;
+      color: #ffffff;
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.45);
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .demo-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 11px;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: transparent;
+      color: #fff;
+      font-family: inherit;
+      font-size: 0.68rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .demo-btn.is-active {
+      background: #ffffff;
+      color: #0a0a0a;
+    }
+
+    @media (max-width: 760px) {
+      .demo-bar {
+        left: 10px;
+        right: 10px;
+        bottom: 10px;
+        transform: none;
+        width: auto;
+        padding: 7px 10px;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        justify-content: flex-start;
+        gap: 6px;
+        scrollbar-width: none;
+      }
+      .demo-bar::-webkit-scrollbar { display: none; }
+      .demo-bar > span { display: none; }
+      .demo-btn { flex: 0 0 auto; white-space: nowrap; padding: 6px 10px; font-size: 0.65rem; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="k-announce">DROP 04 LIVE NOW · <span>LIMITED 500GSM RUN</span> · FREE EXPRESS SHIPPING OVER $120 · EASY
+    30-DAY EXCHANGES</div>
+
+  <header class="k-header">
+    <div class="k-container k-header__inner">
+      <div class="k-header__left">
+        <button type="button" class="k-menu-btn" data-kmenu-open aria-label="Open menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>
+        </button>
+        <a href="#top" class="k-logo">KINETIC</a>
+      </div>
+      <nav class="k-nav">
+        <a href="#drop">Drop 04</a>
+        <a href="#featured">500GSM Hoodie</a>
+        <a href="#trust">Shipping &amp; Fit</a>
+        <a href="volt.html">VOLT</a>
+        <a href="atelier.html">ATELIER</a>
+      </nav>
+      <button type="button" class="k-bag-btn" data-k-open>BAG (<span data-k-count>0</span>)</button>
+    </div>
+  </header>
+
+  <!-- MOBILE NAVIGATION DRAWER -->
+  <div class="k-mobnav" id="KMobNav" aria-hidden="true">
+    <div class="k-mobnav__bg" data-kmenu-close></div>
+    <aside class="k-mobnav__panel" role="dialog" aria-modal="true" aria-label="Navigation menu">
+      <div class="k-mobnav__head">
+        <span class="k-logo" style="font-size:1.5rem;">KINETIC</span>
+        <button type="button" data-kmenu-close style="background:none;border:none;font-size:1.25rem;cursor:pointer;" aria-label="Close menu">✕</button>
+      </div>
+      <nav class="k-mobnav__links">
+        <a href="#drop" data-kmenu-close>Drop 04 Archive</a>
+        <a href="kinetic-product.html?item=hoodie">500GSM Boxy Hoodie</a>
+        <a href="kinetic-product.html?item=tee">320GSM Bone Tee</a>
+        <a href="kinetic-product.html?item=bomber">Matte Tech Bomber</a>
+        <a href="#featured" data-kmenu-close>2-Piece Fit Bundle</a>
+        <a href="#trust" data-kmenu-close>Shipping &amp; Fit</a>
+      </nav>
+      <div class="k-mobnav__foot">
+        <a href="kinetic-product.html?item=hoodie" class="k-btn k-btn--primary k-btn--full" style="min-height:44px;">Shop Drop 04 &rarr;</a>
+      </div>
+    </aside>
+  </div>
+
+  <main id="top">
+    <!-- BRUTALIST DROP HERO -->
+    <section class="k-hero">
+      <div class="k-hero__bg">
+        <img src="kinetic-demo-images/hero.jpg" alt="KINETIC Drop 04 Heavyweight Streetwear">
+        <div class="k-hero__scrim"></div>
+      </div>
+      <div class="k-container">
+        <div class="k-hero__content">
+          <span class="k-drop-pill"><span class="k-drop-dot"></span>DROP 04 // LIMITED ARCHIVE RELEASE</span>
+          <h1 class="k-hero__title">HEAVYWEIGHT<br>UNIFORM.</h1>
+          <p class="k-hero__sub">
+            500GSM French terry hoodies, drop-shoulder bone tees, and technical outerwear cut for an oversized
+            architectural silhouette. Once sold out, never restocked.
+          </p>
+          <div class="k-hero__actions">
+            <a href="#drop" class="k-btn k-btn--primary">Shop Drop 04 &rarr;</a>
+            <a href="#featured" class="k-btn k-btn--outline">2-Piece Fit Bundle</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TICKER -->
+    <div class="k-ticker">
+      <div class="k-ticker__track">
+        <span class="k-ticker__item">DROP 04 LIVE <span>//</span> 500GSM HEAVYWEIGHT COTTON <span>//</span> LIMITED
+          ARCHIVE RUN <span>//</span> FREE SHIPPING $120+ <span>//</span> 30-DAY EASY EXCHANGES <span>//</span></span>
+        <span class="k-ticker__item">DROP 04 LIVE <span>//</span> 500GSM HEAVYWEIGHT COTTON <span>//</span> LIMITED
+          ARCHIVE RUN <span>//</span> FREE SHIPPING $120+ <span>//</span> 30-DAY EASY EXCHANGES <span>//</span></span>
+      </div>
+    </div>
+
+    <!-- ASYMMETRIC CATEGORY BENTO GRID (KALLES-INSPIRED) -->
+    <section class="k-section" style="padding-block: 42px;">
+      <div class="k-container">
+        <div class="k-bento">
+          <a href="kinetic-product.html?item=hoodie" class="k-bento__item k-bento__item--tall">
+            <img src="kinetic-demo-images/hoodie.jpg" alt="500GSM Hoodies">
+            <span class="k-bento__label">500GSM HOODIES &rarr;</span>
+          </a>
+          <a href="kinetic-product.html?item=tee" class="k-bento__item">
+            <img src="kinetic-demo-images/tee.jpg" alt="320GSM Boxy Tees">
+            <span class="k-bento__label">320GSM TEES</span>
+          </a>
+          <a href="kinetic-product.html?item=cargo" class="k-bento__item">
+            <img src="kinetic-demo-images/hero.jpg" alt="Full Drop Lookbook">
+            <span class="k-bento__label">DROP 04 FITS</span>
+          </a>
+          <a href="kinetic-product.html?item=bomber" class="k-bento__item k-bento__item--tall">
+            <img src="kinetic-demo-images/jacket.jpg" alt="Technical Outerwear">
+            <span class="k-bento__label">TECH OUTERWEAR &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- DROP 04 CATALOG WITH QUICK-SIZE SELECTOR -->
+    <section id="drop" class="k-section">
+      <div class="k-container">
+        <div class="k-head">
+          <div>
+            <span class="k-kicker">LIMITED RELEASE · NO RESTOCKS</span>
+            <h2 class="k-title">DROP 04 ARCHIVE</h2>
+          </div>
+          <span
+            style="font-size:0.8rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--k-muted);">Select
+            size &amp; instant add</span>
+        </div>
+
+        <div class="k-grid-3">
+          <article class="k-pcard" data-card data-title="500GSM Washed Boxy Hoodie" data-price="11800"
+            data-img="kinetic-demo-images/hoodie.jpg">
+            <div class="k-pcard__media">
+              <a href="kinetic-product.html?item=hoodie" class="k-pcard__media-link">
+                <img src="kinetic-demo-images/hoodie.jpg" alt="500GSM Washed Boxy Hoodie">
+              </a>
+              <span class="k-pcard__tag k-pcard__tag--hot">LOW STOCK</span>
+            </div>
+            <div class="k-pcard__body">
+              <div class="k-pcard__top"><a href="kinetic-product.html?item=hoodie" class="k-pcard__title">500GSM Boxy
+                  Hoodie</a><span class="k-pcard__price">$118</span></div>
+              <div class="k-sizes">
+                <button type="button" class="k-size-btn" data-sz="S">S</button>
+                <button type="button" class="k-size-btn is-active" data-sz="M">M</button>
+                <button type="button" class="k-size-btn" data-sz="L">L</button>
+                <button type="button" class="k-size-btn" data-sz="XL">XL</button>
+              </div>
+              <button type="button" class="k-btn k-btn--primary k-btn--full" style="min-height:44px;margin-top:auto;"
+                data-card-add>Add to Bag</button>
+            </div>
+          </article>
+
+          <article class="k-pcard" data-card data-title="320GSM Bone Oversized Tee" data-price="5400"
+            data-img="kinetic-demo-images/tee.jpg">
+            <div class="k-pcard__media">
+              <a href="kinetic-product.html?item=tee" class="k-pcard__media-link">
+                <img src="kinetic-demo-images/tee.jpg" alt="320GSM Bone Oversized Tee">
+              </a>
+              <span class="k-pcard__tag">NEW DROP</span>
+            </div>
+            <div class="k-pcard__body">
+              <div class="k-pcard__top"><a href="kinetic-product.html?item=tee" class="k-pcard__title">320GSM Bone Boxy
+                  Tee</a><span class="k-pcard__price">$54</span></div>
+              <div class="k-sizes">
+                <button type="button" class="k-size-btn" data-sz="S">S</button>
+                <button type="button" class="k-size-btn" data-sz="M">M</button>
+                <button type="button" class="k-size-btn is-active" data-sz="L">L</button>
+                <button type="button" class="k-size-btn" data-sz="XL">XL</button>
+              </div>
+              <button type="button" class="k-btn k-btn--primary k-btn--full" style="min-height:44px;margin-top:auto;"
+                data-card-add>Add to Bag</button>
+            </div>
+          </article>
+
+          <article class="k-pcard" data-card data-title="Matte Tech Utility Bomber" data-price="16800"
+            data-img="kinetic-demo-images/jacket.jpg">
+            <div class="k-pcard__media">
+              <a href="kinetic-product.html?item=bomber" class="k-pcard__media-link">
+                <img src="kinetic-demo-images/jacket.jpg" alt="Matte Tech Utility Bomber">
+              </a>
+              <span class="k-pcard__tag">ARCHIVE 04</span>
+            </div>
+            <div class="k-pcard__body">
+              <div class="k-pcard__top"><a href="kinetic-product.html?item=bomber" class="k-pcard__title">Matte Tech
+                  Bomber</a><span class="k-pcard__price">$168</span></div>
+              <div class="k-sizes">
+                <button type="button" class="k-size-btn" data-sz="S">S</button>
+                <button type="button" class="k-size-btn" data-sz="M">M</button>
+                <button type="button" class="k-size-btn is-active" data-sz="L">L</button>
+                <button type="button" class="k-size-btn" data-sz="XL">XL</button>
+              </div>
+              <button type="button" class="k-btn k-btn--primary k-btn--full" style="min-height:44px;margin-top:auto;"
+                data-card-add>Add to Bag</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED DROP + 2-PIECE FIT BUNDLE -->
+    <section id="featured" class="k-section k-section--tint">
+      <div class="k-container">
+        <div class="k-buy-grid">
+          <div class="k-buy-img"><img src="kinetic-demo-images/hoodie.jpg" alt="500GSM Hoodie"></div>
+          <div class="k-buy-info">
+            <span class="k-kicker">SIGNATURE PIECE · DROP 04</span>
+            <h2 class="k-title">500GSM WASHED BOXY HOODIE</h2>
+            <div style="display:flex;align-items:baseline;gap:12px;">
+              <strong id="KBuyPrice" style="font-size:2rem;">$118.00</strong>
+              <s style="color:var(--k-muted);">$145.00</s>
+            </div>
+            <div class="k-stock-bar">
+              <div class="k-stock-top"><span>🔥 LIMITED RUN — 86% CLAIMED</span><span style="color:var(--k-hot);">NO
+                  RESTOCK</span></div>
+              <div class="k-stock-track"><span class="k-stock-fill"></span></div>
+            </div>
+            <div class="k-bundles">
+              <button type="button" class="k-bcard is-active" data-kbundle="1"><strong>1× Hoodie Only</strong><span
+                  style="font-size:0.78rem;opacity:0.75;">Standard Drop Price</span><strong>$118</strong></button>
+              <button type="button" class="k-bcard" data-kbundle="2"><strong>2× Fit Bundle (Save $25)</strong><span
+                  style="font-size:0.78rem;opacity:0.75;">Hoodie + 320GSM Bone Tee</span><strong>$147</strong></button>
+            </div>
+            <button type="button" class="k-btn k-btn--primary k-btn--full" id="KMainAdd">ADD TO BAG — $118.00</button>
+            <div class="k-guarantee">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3z" stroke="currentColor"
+                  stroke-width="1.8" />
+                <path d="M8.5 12.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              </svg>
+              <span><strong>30-Day Fit Guarantee:</strong> Free size exchanges &amp; hassle-free returns on unworn
+                pieces.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHOPPABLE LOOKBOOK HOTSPOTS -->
+    <section class="k-section">
+      <div class="k-container">
+        <div class="k-head">
+          <div>
+            <span class="k-kicker">INTERACTIVE LOOKBOOK // DROP 04</span>
+            <h2 class="k-title">SHOP THE EXACT FIT</h2>
+          </div>
+          <span style="font-size:0.78rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--k-muted);">Tap a pin to instant-add</span>
+        </div>
+        <div class="k-lookbook">
+          <img src="kinetic-demo-images/hero.jpg" alt="Shop the Kinetic Drop 04 Outfit">
+          <button type="button" class="k-pin is-active" style="left: 69%; top: 44%;" data-kpin="hoodie" aria-label="Shop 500GSM Washed Boxy Hoodie">+</button>
+          <button type="button" class="k-pin" style="left: 67%; top: 76%;" data-kpin="cargo" aria-label="Shop Archive Wide Utility Cargo">+</button>
+          <div class="k-lookcard">
+            <img id="KLookImg" src="kinetic-demo-images/hoodie.jpg" alt="Pinned piece">
+            <div class="k-lookcard__info">
+              <a id="KLookTitle" href="kinetic-product.html?item=hoodie" class="k-lookcard__title">500GSM BOXY HOODIE</a>
+              <strong id="KLookPrice">$118.00</strong>
+              <div class="k-lookcard__acts">
+                <button type="button" class="k-lookcard__add" id="KLookAdd">Quick Add (L)</button>
+                <a id="KLookView" href="kinetic-product.html?item=hoodie" class="k-lookcard__view">Details</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SVG TRUST BAR -->
+    <section id="trust" class="k-section" style="padding-block:44px;">
+      <div class="k-container">
+        <div class="k-trust-grid">
+          <div class="k-trust-card"><svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+              <path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3z" stroke="currentColor"
+                stroke-width="1.8" />
+              <path d="M8.5 12.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg><strong>30-Day Exchanges</strong><span>Instant size swaps</span></div>
+          <div class="k-trust-card"><svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+              <path d="M1 3h15v13H1zM16 8h4l3 3v5h-7V8z" stroke="currentColor" stroke-width="1.8" />
+              <circle cx="5.5" cy="18.5" r="2.5" stroke="currentColor" stroke-width="1.8" />
+              <circle cx="18.5" cy="18.5" r="2.5" stroke="currentColor" stroke-width="1.8" />
+            </svg><strong>Express Dispatch</strong><span>Free shipping $120+</span></div>
+          <div class="k-trust-card"><svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+              <rect x="4" y="11" width="16" height="10" rx="2" stroke="currentColor" stroke-width="1.8" />
+              <path d="M8 11V7a4 4 0 0 1 8 0v4" stroke="currentColor" stroke-width="1.8" />
+            </svg><strong>Secure Checkout</strong><span>Shop Pay &amp; Apple Pay</span></div>
+          <div class="k-trust-card"><svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+              <path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" stroke="currentColor" stroke-width="1.8" />
+            </svg><strong>500GSM Quality</strong><span>Heavyweight milled fleece</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="k-footer" style="padding-bottom:88px;">
+    <div class="k-container">
+      <div class="k-footer__grid">
+        <div><span class="k-logo" style="color:#fff;">KINETIC</span>
+          <p style="color:rgba(255,255,255,0.68);font-size:0.86rem;margin-top:10px;">100% Original Urban Streetwear
+            Shopify OS 2.0 Theme by Polygon Branding.</p>
+        </div>
+        <div>
+          <h4>Archive</h4>
+          <ul>
+            <li><a href="#drop">Drop 04</a></li>
+            <li><a href="#featured">Fit Bundles</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Themes</h4>
+          <ul>
+            <li><a href="volt.html">VOLT (Dark Tech)</a></li>
+            <li><a href="atelier.html">ATELIER (Luxury)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>SMS &amp; Early Access</h4>
+          <p style="color:rgba(255,255,255,0.68);font-size:0.84rem;margin:0;">Get the Drop 05 password 1 hour early.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CART DRAWER -->
+  <div class="k-drawer" id="KDrawer" aria-hidden="true">
+    <div class="k-drawer__bg" data-k-close></div>
+    <aside class="k-drawer__panel">
+      <div class="k-drawer__head">
+        <h2 class="k-display" style="font-size:1.45rem;">YOUR BAG (<span data-k-count>0</span>)</h2>
+        <button type="button" data-k-close
+          style="background:none;border:none;font-size:1.2rem;cursor:pointer;">✕</button>
+      </div>
+      <div class="k-drawer__ship" id="KShip">FREE EXPRESS SHIPPING OVER $120</div>
+      <div class="k-drawer__body" id="KItems"></div>
+      <div class="k-drawer__foot">
+        <div style="display:flex;justify-content:space-between;font-weight:700;"><span>SUBTOTAL</span><strong
+            id="KSub">$0.00</strong></div>
+        <button type="button" class="k-btn k-btn--primary k-btn--full"
+          onclick="alert('Opens Shopify Checkout in live store!')">CHECKOUT &rarr;</button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- 1-CLICK COLORWAY BAR -->
+  <div class="demo-bar">
+    <span>Colorway:</span>
+    <button type="button" class="demo-btn is-active" data-kpal="#f6f6f5,#ebebea,#0a0a0a,#e63926">Concrete Red</button>
+    <button type="button" class="demo-btn" data-kpal="#f6f6f5,#ebebea,#0a0a0a,#1a5cff">Archive Cobalt</button>
+    <button type="button" class="demo-btn" data-kpal="#f5f3ee,#e8e3d9,#141311,#2c5e3b">Vintage Olive</button>
+  </div>
+
+  <script>
+    (function () {
+      document.querySelectorAll('[data-kpal]').forEach((b) => {
+        b.addEventListener('click', () => {
+          document.querySelectorAll('[data-kpal]').forEach((x) => x.classList.remove('is-active'));
+          b.classList.add('is-active');
+          const [bg, surf, ink, hot] = b.dataset.kpal.split(',');
+          const r = document.documentElement.style;
+          r.setProperty('--k-bg', bg); r.setProperty('--k-surface', surf); r.setProperty('--k-ink', ink); r.setProperty('--k-hot', hot);
+        });
+      });
+
+      const bag = [];
+      const drawer = document.getElementById('KDrawer');
+      const itemsEl = document.getElementById('KItems');
+      const subEl = document.getElementById('KSub');
+      const shipEl = document.getElementById('KShip');
+      const fmt = (c) => '$' + (c / 100).toFixed(2);
+      const open = () => { drawer.classList.add('is-open'); drawer.setAttribute('aria-hidden', 'false'); };
+      const close = () => { drawer.classList.remove('is-open'); drawer.setAttribute('aria-hidden', 'true'); };
+
+      const kmob = document.getElementById('KMobNav');
+      const openMenu = () => { kmob.classList.add('is-open'); kmob.setAttribute('aria-hidden', 'false'); };
+      const closeMenu = () => { kmob.classList.remove('is-open'); kmob.setAttribute('aria-hidden', 'true'); };
+
+      document.addEventListener('click', (e) => {
+        if (e.target.closest('[data-k-open]')) open();
+        if (e.target.closest('[data-k-close]')) close();
+        if (e.target.closest('[data-kmenu-open]')) openMenu();
+        if (e.target.closest('[data-kmenu-close]')) closeMenu();
+      });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { close(); closeMenu(); } });
+
+      function render() {
+        const cnt = bag.reduce((s, i) => s + i.qty, 0);
+        const tot = bag.reduce((s, i) => s + i.price * i.qty, 0);
+        document.querySelectorAll('[data-k-count]').forEach((e) => (e.textContent = cnt));
+        subEl.textContent = fmt(tot);
+        shipEl.textContent = tot >= 12000 ? '✓ FREE EXPRESS SHIPPING UNLOCKED' : 'ADD ' + fmt(12000 - tot) + ' MORE FOR FREE SHIPPING';
+        itemsEl.innerHTML = bag.length
+          ? bag.map((it) => `<div class="k-citem"><img src="${it.img}"><div><strong>${it.title}</strong><div style="font-size:0.78rem;color:var(--k-muted);">${it.variant} · Qty ${it.qty}</div><strong>${fmt(it.price * it.qty)}</strong></div></div>`).join('')
+          : '<p style="text-align:center;color:var(--k-muted);padding:36px 0;">YOUR BAG IS EMPTY.</p>';
+      }
+      function add(title, variant, price, img) {
+        const f = bag.find((x) => x.title === title && x.variant === variant);
+        if (f) f.qty++; else bag.push({ title, variant, price, img, qty: 1 });
+        render(); open();
+      }
+
+      document.querySelectorAll('[data-card]').forEach((card) => {
+        let sz = card.querySelector('.k-size-btn.is-active')?.dataset.sz || 'M';
+        card.querySelectorAll('.k-size-btn').forEach((sb) => {
+          sb.addEventListener('click', () => {
+            card.querySelectorAll('.k-size-btn').forEach((x) => x.classList.remove('is-active'));
+            sb.classList.add('is-active');
+            sz = sb.dataset.sz;
+          });
+        });
+        card.querySelector('[data-card-add]').addEventListener('click', () => {
+          add(card.dataset.title, 'Size ' + sz, Number(card.dataset.price), card.dataset.img);
+        });
+      });
+
+      let kb = 1;
+      const kPrice = document.getElementById('KBuyPrice');
+      const kAdd = document.getElementById('KMainAdd');
+      document.querySelectorAll('[data-kbundle]').forEach((b) => {
+        b.addEventListener('click', () => {
+          kb = Number(b.dataset.kbundle);
+          document.querySelectorAll('[data-kbundle]').forEach((x) => x.classList.toggle('is-active', x === b));
+          kPrice.textContent = kb === 2 ? '$147.00' : '$118.00';
+          kAdd.textContent = kb === 2 ? 'ADD 2-PIECE FIT BUNDLE — $147.00' : 'ADD TO BAG — $118.00';
+        });
+      });
+      kAdd.addEventListener('click', () => {
+        if (kb === 2) add('Drop 04 Fit Bundle (Hoodie + Tee)', 'Size L · Save $25', 14700, 'kinetic-demo-images/hoodie.jpg');
+        else add('500GSM Washed Boxy Hoodie', 'Size L', 11800, 'kinetic-demo-images/hoodie.jpg');
+      });
+
+      const KLOOK = {
+        hoodie: { title: '500GSM BOXY HOODIE', price: 11800, img: 'kinetic-demo-images/hoodie.jpg', url: 'kinetic-product.html?item=hoodie' },
+        cargo: { title: 'ARCHIVE WIDE UTILITY CARGO', price: 13400, img: 'kinetic-demo-images/hero.jpg', url: 'kinetic-product.html?item=cargo' }
+      };
+      let kPin = KLOOK.hoodie;
+      document.querySelectorAll('[data-kpin]').forEach((pin) => {
+        pin.addEventListener('click', () => {
+          kPin = KLOOK[pin.dataset.kpin];
+          document.querySelectorAll('[data-kpin]').forEach((p) => p.classList.toggle('is-active', p === pin));
+          document.getElementById('KLookImg').src = kPin.img;
+          document.getElementById('KLookTitle').textContent = kPin.title;
+          document.getElementById('KLookTitle').href = kPin.url;
+          document.getElementById('KLookView').href = kPin.url;
+          document.getElementById('KLookPrice').textContent = fmt(kPin.price);
+        });
+      });
+      document.getElementById('KLookAdd').addEventListener('click', () => add(kPin.title, 'Size L', kPin.price, kPin.img));
+      render();
+    })();
+  </script>
+</body>
+
+</html>

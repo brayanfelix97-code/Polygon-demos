@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Product Details — VOLT Shopify 2.0 Theme</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/volt-theme.css">
+  </head>
+  <body class="volt-body volt-scanlines">
+    <div class="v-announce">
+      ⚡ BLACK FRIDAY SALE · LIMITED INVENTORY · BUY 2 SAVE EXTRA $20 · FREE TRACKED SHIPPING
+    </div>
+
+    <header class="v-header">
+      <div class="v-container v-header__inner">
+        <div class="v-header__left">
+          <button type="button" class="v-icon-btn v-mobile-toggle" data-vmenu-open aria-label="Open menu">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+          <a href="volt.html" class="v-logo">
+            <span class="v-logo__mark" aria-hidden="true">R</span>
+            <span>RETRONIT</span>
+          </a>
+        </div>
+        <nav class="v-nav" aria-label="Main navigation">
+          <a href="volt.html#featured-product">Flagship</a>
+          <a href="volt.html#catalog">Catalog</a>
+          <a href="volt.html#compare">Why Us</a>
+          <a href="volt.html#specs">Specs</a>
+          <a href="volt.html#faq">FAQ</a>
+        </nav>
+        <div class="v-header__actions">
+          <button type="button" class="v-cart-btn" data-pdp-cart-open aria-label="Open cart">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M6 6h15l-1.5 9h-12z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="9" cy="20" r="1.5" fill="currentColor"/><circle cx="18" cy="20" r="1.5" fill="currentColor"/></svg>
+            <span class="v-cart-bubble" data-pdp-cart-count>0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- MOBILE NAVIGATION DRAWER -->
+    <div class="v-mobnav" id="VMobNav" aria-hidden="true">
+      <div class="v-mobnav__bg" data-vmenu-close></div>
+      <aside class="v-mobnav__panel" role="dialog" aria-modal="true" aria-label="Navigation menu">
+        <div class="v-mobnav__head">
+          <span class="v-logo" style="font-size:1.1rem;"><span class="v-logo__mark">R</span><span>RETRONIT</span></span>
+          <button type="button" class="v-icon-btn" data-vmenu-close aria-label="Close menu">✕</button>
+        </div>
+        <nav class="v-mobnav__links">
+          <a href="volt.html">Home</a>
+          <a href="volt-product.html?item=ans13">Retronit ANS13 (64GB)</a>
+          <a href="volt-product.html?item=r36max-128">Retronit R36 MAX (128GB)</a>
+          <a href="volt-product.html?item=r36max-white">R36 MAX — Glacier White</a>
+          <a href="volt-product.html?item=r36max-cobalt">R36 MAX — Cobalt Blue</a>
+          <a href="volt.html#faq">FAQ</a>
+        </nav>
+        <div class="v-mobnav__foot">
+          <a href="volt.html#catalog" class="v-btn v-btn--primary v-btn--full" style="min-height:44px;">Browse Lineup &rarr;</a>
+        </div>
+      </aside>
+    </div>
+
+    <main>
+      <section class="v-section v-section--void">
+        <div class="v-container">
+          <nav class="v-breadcrumb" aria-label="Breadcrumb">
+            <a href="volt.html">Home</a>
+            <span>/</span>
+            <a href="volt.html#catalog">Catalog</a>
+            <span>/</span>
+            <span id="PdpCrumb">Retronit ANS13</span>
+          </nav>
+
+          <div class="v-buy-grid">
+            <div class="v-pdp-sticky">
+              <div class="v-gallery-frame">
+                <div class="v-gallery-main">
+                  <img id="PdpMainImg" src="product-images/colors/01-black.jpg" alt="Product">
+                  <span class="v-gallery-badge" id="PdpBadge">4.0" · 720×720 IPS</span>
+                </div>
+              </div>
+              <div class="v-thumbs" id="PdpThumbs"></div>
+            </div>
+
+            <div class="v-buy-info">
+              <div class="v-promo-strip">⚡ <span id="PdpPromo"><strong>LIMITED INVENTORY</strong> · FREE TRACKED SHIPPING</span></div>
+              <div class="v-rating-row"><span class="v-stars">★★★★★</span><span id="PdpRating">4.9 · 640+ Verified Players</span></div>
+              <h1 class="v-buy-title" id="PdpTitle">Retronit ANS13 (64GB)</h1>
+              <p class="v-section-sub" id="PdpDesc" style="margin:0;"></p>
+
+              <div class="v-price-card">
+                <div class="v-price-row">
+                  <span class="v-price" id="PdpPrice">$64.99</span>
+                  <s class="v-compare" id="PdpCompare">$99.99</s>
+                  <span class="v-save-tag" id="PdpSave">SAVE 35%</span>
+                </div>
+                <div class="v-urgency">
+                  <div class="v-urgency__top">
+                    <span class="v-urgency__lbl"><span class="v-pulse"></span><strong>LOW STOCK ALERT:</strong> Limited Batch</span>
+                    <span class="v-urgency__pct" id="PdpStock">82% CLAIMED</span>
+                  </div>
+                  <div class="v-urgency__bar"><span class="v-urgency__fill" id="PdpStockFill" style="width:82%;"></span></div>
+                </div>
+              </div>
+
+              <div>
+                <span class="v-field-lbl">Edition / Color: <strong id="PdpOptLabel">Obsidian Black</strong></span>
+                <div class="v-swatches" id="PdpSwatches"></div>
+              </div>
+
+              <div>
+                <span class="v-field-lbl">Choose Your Bundle</span>
+                <div class="v-bundles">
+                  <button type="button" class="v-bundle-card is-active" data-pdp-bundle="1">
+                    <div><strong>1× Single Unit</strong><span class="v-bundle-sub">Standard Edition</span></div>
+                    <div class="v-bundle-price"><strong id="PdpB1">$64.99</strong></div>
+                  </button>
+                  <button type="button" class="v-bundle-card v-bundle-card--hot" data-pdp-bundle="2">
+                    <span class="v-bundle-ribbon">MOST POPULAR · EXTRA $20 OFF</span>
+                    <div><strong>2× Gift Bundle</strong><span class="v-bundle-sub">Save Extra $20</span></div>
+                    <div class="v-bundle-price"><strong id="PdpB2">$109.98</strong></div>
+                  </button>
+                </div>
+              </div>
+
+              <button type="button" class="v-btn v-btn--primary v-btn--full" id="PdpAddBtn">Add to Cart — $64.99</button>
+
+              <div class="v-pay-strip">
+                <span>FREE TRACKED SHIPPING</span>
+                <span>·</span>
+                <span>SHOP PAY &amp; APPLE PAY</span>
+                <span>·</span>
+                <span>256-BIT SSL</span>
+              </div>
+
+              <ul class="v-pdp-highlights" id="PdpHighlights"></ul>
+
+              <div class="v-guarantee">
+                <div class="v-guarantee__icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3z" stroke="currentColor" stroke-width="2"/><path d="M8.5 12.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <div>
+                  <div class="v-guarantee__title"><span>30-Day Money-Back Guarantee</span><span class="v-guarantee__tag">RISK-FREE</span></div>
+                  <p>Play it risk-free for 30 days. Love your console or return it for a full refund.</p>
+                </div>
+              </div>
+
+              <div class="v-pdp-acc">
+                <details open>
+                  <summary>Hardware Specifications</summary>
+                  <div class="v-pdp-acc__body" id="PdpSpecsBody"></div>
+                </details>
+                <details>
+                  <summary>What's In The Box</summary>
+                  <div class="v-pdp-acc__body" id="PdpBoxBody"></div>
+                </details>
+                <details>
+                  <summary>Shipping &amp; 30-Day Returns</summary>
+                  <div class="v-pdp-acc__body">Orders dispatch within 24–48 hours with full end-to-end tracking. Free shipping unlocks on every order over $50. Hassle-free 30-day money-back guarantee.</div>
+                </details>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRUST BAR -->
+      <section class="v-section" style="padding-block:40px;">
+        <div class="v-container">
+          <div class="v-trust-grid">
+            <div class="v-trust-item"><div class="v-trust-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3z" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 12.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div><strong>30-Day Guarantee</strong><span>Risk-free full refund</span></div>
+            <div class="v-trust-item"><div class="v-trust-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M1 3h15v13H1zM16 8h4l3 3v5h-7V8z" stroke="currentColor" stroke-width="1.8"/><circle cx="5.5" cy="18.5" r="2.5" stroke="currentColor" stroke-width="1.8"/><circle cx="18.5" cy="18.5" r="2.5" stroke="currentColor" stroke-width="1.8"/></svg></div><strong>Free Shipping</strong><span>Tracked 24–48h dispatch</span></div>
+            <div class="v-trust-item"><div class="v-trust-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="4" y="11" width="16" height="10" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M8 11V7a4 4 0 0 1 8 0v4" stroke="currentColor" stroke-width="1.8"/></svg></div><strong>Encrypted Pay</strong><span>Shop Pay &amp; Apple Pay</span></div>
+            <div class="v-trust-item"><div class="v-trust-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" stroke="currentColor" stroke-width="1.8"/></svg></div><strong>Ready Out of Box</strong><span>Zero Wi-Fi needed</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- RECOMMENDED PRODUCTS AT BOTTOM -->
+      <section class="v-section v-section--void">
+        <div class="v-container">
+          <div class="v-section-head">
+            <span class="v-kicker">PLAYERS ALSO BOUGHT</span>
+            <h2 class="v-section-title">Recommended Products.</h2>
+          </div>
+          <div class="v-product-grid" id="PdpRelated"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="v-footer">
+      <div class="v-container">
+        <div class="v-footer__bottom">
+          <span>&copy; 2026 RETRONIT · VOLT Shopify OS 2.0 Theme</span>
+          <a href="volt.html">&larr; Back to Storefront</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- CART DRAWER -->
+    <div class="v-drawer" id="PdpDrawer" aria-hidden="true">
+      <div class="v-drawer__backdrop" data-pdp-cart-close></div>
+      <aside class="v-drawer__panel" role="dialog" aria-modal="true" aria-label="Your Cart">
+        <div class="v-drawer__header">
+          <div class="v-drawer__title-wrap">
+            <h2 class="v-drawer__title">Your Cart</h2>
+            <span class="v-drawer__count" data-pdp-cart-count>0</span>
+          </div>
+          <button type="button" class="v-icon-btn" data-pdp-cart-close aria-label="Close">✕</button>
+        </div>
+        <div class="v-drawer__shipping">
+          <p class="v-drawer__shipping-text" id="PdpShipTxt">Add <strong>$50.00</strong> more for FREE Shipping</p>
+          <div class="v-drawer__shipping-track"><span class="v-drawer__shipping-fill" id="PdpShipFill" style="width:0%;"></span></div>
+        </div>
+        <div class="v-drawer__body" id="PdpCartItems"></div>
+        <div class="v-drawer__footer">
+          <div class="v-drawer__subtotal"><span>Subtotal</span><strong id="PdpCartSub">$0.00</strong></div>
+          <button type="button" class="v-btn v-btn--primary v-btn--full" onclick="alert('Opens Shopify Checkout in your live store!')">Proceed to Checkout &rarr;</button>
+        </div>
+      </aside>
+    </div>
+
+    <script>
+      (function () {
+        const CATALOG = {
+          ans13: {
+            title: 'Retronit ANS13 (64GB)',
+            price: 6499, compare: 9999, save: 'SAVE $35 (35% OFF)', stock: '82% CLAIMED', stockPct: 82,
+            badge: '4.0" · 720×720 IPS',
+            rating: '4.9 · 642 Verified Players',
+            desc: 'Pre-loaded with 15,000+ classic arcade, 16-bit, and 32-bit legends on a razor-sharp 4.0-inch HD IPS display with drift-free Dual Hall 360° joysticks.',
+            variants: [
+              { name: 'Obsidian Black', hex: '#1c1f28', img: 'product-images/colors/01-black.jpg' },
+              { name: 'Ruby Red', hex: '#c92434', img: 'product-images/colors/02-red.jpg' },
+              { name: 'Atomic Purple', hex: '#7a3fd1', img: 'product-images/colors/03-purple.jpg' },
+              { name: 'Emerald Green', hex: '#1f935e', img: 'product-images/colors/04-green.jpg' },
+              { name: 'Cobalt Blue', hex: '#2459d1', img: 'product-images/colors/05-blue.jpg' },
+              { name: 'Glacier White', hex: '#e7ecf5', img: 'product-images/colors/06-white.jpg' }
+            ],
+            extraGallery: ['product-images/specs/01-display-4inch-ips.jpg'],
+            highlights: ['15,000+ Pre-Loaded Classics', '4.0" 720×720 Full-View IPS', 'Dual Hall-Effect 360° Sticks', 'Zero Wi-Fi or Subscriptions'],
+            specs: 'Processor: RK3326 64-Bit Quad-Core 1.5GHz · Display: 4.0" 720×720 IPS · Storage: 64GB TF Card · Battery: 3500mAh USB-C (5–6 hrs).',
+            box: '1× Retronit ANS13 Console, 1× Pre-Loaded 64GB TF Card, 1× USB-C Charging Cable, 1× Collector Manual.'
+          },
+          'r36max-128': {
+            title: 'Retronit R36 MAX (128GB)',
+            price: 7999, compare: 11999, save: 'SAVE $40 (33% OFF)', stock: '89% CLAIMED', stockPct: 89,
+            badge: '128GB MAX · 22,000+ GAMES',
+            rating: '5.0 · 318 Verified Players',
+            desc: 'Our flagship expanded edition with 22,000+ pre-loaded classics, upgraded 4000mAh long-haul battery (6–8 hours), sculpted rear grip, and tempered glass screen protector included.',
+            variants: [
+              { name: 'Obsidian Black · 128GB', hex: '#1c1f28', img: 'product-images-r36-max/colors/01-obsidian-black.jpg' },
+              { name: 'Glacier White · 128GB', hex: '#e7ecf5', img: 'product-images-r36-max/colors/02-glacier-white.jpg' },
+              { name: 'Cobalt Blue · 128GB', hex: '#2459d1', img: 'product-images-r36-max/colors/03-cobalt-blue.jpg' },
+              { name: 'Ruby Red · 128GB', hex: '#c92434', img: 'product-images-r36-max/colors/04-ruby-red.jpg' },
+              { name: 'Smoke Gray · 128GB', hex: '#5f6675', img: 'product-images-r36-max/colors/05-smoke-gray.jpg' }
+            ],
+            extraGallery: ['product-images-r36-max/00-hero-black-and-white.jpg', 'product-images-r36-max/specs/02-display-4inch-ips-1x1.jpg'],
+            highlights: ['22,000+ Games (128GB Max)', '4000mAh Battery (6–8h)', 'Sculpted Ergonomic Back Grip', 'Tempered Glass Included'],
+            specs: 'Processor: RK3326 64-Bit Quad-Core 1.5GHz · Display: 4.0" 720×720 1:1 IPS · Storage: 128GB High-Speed TF · Battery: 4000mAh USB-C.',
+            box: '1× Retronit R36 MAX Console, 1× 128GB TF Card (22,000+ Games), 1× Tempered Screen Protector, 1× USB-C Cable, 1× Manual.'
+          },
+          'r36max-white': {
+            title: 'Retronit R36 MAX — Glacier White (64GB)',
+            price: 6999, compare: 10999, save: 'SAVE $40 (36% OFF)', stock: '78% CLAIMED', stockPct: 78,
+            badge: 'GLACIER EDITION · 64GB',
+            rating: '4.9 · 214 Verified Players',
+            desc: 'Clean matte Glacier White finish with 18,000+ classics ready out of the box, 4.0-inch 1:1 IPS screen, and 4000mAh battery for all-day play.',
+            variants: [
+              { name: 'Glacier White · 64GB', hex: '#e7ecf5', img: 'product-images-r36-max/colors/02-glacier-white.jpg' },
+              { name: 'Obsidian Black · 64GB', hex: '#1c1f28', img: 'product-images-r36-max/colors/01-obsidian-black.jpg' },
+              { name: 'Cobalt Blue · 64GB', hex: '#2459d1', img: 'product-images-r36-max/colors/03-cobalt-blue.jpg' },
+              { name: 'Smoke Gray · 64GB', hex: '#5f6675', img: 'product-images-r36-max/colors/05-smoke-gray.jpg' }
+            ],
+            extraGallery: ['product-images-r36-max/specs/01-64gb-vs-128gb-library.jpg', 'product-images-r36-max/specs/03-rk3326-linux-4000mah.jpg'],
+            highlights: ['18,000+ Pre-Loaded Games', 'Matte Glacier White Shell', '4000mAh USB-C Battery', '30-Day Money-Back Guarantee'],
+            specs: 'Processor: RK3326 64-Bit Quad-Core · Display: 4.0" 720×720 IPS · Storage: 64GB TF Card · OS: Open-Source Linux.',
+            box: '1× Retronit R36 MAX Console (Glacier White), 1× 64GB TF Card, 1× Tempered Screen Protector, 1× USB-C Cable.'
+          },
+          'r36max-cobalt': {
+            title: 'Retronit R36 MAX — Cobalt Edition (128GB)',
+            price: 7999, compare: 11999, save: 'SAVE $40 (33% OFF)', stock: '85% CLAIMED', stockPct: 85,
+            badge: 'COBALT EDITION · 128GB',
+            rating: '4.9 · 176 Verified Players',
+            desc: 'Deep studio Cobalt Blue finish packed with 22,000+ classics, 4000mAh long-life battery, and tactile Dual Hall-Effect joysticks.',
+            variants: [
+              { name: 'Cobalt Blue · 128GB', hex: '#2459d1', img: 'product-images-r36-max/colors/03-cobalt-blue.jpg' },
+              { name: 'Ruby Red · 128GB', hex: '#c92434', img: 'product-images-r36-max/colors/04-ruby-red.jpg' },
+              { name: 'Smoke Gray · 128GB', hex: '#5f6675', img: 'product-images-r36-max/colors/05-smoke-gray.jpg' }
+            ],
+            extraGallery: ['product-images-r36-max/specs/04-5-colors-and-whats-in-box.jpg'],
+            highlights: ['22,000+ Classics Pre-Loaded', 'Studio Cobalt Blue Shell', '4000mAh USB-C Battery', 'Tempered Glass Included'],
+            specs: 'Processor: RK3326 64-Bit Quad-Core · Display: 4.0" 720×720 IPS · Storage: 128GB TF Card.',
+            box: '1× Retronit R36 MAX Console (Cobalt Blue), 1× 128GB TF Card, 1× Tempered Screen Protector, 1× USB-C Cable.'
+          }
+        };
+
+        const params = new URLSearchParams(location.search);
+        const key = CATALOG[params.get('item')] ? params.get('item') : 'ans13';
+        const prod = CATALOG[key];
+        const fmt = (c) => '$' + (c / 100).toFixed(2);
+
+        document.title = prod.title + ' — RETRONIT';
+        document.getElementById('PdpCrumb').textContent = prod.title;
+        document.getElementById('PdpTitle').textContent = prod.title;
+        document.getElementById('PdpDesc').textContent = prod.desc;
+        document.getElementById('PdpBadge').textContent = prod.badge;
+        document.getElementById('PdpRating').textContent = prod.rating;
+        document.getElementById('PdpPrice').textContent = fmt(prod.price);
+        document.getElementById('PdpCompare').textContent = fmt(prod.compare);
+        document.getElementById('PdpSave').textContent = prod.save;
+        document.getElementById('PdpStock').textContent = prod.stock;
+        document.getElementById('PdpStockFill').style.width = prod.stockPct + '%';
+        document.getElementById('PdpSpecsBody').textContent = prod.specs;
+        document.getElementById('PdpBoxBody').textContent = prod.box;
+        document.getElementById('PdpHighlights').innerHTML = prod.highlights.map((h) => `<li>${h}</li>`).join('');
+
+        let activeVar = prod.variants[0];
+        let bundle = 1;
+        const b2Price = prod.price * 2 - 2000;
+        document.getElementById('PdpB1').textContent = fmt(prod.price);
+        document.getElementById('PdpB2').textContent = fmt(b2Price);
+
+        const mainImg = document.getElementById('PdpMainImg');
+        const optLbl = document.getElementById('PdpOptLabel');
+        const addBtn = document.getElementById('PdpAddBtn');
+        mainImg.src = activeVar.img;
+        optLbl.textContent = activeVar.name;
+
+        const gallery = [...prod.variants.map((v) => v.img), ...prod.extraGallery];
+        const thumbsEl = document.getElementById('PdpThumbs');
+        thumbsEl.innerHTML = gallery.map((src, i) => `<button type="button" class="v-thumb${i === 0 ? ' is-active' : ''}" data-g="${src}"><img src="${src}" alt="View ${i + 1}"></button>`).join('');
+        thumbsEl.addEventListener('click', (e) => {
+          const btn = e.target.closest('[data-g]');
+          if (!btn) return;
+          thumbsEl.querySelectorAll('.v-thumb').forEach((x) => x.classList.remove('is-active'));
+          btn.classList.add('is-active');
+          mainImg.src = btn.dataset.g;
+        });
+
+        const swEl = document.getElementById('PdpSwatches');
+        swEl.innerHTML = prod.variants.map((v, i) => `<button type="button" class="v-swatch${i === 0 ? ' is-active' : ''}" data-vi="${i}"><span class="v-swatch__dot" style="--swatch:${v.hex};"></span>${v.name}</button>`).join('');
+        swEl.addEventListener('click', (e) => {
+          const btn = e.target.closest('[data-vi]');
+          if (!btn) return;
+          activeVar = prod.variants[Number(btn.dataset.vi)];
+          swEl.querySelectorAll('.v-swatch').forEach((x) => x.classList.remove('is-active'));
+          btn.classList.add('is-active');
+          optLbl.textContent = activeVar.name;
+          mainImg.src = activeVar.img;
+        });
+
+        function updateBtn() {
+          addBtn.textContent = bundle === 2 ? `Order 2-Pack Bundle — ${fmt(b2Price)}` : `Add to Cart — ${fmt(prod.price)}`;
+        }
+        updateBtn();
+        document.querySelectorAll('[data-pdp-bundle]').forEach((b) => {
+          b.addEventListener('click', () => {
+            bundle = Number(b.dataset.pdpBundle);
+            document.querySelectorAll('[data-pdp-bundle]').forEach((x) => x.classList.toggle('is-active', x === b));
+            updateBtn();
+          });
+        });
+
+        // 3 Recommended Products with Quick Add
+        const relEl = document.getElementById('PdpRelated');
+        relEl.innerHTML = Object.entries(CATALOG).filter(([k]) => k !== key).slice(0, 3).map(([k, p]) => `
+          <article class="v-card">
+            <div class="v-card__media">
+              <a href="volt-product.html?item=${k}" class="v-card__media-link"><img src="${p.variants[0].img}" alt="${p.title}"></a>
+              <span class="v-card__badge">${p.save.split(' ')[0]} ${p.save.split(' ')[1]}</span>
+            </div>
+            <div class="v-card__body">
+              <a href="volt-product.html?item=${k}" class="v-card__title">${p.title}</a>
+              <p class="v-card__desc">${p.desc}</p>
+              <div class="v-card__price-row"><span class="v-card__price">${fmt(p.price)}</span><s class="v-card__compare">${fmt(p.compare)}</s></div>
+              <button type="button" class="v-btn v-btn--secondary v-btn--full" style="min-height:40px;" data-vrec-add="${k}">Quick Add</button>
+            </div>
+          </article>`).join('');
+
+        // Cart + Mobile Nav
+        const cart = [];
+        const drawer = document.getElementById('PdpDrawer');
+        const mobNav = document.getElementById('VMobNav');
+        const open = () => { drawer.classList.add('is-open'); drawer.setAttribute('aria-hidden', 'false'); };
+        const close = () => { drawer.classList.remove('is-open'); drawer.setAttribute('aria-hidden', 'true'); };
+        const openMenu = () => { mobNav.classList.add('is-open'); mobNav.setAttribute('aria-hidden', 'false'); };
+        const closeMenu = () => { mobNav.classList.remove('is-open'); mobNav.setAttribute('aria-hidden', 'true'); };
+
+        document.addEventListener('click', (e) => {
+          if (e.target.closest('[data-pdp-cart-open]')) open();
+          if (e.target.closest('[data-pdp-cart-close]')) close();
+          if (e.target.closest('[data-vmenu-open]')) openMenu();
+          if (e.target.closest('[data-vmenu-close]')) closeMenu();
+          const rb = e.target.closest('[data-vrec-add]');
+          if (rb) {
+            const p = CATALOG[rb.dataset.vrecAdd];
+            addCart(p.title, p.variants[0].name, p.price, p.variants[0].img);
+          }
+        });
+        document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { close(); closeMenu(); } });
+
+        function renderCart() {
+          const cnt = cart.reduce((s, i) => s + i.qty, 0);
+          const tot = cart.reduce((s, i) => s + i.price * i.qty, 0);
+          document.querySelectorAll('[data-pdp-cart-count]').forEach((e) => (e.textContent = cnt));
+          document.getElementById('PdpCartSub').textContent = fmt(tot);
+          document.getElementById('PdpShipTxt').innerHTML = tot >= 5000 ? '✓ FREE Tracked Shipping Unlocked!' : `Add <strong>${fmt(5000 - tot)}</strong> more for FREE Shipping`;
+          document.getElementById('PdpShipFill').style.width = Math.min(100, Math.round((tot / 5000) * 100)) + '%';
+          document.getElementById('PdpCartItems').innerHTML = cart.length
+            ? cart.map((it) => `<div class="v-cart-item"><img class="v-cart-item__img" src="${it.img}"><div class="v-cart-item__info"><span class="v-cart-item__title">${it.title}</span><span class="v-cart-item__variant">${it.variant} · Qty ${it.qty}</span><strong>${fmt(it.price * it.qty)}</strong></div></div>`).join('')
+            : '<div class="v-drawer__empty"><p>Your cart is empty.</p></div>';
+        }
+        function addCart(title, variant, price, img) {
+          const f = cart.find((x) => x.title === title && x.variant === variant);
+          if (f) f.qty++; else cart.push({ title, variant, price, img, qty: 1 });
+          renderCart(); open();
+        }
+        addBtn.addEventListener('click', () => {
+          const t = bundle === 2 ? `${prod.title} — 2× Bundle` : prod.title;
+          const p = bundle === 2 ? b2Price : prod.price;
+          addCart(t, activeVar.name, p, activeVar.img);
+        });
+        renderCart();
+      })();
+    </script>
+  </body>
+</html>

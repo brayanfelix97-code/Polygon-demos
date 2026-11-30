@@ -1,0 +1,580 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>ATELIER — Luxury Editorial Shopify 2.0 Theme (Live Preview)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/atelier-theme.css">
+    <style>
+      .demo-bar {
+        position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%); z-index: 9400;
+        display: flex; align-items: center; flex-wrap: wrap; gap: 8px;
+        padding: 9px 16px; border-radius: 999px;
+        background: rgba(22, 21, 19, 0.94); color: #faf8f5;
+        backdrop-filter: blur(12px); box-shadow: 0 18px 42px rgba(0,0,0,0.32);
+        font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase;
+      }
+      .demo-btn {
+        display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 999px;
+        border: 1px solid rgba(255,255,255,0.22); background: rgba(255,255,255,0.08); color: #fff;
+        font-size: 0.7rem; font-weight: 600; cursor: pointer;
+      }
+      .demo-btn.is-active { background: #fff; color: #161513; }
+      .demo-dot { width: 9px; height: 9px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.4); }
+      @media (max-width: 760px) {
+        .demo-bar {
+          left: 10px; right: 10px; bottom: 10px; transform: none;
+          width: auto; border-radius: 14px; padding: 7px 10px;
+          flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch;
+          justify-content: flex-start; gap: 6px; scrollbar-width: none;
+        }
+        .demo-bar::-webkit-scrollbar { display: none; }
+        .demo-bar > span { display: none; }
+        .demo-btn { flex: 0 0 auto; white-space: nowrap; padding: 6px 10px; font-size: 0.66rem; }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="a-announce">COMPLIMENTARY EXPRESS SHIPPING OVER $75 · 30-DAY MONEY-BACK GUARANTEE · SAVE 15% ON RITUAL BUNDLES</div>
+
+    <header class="a-header">
+      <div class="a-container a-header__inner">
+        <button type="button" class="a-menu-btn" data-amenu-open aria-label="Open menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+        <nav class="a-nav">
+          <a href="#bestsellers">Bestsellers</a>
+          <a href="#ritual">Signature Serum</a>
+          <a href="#compare">Why Atelier</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <a href="#top" class="a-logo">ATELIER</a>
+        <div class="a-header__right">
+          <button type="button" class="a-bag-btn" data-demo-open>
+            Bag <span class="a-bag-count" data-demo-count>0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- MOBILE NAVIGATION DRAWER -->
+    <div class="a-mobnav" id="AMobNav" aria-hidden="true">
+      <div class="a-mobnav__bg" data-amenu-close></div>
+      <aside class="a-mobnav__panel" role="dialog" aria-modal="true" aria-label="Navigation menu">
+        <div class="a-mobnav__head">
+          <span class="a-logo" style="font-size:1.35rem;">ATELIER</span>
+          <button type="button" data-amenu-close style="background:none;border:none;font-size:1.25rem;cursor:pointer;color:var(--a-ink);" aria-label="Close menu">✕</button>
+        </div>
+        <nav class="a-mobnav__links">
+          <a href="#bestsellers" data-amenu-close>Bestsellers</a>
+          <a href="atelier-product.html?item=serum">Botanical Glow Serum</a>
+          <a href="atelier-product.html?item=cream">Sculpted Barrier Cream</a>
+          <a href="atelier-product.html?item=ritual">3-Piece Ritual Set</a>
+          <a href="#compare" data-amenu-close>Why Atelier</a>
+          <a href="#reviews" data-amenu-close>Verified Reviews</a>
+          <a href="#faq" data-amenu-close>FAQ</a>
+        </nav>
+        <div class="a-mobnav__foot">
+          <a href="atelier-product.html?item=serum" class="a-btn a-btn--primary a-btn--full" style="min-height:44px;">Shop Signature Serum</a>
+          <span style="font-size:0.72rem;color:var(--a-muted);text-align:center;">Complimentary Shipping Over $75 · 30-Day Guarantee</span>
+        </div>
+      </aside>
+    </div>
+
+    <main id="top">
+      <!-- EDITORIAL HERO -->
+      <section class="a-hero">
+        <div class="a-hero__media">
+          <img src="atelier-demo-images/hero.jpg" alt="Minimalist luxury botanical skincare">
+          <div class="a-hero__scrim"></div>
+        </div>
+        <div class="a-container">
+          <div class="a-hero__content">
+            <span class="a-kicker">THE NEW ESSENTIAL · SMALL-BATCH FORMULAS</span>
+            <h1 class="a-hero__title">Effortless daily <em>radiance.</em></h1>
+            <p class="a-hero__sub">
+              Clinically backed botanical rituals crafted to restore, calm, and illuminate—designed for minimalist shelves and real results.
+            </p>
+            <div class="a-hero__actions">
+              <a href="#bestsellers" class="a-btn a-btn--primary">Shop Bestsellers</a>
+              <a href="#ritual" class="a-btn a-btn--outline">Build Your Ritual</a>
+            </div>
+            <div class="a-hero__trust">
+              <span>✓ 30-Day Money-Back Guarantee</span>
+              <span>✓ Dermatologist Tested</span>
+              <span>✓ Free Shipping $75+</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MARQUEE -->
+      <div class="a-marquee">
+        <div class="a-marquee__track">
+          <span class="a-marquee__item">CLEAN BOTANICAL ACTIVES</span>
+          <span class="a-marquee__item">·</span>
+          <span class="a-marquee__item">30-DAY EMPTY-BOTTLE GUARANTEE</span>
+          <span class="a-marquee__item">·</span>
+          <span class="a-marquee__item">COMPLIMENTARY SHIPPING OVER $75</span>
+          <span class="a-marquee__item">·</span>
+          <span class="a-marquee__item">SAVE 15% ON RITUAL DUOS</span>
+          <span class="a-marquee__item">·</span>
+          <span class="a-marquee__item">CLEAN BOTANICAL ACTIVES</span>
+          <span class="a-marquee__item">·</span>
+          <span class="a-marquee__item">30-DAY EMPTY-BOTTLE GUARANTEE</span>
+          <span class="a-marquee__item">·</span>
+          <span class="a-marquee__item">COMPLIMENTARY SHIPPING OVER $75</span>
+          <span class="a-marquee__item">·</span>
+          <span class="a-marquee__item">SAVE 15% ON RITUAL DUOS</span>
+        </div>
+      </div>
+
+      <!-- ASYMMETRIC CATEGORY BENTO GRID (KALLES-INSPIRED, 2026 EDITORIAL) -->
+      <section class="a-section" style="padding-bottom: 12px; border-bottom: none;">
+        <div class="a-container">
+          <div class="a-bento">
+            <a href="atelier-product.html?item=serum" class="a-bento__item a-bento__item--tall">
+              <img src="atelier-demo-images/serum.jpg" alt="Botanical Serums">
+              <span class="a-bento__label">Botanical Serums &rarr;</span>
+            </a>
+            <a href="atelier-product.html?item=cream" class="a-bento__item">
+              <img src="atelier-demo-images/cream.jpg" alt="Barrier Creams">
+              <span class="a-bento__label">Barrier Creams</span>
+            </a>
+            <a href="atelier-product.html?item=mist" class="a-bento__item">
+              <img src="atelier-demo-images/hero.jpg" alt="Daily Essentials">
+              <span class="a-bento__label">Daily Essentials</span>
+            </a>
+            <a href="atelier-product.html?item=ritual" class="a-bento__item a-bento__item--tall">
+              <img src="atelier-demo-images/bundle.jpg" alt="Giftable Ritual Sets">
+              <span class="a-bento__label">Ritual Sets (Save $28) &rarr;</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- BESTSELLERS GRID -->
+      <section id="bestsellers" class="a-section">
+        <div class="a-container">
+          <div class="a-head a-head--center">
+            <span class="a-kicker">CURATED ESSENTIALS</span>
+            <h2 class="a-title">The Bestsellers</h2>
+            <p class="a-sub">Three timeless formulas engineered to replace cluttered routines.</p>
+          </div>
+
+          <div class="a-grid-3">
+            <article class="a-pcard">
+              <div class="a-pcard__media">
+                <a href="atelier-product.html?item=serum" class="a-pcard__media-link">
+                  <img src="atelier-demo-images/serum.jpg" alt="Botanical Glow Serum">
+                </a>
+                <span class="a-pcard__tag">Bestseller</span>
+              </div>
+              <div class="a-pcard__body">
+                <div class="a-pcard__stars">★★★★★ <span style="color:var(--a-dim);font-size:0.74rem;">(412)</span></div>
+                <a href="atelier-product.html?item=serum" class="a-pcard__title">Botanical Glow Serum</a>
+                <p class="a-pcard__sub">Cold-pressed squalane + niacinamide barrier concentrate.</p>
+                <div class="a-pcard__price"><span>$58.00</span><s>$72.00</s></div>
+                <button type="button" class="a-btn a-btn--outline a-btn--full" style="min-height:42px;margin-top:auto;" data-add="Botanical Glow Serum" data-var="30ml · Full Size" data-price="5800" data-img="atelier-demo-images/serum.jpg">Add to Bag</button>
+              </div>
+            </article>
+
+            <article class="a-pcard">
+              <div class="a-pcard__media">
+                <a href="atelier-product.html?item=cream" class="a-pcard__media-link">
+                  <img src="atelier-demo-images/cream.jpg" alt="Sculpted Barrier Cream">
+                </a>
+                <span class="a-pcard__tag">Editor's Pick</span>
+              </div>
+              <div class="a-pcard__body">
+                <div class="a-pcard__stars">★★★★★ <span style="color:var(--a-dim);font-size:0.74rem;">(289)</span></div>
+                <a href="atelier-product.html?item=cream" class="a-pcard__title">Sculpted Barrier Cream</a>
+                <p class="a-pcard__sub">Whipped ceramide moisturizer for velvet 24-hour hydration.</p>
+                <div class="a-pcard__price"><span>$64.00</span></div>
+                <button type="button" class="a-btn a-btn--outline a-btn--full" style="min-height:42px;margin-top:auto;" data-add="Sculpted Barrier Cream" data-var="50ml · Ceramic Jar" data-price="6400" data-img="atelier-demo-images/cream.jpg">Add to Bag</button>
+              </div>
+            </article>
+
+            <article class="a-pcard">
+              <div class="a-pcard__media">
+                <a href="atelier-product.html?item=ritual" class="a-pcard__media-link">
+                  <img src="atelier-demo-images/bundle.jpg" alt="The Complete 3-Piece Ritual">
+                </a>
+                <span class="a-pcard__tag">Save $28</span>
+              </div>
+              <div class="a-pcard__body">
+                <div class="a-pcard__stars">★★★★★ <span style="color:var(--a-dim);font-size:0.74rem;">(198)</span></div>
+                <a href="atelier-product.html?item=ritual" class="a-pcard__title">The Complete 3-Piece Ritual</a>
+                <p class="a-pcard__sub">Serum + Barrier Cream + Botanical Mist in a gift box.</p>
+                <div class="a-pcard__price"><span>$128.00</span><s>$156.00</s></div>
+                <button type="button" class="a-btn a-btn--primary a-btn--full" style="min-height:42px;margin-top:auto;" data-add="The Complete 3-Piece Ritual" data-var="3-Piece Gift Set" data-price="12800" data-img="atelier-demo-images/bundle.jpg">Add Set to Bag</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SIGNATURE CONVERSION BUY BOX -->
+      <section id="ritual" class="a-section a-section--tint">
+        <div class="a-container">
+          <div class="a-buy-grid">
+            <div>
+              <div class="a-gallery-main">
+                <img id="AMainImg" src="atelier-demo-images/serum.jpg" alt="Botanical Glow Serum">
+              </div>
+              <div class="a-thumbs">
+                <button type="button" class="a-thumb is-active" data-thumb="atelier-demo-images/serum.jpg"><img src="atelier-demo-images/serum.jpg" alt="Serum"></button>
+                <button type="button" class="a-thumb" data-thumb="atelier-demo-images/cream.jpg"><img src="atelier-demo-images/cream.jpg" alt="Cream"></button>
+                <button type="button" class="a-thumb" data-thumb="atelier-demo-images/bundle.jpg"><img src="atelier-demo-images/bundle.jpg" alt="Bundle"></button>
+              </div>
+            </div>
+
+            <div class="a-buy-info">
+              <span class="a-urgency"><span class="a-dot"></span>Batch #14 · Only 19 Bottles Remaining</span>
+              <h2 class="a-title">Botanical Glow Serum</h2>
+              <div class="a-buy-price">
+                <strong id="ABuyPrice">$58.00</strong>
+                <s id="ABuyCompare">$72.00</s>
+                <span class="a-save-pill">Save 19%</span>
+              </div>
+              <p class="a-sub">A featherweight golden botanical concentrate that visibly calms redness, locks in dewy hydration, and strengthens your skin barrier overnight.</p>
+
+              <div>
+                <div style="font-size:0.72rem;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:var(--a-muted);margin-bottom:8px;">Select Bundle</div>
+                <div class="a-bundles">
+                  <button type="button" class="a-bcard is-active" data-abundle="1">
+                    <strong>1× Single Bottle</strong>
+                    <span style="font-size:0.78rem;color:var(--a-muted);">30ml · 60-day supply</span>
+                    <strong style="margin-top:4px;">$58.00</strong>
+                  </button>
+                  <button type="button" class="a-bcard" data-abundle="2">
+                    <span class="a-bcard__tag">Most Popular · Save 15%</span>
+                    <strong>2× Routine Duo</strong>
+                    <span style="font-size:0.78rem;color:var(--a-muted);">Free Express Shipping</span>
+                    <strong style="margin-top:4px;">$98.00 <s style="color:var(--a-dim);font-weight:400;">$116.00</s></strong>
+                  </button>
+                </div>
+              </div>
+
+              <button type="button" class="a-btn a-btn--primary a-btn--full" id="AMainAdd">Add to Bag — $58.00</button>
+
+              <div class="a-guarantee">
+                <div class="a-guarantee__icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3z" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 12.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </div>
+                <div>
+                  <strong style="font-size:0.9rem;">30-Day Empty-Bottle Money-Back Guarantee</strong>
+                  <p>Try it daily for a full month. If your skin doesn't feel noticeably calmer and brighter, we'll refund 100%.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- INTERACTIVE SHOPPABLE LOOKBOOK (CLICKABLE + HOTSPOTS) -->
+      <section class="a-section">
+        <div class="a-container">
+          <div class="a-head a-head--center">
+            <span class="a-kicker">SHOP THE SHELFIE</span>
+            <h2 class="a-title">Tap a Pin to Shop the Ritual</h2>
+            <p class="a-sub">Interactive lookbook hotspots built natively into ATELIER — zero paid apps required.</p>
+          </div>
+          <div class="a-lookbook" id="ALookbook">
+            <img src="atelier-demo-images/hero.jpg" alt="Shop the Atelier Skincare Ritual">
+            <button type="button" class="a-pin is-active" style="left: 71%; top: 58%;" data-apin="serum" aria-label="Shop Botanical Glow Serum">+</button>
+            <button type="button" class="a-pin" style="left: 55%; top: 72%;" data-apin="cream" aria-label="Shop Sculpted Barrier Cream">+</button>
+            <button type="button" class="a-pin" style="left: 84%; top: 61%;" data-apin="ritual" aria-label="Shop 3-Piece Ritual Set">+</button>
+            <div class="a-lookcard" id="ALookCard">
+              <img id="ALookImg" src="atelier-demo-images/serum.jpg" alt="Selected ritual item">
+              <div class="a-lookcard__info">
+                <a id="ALookTitle" href="atelier-product.html?item=serum" class="a-lookcard__title">Botanical Glow Serum</a>
+                <span id="ALookPrice" class="a-lookcard__price">$58.00</span>
+                <div class="a-lookcard__acts">
+                  <button type="button" class="a-lookcard__add" id="ALookAdd">Add to Bag</button>
+                  <a id="ALookView" href="atelier-product.html?item=serum" class="a-lookcard__view">Details</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- COMMUNITY 6-TILE GALLERY -->
+      <section class="a-section a-section--tint" style="padding-block: 42px;">
+        <div class="a-container">
+          <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:16px;flex-wrap:wrap;gap:8px;">
+            <span class="a-kicker" style="margin:0;">@ATELIER.RITUALS · COMMUNITY SHELVES</span>
+            <span style="font-size:0.78rem;color:var(--a-muted);">Tag us for a feature</span>
+          </div>
+          <div class="a-social-strip">
+            <a href="atelier-product.html?item=serum" class="a-social-tile"><img src="atelier-demo-images/serum.jpg" alt="Ritual 1"></a>
+            <a href="atelier-product.html?item=cream" class="a-social-tile"><img src="atelier-demo-images/cream.jpg" alt="Ritual 2"></a>
+            <a href="atelier-product.html?item=ritual" class="a-social-tile"><img src="atelier-demo-images/bundle.jpg" alt="Ritual 3"></a>
+            <a href="atelier-product.html?item=mist" class="a-social-tile"><img src="atelier-demo-images/hero.jpg" alt="Ritual 4"></a>
+            <a href="atelier-product.html?item=serum" class="a-social-tile"><img src="atelier-demo-images/serum.jpg" alt="Ritual 5"></a>
+            <a href="atelier-product.html?item=ritual" class="a-social-tile"><img src="atelier-demo-images/bundle.jpg" alt="Ritual 6"></a>
+          </div>
+        </div>
+      </section>
+
+      <!-- COMPARISON TABLE -->
+      <section id="compare" class="a-section">
+        <div class="a-container">
+          <div class="a-head a-head--center">
+            <span class="a-kicker">THE ATELIER STANDARD</span>
+            <h2 class="a-title">Why Customers Switch</h2>
+          </div>
+          <div style="overflow-x:auto;">
+            <table class="a-table">
+              <thead><tr><th>Standard</th><th class="is-us">Atelier Formulas</th><th>Conventional Luxury</th></tr></thead>
+              <tbody>
+                <tr><td>Active Concentration</td><td class="is-us">✓ Clinical-grade botanical actives</td><td>✕ Diluted fillers &amp; silicones</td></tr>
+                <tr><td>Synthetic Fragrance</td><td class="is-us">✓ 100% fragrance &amp; essential-oil free</td><td>✕ Irritating perfumes</td></tr>
+                <tr><td>Pricing Transparency</td><td class="is-us">✓ Direct-to-you without retail markups</td><td>✕ 6× department store markup</td></tr>
+                <tr><td>Guarantee</td><td class="is-us">✓ 30-day risk-free full refund</td><td>✕ Store credit only</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- REVIEWS -->
+      <section id="reviews" class="a-section a-section--tint">
+        <div class="a-container">
+          <div class="a-head a-head--center">
+            <span class="a-kicker">4.9 / 5.0 VERIFIED RATING</span>
+            <h2 class="a-title">Loved by 12,000+ Rituals</h2>
+          </div>
+          <div class="a-grid-3 a-grid-3--reviews">
+            <article class="a-review">
+              <div class="a-pcard__stars">★★★★★</div>
+              <p>"Replaced four different serums on my bathroom counter. My skin woke up calmer within the first week."</p>
+              <div class="a-review__foot"><strong>Claire M.</strong><span style="color:var(--a-success);">✓ Verified Buyer</span></div>
+            </article>
+            <article class="a-review">
+              <div class="a-pcard__stars">★★★★★</div>
+              <p>"The ceramic barrier cream feels like silk and sits beautifully under makeup without ever pilling."</p>
+              <div class="a-review__foot"><strong>Hannah L.</strong><span style="color:var(--a-success);">✓ Verified Buyer</span></div>
+            </article>
+            <article class="a-review">
+              <div class="a-pcard__stars">★★★★★</div>
+              <p>"Packaging is gorgeous, shipping was fast, and the 3-piece ritual set made the easiest birthday gift."</p>
+              <div class="a-review__foot"><strong>Sofia R.</strong><span style="color:var(--a-success);">✓ Verified Buyer</span></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq" class="a-section">
+        <div class="a-container">
+          <div class="a-head a-head--center">
+            <span class="a-kicker">QUESTIONS</span>
+            <h2 class="a-title">Frequently Asked</h2>
+          </div>
+          <div class="a-faq-list">
+            <details class="a-faq" open><summary>Is this safe for sensitive or acne-prone skin?</summary><div class="a-faq__body">Yes. Every formula is non-comedogenic, dermatologist-tested, and free from synthetic fragrance, parabens, and harsh drying alcohols.</div></details>
+            <details class="a-faq"><summary>How does the 30-Day Money-Back Guarantee work?</summary><div class="a-faq__body">Try your order for 30 days. If you're not completely in love with the results, simply email our care team for a full refund.</div></details>
+            <details class="a-faq"><summary>How long does shipping take?</summary><div class="a-faq__body">Orders dispatch within 24 hours with tracked delivery. Complimentary express shipping unlocks automatically at $75+.</div></details>
+          </div>
+        </div>
+      </section>
+
+      <!-- MINIMALIST SVG TRUST BAR -->
+      <section class="a-section a-section--tint" style="padding-block:48px;">
+        <div class="a-container">
+          <div class="a-trust-grid">
+            <div class="a-trust-card"><div class="a-trust-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3z" stroke="currentColor" stroke-width="1.6"/><path d="M8.5 12.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div><strong>30-Day Guarantee</strong><span>Risk-free full refund</span></div>
+            <div class="a-trust-card"><div class="a-trust-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M1 3h15v13H1zM16 8h4l3 3v5h-7V8z" stroke="currentColor" stroke-width="1.6"/><circle cx="5.5" cy="18.5" r="2.5" stroke="currentColor" stroke-width="1.6"/><circle cx="18.5" cy="18.5" r="2.5" stroke="currentColor" stroke-width="1.6"/></svg></div><strong>Complimentary Shipping</strong><span>Free over $75</span></div>
+            <div class="a-trust-card"><div class="a-trust-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="4" y="11" width="16" height="10" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M8 11V7a4 4 0 0 1 8 0v4" stroke="currentColor" stroke-width="1.6"/></svg></div><strong>Encrypted Checkout</strong><span>Shop Pay, Apple Pay &amp; cards</span></div>
+            <div class="a-trust-card"><div class="a-trust-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 3l2.6 5.3 5.9.8-4.2 4.1 1 5.8L12 16.2 6.7 19l1-5.8L3.5 9.1l5.9-.8L12 3z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div><strong>Small-Batch Craft</strong><span>4.9/5 verified rating</span></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="a-footer" style="padding-bottom:92px;">
+      <div class="a-container">
+        <div class="a-footer__grid">
+          <div><span class="a-logo" style="color:#faf8f5;">ATELIER</span><p style="color:rgba(250,248,245,0.68);font-size:0.88rem;margin-top:12px;">100% Original Shopify OS 2.0 Editorial Theme by Polygon Branding — designed for beauty, boutique, fashion &amp; wellness stores.</p></div>
+          <div><h4>Shop</h4><ul><li><a href="#bestsellers">Bestsellers</a></li><li><a href="#ritual">Signature Serum</a></li><li><a href="#compare">Why Atelier</a></li></ul></div>
+          <div><h4>Care</h4><ul><li><a href="#faq">FAQ</a></li><li><a href="#reviews">Reviews</a></li><li><a href="volt.html">View VOLT Dark Theme &rarr;</a></li></ul></div>
+          <div>
+            <h4>Join The List</h4>
+            <p style="color:rgba(250,248,245,0.68);font-size:0.85rem;margin:0;">Unlock 10% off your first ritual.</p>
+            <form class="a-news" onsubmit="event.preventDefault();alert('Demo signup captured!');"><input type="email" placeholder="Email address" required><button type="submit" class="a-btn" style="min-height:44px;padding:0 18px;background:#faf8f5;color:#161513;">Join</button></form>
+          </div>
+        </div>
+        <div style="padding-top:24px;font-size:0.78rem;color:rgba(250,248,245,0.5);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;">
+          <span>&copy; 2026 ATELIER · By Polygon Branding</span><span>100% Original Shopify OS 2.0 Theme</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- SLIDE-OUT BAG DRAWER -->
+    <div class="a-drawer" id="DemoBag" aria-hidden="true">
+      <div class="a-drawer__bg" data-demo-close></div>
+      <aside class="a-drawer__panel" role="dialog" aria-modal="true" aria-label="Your Bag">
+        <div class="a-drawer__head">
+          <h2 class="a-serif" style="font-size:1.6rem;">Your Bag (<span data-demo-count>0</span>)</h2>
+          <button type="button" data-demo-close style="background:none;border:none;font-size:1.2rem;cursor:pointer;">✕</button>
+        </div>
+        <div class="a-drawer__ship">
+          <div id="AShipTxt">Add <strong>$75.00</strong> more for Complimentary Shipping</div>
+          <div class="a-ship-track"><span class="a-ship-fill" id="AShipFill" style="width:0%;"></span></div>
+        </div>
+        <div class="a-drawer__body" id="ABagItems"></div>
+        <div class="a-drawer__foot">
+          <div style="display:flex;justify-content:space-between;font-size:1rem;"><span>Subtotal</span><strong id="ABagSub">$0.00</strong></div>
+          <button type="button" class="a-btn a-btn--primary a-btn--full" onclick="alert('In Shopify, this opens Shopify Checkout!')">Proceed to Checkout</button>
+        </div>
+      </aside>
+    </div>
+
+    <!-- FLOATING 1-CLICK PALETTE SWITCHER -->
+    <div class="demo-bar">
+      <span>1-Click Palette:</span>
+      <button type="button" class="demo-btn is-active" data-pal="#faf8f5,#f2efe9,#161513,#b48a60"><span class="demo-dot" style="background:#f2efe9;"></span>Warm Ivory</button>
+      <button type="button" class="demo-btn" data-pal="#fdf7f6,#f6e8e5,#231819,#b56b6b"><span class="demo-dot" style="background:#f6e8e5;"></span>Blush Rose</button>
+      <button type="button" class="demo-btn" data-pal="#f5f7f4,#e8eee6,#162118,#5b7c5e"><span class="demo-dot" style="background:#e8eee6;"></span>Sage Botanical</button>
+      <button type="button" class="demo-btn" data-pal="#f8f8f8,#ededed,#111111,#666666"><span class="demo-dot" style="background:#111111;"></span>Monochrome</button>
+    </div>
+
+    <script>
+      (function () {
+        document.querySelectorAll('[data-pal]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            document.querySelectorAll('[data-pal]').forEach((b) => b.classList.remove('is-active'));
+            btn.classList.add('is-active');
+            const [bg, surf, ink, hi] = btn.dataset.pal.split(',');
+            const r = document.documentElement.style;
+            r.setProperty('--a-bg', bg); r.setProperty('--a-surface', surf);
+            r.setProperty('--a-ink', ink); r.setProperty('--a-accent', ink);
+            r.setProperty('--a-accent-text', bg); r.setProperty('--a-highlight', hi);
+          });
+        });
+
+        const mainImg = document.getElementById('AMainImg');
+        document.querySelectorAll('[data-thumb]').forEach((t) => {
+          t.addEventListener('click', () => {
+            document.querySelectorAll('[data-thumb]').forEach((x) => x.classList.remove('is-active'));
+            t.classList.add('is-active');
+            mainImg.src = t.dataset.thumb;
+          });
+        });
+
+        let bundle = 1;
+        const mainAdd = document.getElementById('AMainAdd');
+        const buyPrice = document.getElementById('ABuyPrice');
+        const buyComp = document.getElementById('ABuyCompare');
+        document.querySelectorAll('[data-abundle]').forEach((b) => {
+          b.addEventListener('click', () => {
+            bundle = Number(b.dataset.abundle);
+            document.querySelectorAll('[data-abundle]').forEach((x) => x.classList.toggle('is-active', x === b));
+            buyPrice.textContent = bundle === 2 ? '$98.00' : '$58.00';
+            buyComp.textContent = bundle === 2 ? '$116.00' : '$72.00';
+            mainAdd.textContent = bundle === 2 ? 'Add Routine Duo — $98.00' : 'Add to Bag — $58.00';
+          });
+        });
+
+        const bag = [];
+        const drawer = document.getElementById('DemoBag');
+        const itemsEl = document.getElementById('ABagItems');
+        const subEl = document.getElementById('ABagSub');
+        const shipTxt = document.getElementById('AShipTxt');
+        const shipFill = document.getElementById('AShipFill');
+        const fmt = (c) => '$' + (c / 100).toFixed(2);
+        const openBag = () => { drawer.classList.add('is-open'); drawer.setAttribute('aria-hidden', 'false'); };
+        const closeBag = () => { drawer.classList.remove('is-open'); drawer.setAttribute('aria-hidden', 'true'); };
+
+        const mobNav = document.getElementById('AMobNav');
+        const openMenu = () => { mobNav.classList.add('is-open'); mobNav.setAttribute('aria-hidden', 'false'); };
+        const closeMenu = () => { mobNav.classList.remove('is-open'); mobNav.setAttribute('aria-hidden', 'true'); };
+
+        document.addEventListener('click', (e) => {
+          if (e.target.closest('[data-demo-open]')) openBag();
+          if (e.target.closest('[data-demo-close]')) closeBag();
+          if (e.target.closest('[data-amenu-open]')) openMenu();
+          if (e.target.closest('[data-amenu-close]')) closeMenu();
+        });
+        document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeBag(); closeMenu(); } });
+
+        function render() {
+          const count = bag.reduce((s, i) => s + i.qty, 0);
+          const total = bag.reduce((s, i) => s + i.price * i.qty, 0);
+          document.querySelectorAll('[data-demo-count]').forEach((el) => (el.textContent = count));
+          subEl.textContent = fmt(total);
+          if (total >= 7500) {
+            shipTxt.innerHTML = '✓ Complimentary Express Shipping Unlocked';
+            shipFill.style.width = '100%';
+          } else {
+            shipTxt.innerHTML = 'Add <strong>' + fmt(7500 - total) + '</strong> more for Complimentary Shipping';
+            shipFill.style.width = Math.round((total / 7500) * 100) + '%';
+          }
+          if (!bag.length) {
+            itemsEl.innerHTML = '<p style="text-align:center;color:var(--a-muted);padding:40px 0;">Your bag is empty.</p>';
+            return;
+          }
+          itemsEl.innerHTML = bag.map((it, i) => `
+            <div class="a-citem">
+              <img src="${it.img}" alt="${it.title}">
+              <div style="flex:1;display:flex;flex-direction:column;gap:4px;">
+                <strong style="font-family:var(--a-font-serif);font-size:1.1rem;">${it.title}</strong>
+                <span style="font-size:0.78rem;color:var(--a-muted);">${it.variant}</span>
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-top:auto;">
+                  <div class="a-qty">
+                    <button type="button" onclick="window._aQty(${i},-1)">−</button>
+                    <span>${it.qty}</span>
+                    <button type="button" onclick="window._aQty(${i},1)">+</button>
+                  </div>
+                  <strong>${fmt(it.price * it.qty)}</strong>
+                </div>
+              </div>
+            </div>`).join('');
+        }
+
+        function add(title, variant, price, img) {
+          const f = bag.find((x) => x.title === title && x.variant === variant);
+          if (f) f.qty++; else bag.push({ title, variant, price, img, qty: 1 });
+          render(); openBag();
+        }
+        window._aQty = (i, d) => { bag[i].qty += d; if (bag[i].qty <= 0) bag.splice(i, 1); render(); };
+
+        document.querySelectorAll('[data-add]').forEach((b) => {
+          b.addEventListener('click', () => add(b.dataset.add, b.dataset.var, Number(b.dataset.price), b.dataset.img));
+        });
+        mainAdd.addEventListener('click', () => {
+          if (bundle === 2) add('Botanical Glow Serum — Routine Duo', '2× 30ml (Save 15%)', 9800, 'atelier-demo-images/serum.jpg');
+          else add('Botanical Glow Serum', '30ml · Full Size', 5800, 'atelier-demo-images/serum.jpg');
+        });
+
+        // Interactive Shoppable Lookbook Hotspots
+        const ALOOK = {
+          serum: { title: 'Botanical Glow Serum', price: 5800, var: '30ml · Full Size', img: 'atelier-demo-images/serum.jpg', url: 'atelier-product.html?item=serum' },
+          cream: { title: 'Sculpted Barrier Cream', price: 6400, var: '50ml · Ceramic Jar', img: 'atelier-demo-images/cream.jpg', url: 'atelier-product.html?item=cream' },
+          ritual: { title: 'The Complete 3-Piece Ritual', price: 12800, var: '3-Piece Gift Set', img: 'atelier-demo-images/bundle.jpg', url: 'atelier-product.html?item=ritual' }
+        };
+        let activePin = ALOOK.serum;
+        document.querySelectorAll('[data-apin]').forEach((pin) => {
+          pin.addEventListener('click', () => {
+            activePin = ALOOK[pin.dataset.apin];
+            document.querySelectorAll('[data-apin]').forEach((p) => p.classList.toggle('is-active', p === pin));
+            document.getElementById('ALookImg').src = activePin.img;
+            document.getElementById('ALookTitle').textContent = activePin.title;
+            document.getElementById('ALookTitle').href = activePin.url;
+            document.getElementById('ALookView').href = activePin.url;
+            document.getElementById('ALookPrice').textContent = fmt(activePin.price);
+          });
+        });
+        document.getElementById('ALookAdd').addEventListener('click', () => add(activePin.title, activePin.var, activePin.price, activePin.img));
+        render();
+      })();
+    </script>
+  </body>
+</html>

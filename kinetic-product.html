@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Drop 04 Details — KINETIC Streetwear Shopify 2.0 Theme</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/kinetic-theme.css">
+  </head>
+  <body>
+    <div class="k-announce">DROP 04 LIVE NOW · <span>LIMITED ARCHIVE RUN</span> · FREE EXPRESS SHIPPING OVER $120</div>
+
+    <header class="k-header">
+      <div class="k-container k-header__inner">
+        <div class="k-header__left">
+          <button type="button" class="k-menu-btn" data-kmenu-open aria-label="Open menu">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>
+          </button>
+          <a href="streetwear.html" class="k-logo">KINETIC</a>
+        </div>
+        <nav class="k-nav">
+          <a href="streetwear.html#drop">Drop 04</a>
+          <a href="streetwear.html#featured">Fit Bundle</a>
+          <a href="streetwear.html#trust">Shipping &amp; Fit</a>
+          <a href="volt.html">VOLT</a>
+          <a href="atelier.html">ATELIER</a>
+        </nav>
+        <button type="button" class="k-bag-btn" data-kpdp-open>BAG (<span data-kpdp-count>0</span>)</button>
+      </div>
+    </header>
+
+    <!-- MOBILE NAVIGATION DRAWER -->
+    <div class="k-mobnav" id="KMobNav" aria-hidden="true">
+      <div class="k-mobnav__bg" data-kmenu-close></div>
+      <aside class="k-mobnav__panel" role="dialog" aria-modal="true" aria-label="Navigation menu">
+        <div class="k-mobnav__head">
+          <span class="k-logo" style="font-size:1.5rem;">KINETIC</span>
+          <button type="button" data-kmenu-close style="background:none;border:none;font-size:1.25rem;cursor:pointer;" aria-label="Close menu">✕</button>
+        </div>
+        <nav class="k-mobnav__links">
+          <a href="streetwear.html">Home</a>
+          <a href="kinetic-product.html?item=hoodie">500GSM Boxy Hoodie</a>
+          <a href="kinetic-product.html?item=tee">320GSM Bone Tee</a>
+          <a href="kinetic-product.html?item=bomber">Matte Tech Bomber</a>
+          <a href="kinetic-product.html?item=cargo">Heavy Utility Cargo</a>
+          <a href="streetwear.html#trust">Shipping &amp; Fit</a>
+        </nav>
+        <div class="k-mobnav__foot">
+          <a href="streetwear.html#drop" class="k-btn k-btn--primary k-btn--full" style="min-height:44px;">Back to Drop 04 &rarr;</a>
+        </div>
+      </aside>
+    </div>
+
+    <main>
+      <section class="k-section">
+        <div class="k-container">
+          <nav class="k-breadcrumb" aria-label="Breadcrumb">
+            <a href="streetwear.html">Home</a>
+            <span>/</span>
+            <a href="streetwear.html#drop">Drop 04</a>
+            <span>/</span>
+            <span id="KCrumb">500GSM Boxy Hoodie</span>
+          </nav>
+
+          <div class="k-buy-grid">
+            <div class="k-pdp-sticky">
+              <div class="k-buy-img"><img id="KPdpImg" src="kinetic-demo-images/hoodie.jpg" alt="Kinetic Piece"></div>
+              <div class="k-thumbs" id="KPdpThumbs"></div>
+            </div>
+
+            <div class="k-buy-info">
+              <span class="k-kicker" id="KKicker">DROP 04 // LIMITED ARCHIVE</span>
+              <h1 class="k-title" id="KTitle">500GSM WASHED BOXY HOODIE</h1>
+              <div style="display:flex;align-items:baseline;gap:12px;">
+                <strong id="KPrice" style="font-size:2rem;">$118.00</strong>
+                <s id="KCompare" style="color:var(--k-muted);">$145.00</s>
+              </div>
+              <p id="KDesc" style="margin:0;color:var(--k-muted);font-size:0.95rem;"></p>
+
+              <div class="k-stock-bar">
+                <div class="k-stock-top"><span id="KStockLbl">LIMITED RUN — 86% CLAIMED</span><span style="color:var(--k-hot);">NO RESTOCK</span></div>
+                <div class="k-stock-track"><span class="k-stock-fill" id="KStockFill"></span></div>
+              </div>
+
+              <div>
+                <div style="font-size:0.72rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;margin-bottom:8px;">Select Size: <span id="KSizeLbl">L</span></div>
+                <div class="k-sizes" id="KSizes">
+                  <button type="button" class="k-size-btn" data-sz="S">S</button>
+                  <button type="button" class="k-size-btn" data-sz="M">M</button>
+                  <button type="button" class="k-size-btn is-active" data-sz="L">L</button>
+                  <button type="button" class="k-size-btn" data-sz="XL">XL</button>
+                </div>
+              </div>
+
+              <div class="k-bundles">
+                <button type="button" class="k-bcard is-active" data-kb="1">
+                  <strong>1× Single Piece</strong>
+                  <span style="font-size:0.76rem;opacity:0.75;">Standard Drop Price</span>
+                  <strong id="KB1">$118</strong>
+                </button>
+                <button type="button" class="k-bcard" data-kb="2">
+                  <strong>2× Fit Bundle (Save $25)</strong>
+                  <span style="font-size:0.76rem;opacity:0.75;">Pair w/ 320GSM Bone Tee</span>
+                  <strong id="KB2">$147</strong>
+                </button>
+              </div>
+
+              <button type="button" class="k-btn k-btn--primary k-btn--full" id="KAddBtn">ADD TO BAG — $118.00</button>
+
+              <div class="k-pay-strip">
+                <span>FREE EXPRESS $120+</span>
+                <span>//</span>
+                <span>SHOP PAY &amp; APPLE PAY</span>
+                <span>//</span>
+                <span>30-DAY SIZE SWAPS</span>
+              </div>
+
+              <div class="k-guarantee">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3z" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 12.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                <span><strong>30-Day Fit Guarantee:</strong> Free instant size swaps &amp; easy returns on unworn pieces.</span>
+              </div>
+
+              <div class="k-pdp-acc">
+                <details open>
+                  <summary>Fabric &amp; Construction</summary>
+                  <div class="k-pdp-acc__body" id="KFabric"></div>
+                </details>
+                <details>
+                  <summary>Fit &amp; Sizing Guide</summary>
+                  <div class="k-pdp-acc__body" id="KFit"></div>
+                </details>
+                <details>
+                  <summary>Shipping &amp; Exchanges</summary>
+                  <div class="k-pdp-acc__body">Dispatches within 24 hours. Free express shipping on orders over $120. Instant size exchanges within 30 days.</div>
+                </details>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRUST BAR -->
+      <section class="k-section k-section--tint" style="padding-block:40px;">
+        <div class="k-container">
+          <div class="k-trust-grid">
+            <div class="k-trust-card"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3z" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 12.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><strong>30-Day Swaps</strong><span>Free size exchanges</span></div>
+            <div class="k-trust-card"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M1 3h15v13H1zM16 8h4l3 3v5h-7V8z" stroke="currentColor" stroke-width="1.8"/><circle cx="5.5" cy="18.5" r="2.5" stroke="currentColor" stroke-width="1.8"/><circle cx="18.5" cy="18.5" r="2.5" stroke="currentColor" stroke-width="1.8"/></svg><strong>24h Dispatch</strong><span>Free shipping $120+</span></div>
+            <div class="k-trust-card"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="4" y="11" width="16" height="10" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M8 11V7a4 4 0 0 1 8 0v4" stroke="currentColor" stroke-width="1.8"/></svg><strong>Encrypted Pay</strong><span>Shop Pay &amp; Apple Pay</span></div>
+            <div class="k-trust-card"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" stroke="currentColor" stroke-width="1.8"/></svg><strong>500GSM Mill</strong><span>Zero-shrink fleece</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- RECOMMENDED PRODUCTS AT BOTTOM -->
+      <section class="k-section">
+        <div class="k-container">
+          <div class="k-head">
+            <div><span class="k-kicker">COMPLETE THE FIT</span><h2 class="k-title">RECOMMENDED PRODUCTS</h2></div>
+            <a href="streetwear.html#drop" style="font-size:0.76rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;">VIEW FULL DROP &rarr;</a>
+          </div>
+          <div class="k-grid-3" id="KRelated"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="k-footer">
+      <div class="k-container" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:0.82rem;color:rgba(255,255,255,0.68);">
+        <span>&copy; 2026 KINETIC · By Polygon Branding</span>
+        <a href="streetwear.html">&larr; Back to Drop 04</a>
+      </div>
+    </footer>
+
+    <div class="k-drawer" id="KDrawer" aria-hidden="true">
+      <div class="k-drawer__bg" data-kpdp-close></div>
+      <aside class="k-drawer__panel">
+        <div class="k-drawer__head">
+          <h2 class="k-display" style="font-size:1.45rem;">YOUR BAG (<span data-kpdp-count>0</span>)</h2>
+          <button type="button" data-kpdp-close style="background:none;border:none;font-size:1.2rem;cursor:pointer;">✕</button>
+        </div>
+        <div class="k-drawer__ship" id="KShip">FREE EXPRESS SHIPPING OVER $120</div>
+        <div class="k-drawer__body" id="KItems"></div>
+        <div class="k-drawer__foot">
+          <div style="display:flex;justify-content:space-between;font-weight:700;"><span>SUBTOTAL</span><strong id="KSub">$0.00</strong></div>
+          <button type="button" class="k-btn k-btn--primary k-btn--full" onclick="alert('Opens Shopify Checkout in live store!')">CHECKOUT &rarr;</button>
+        </div>
+      </aside>
+    </div>
+
+    <script>
+      (function () {
+        const PIECES = {
+          hoodie: {
+            title: '500GSM WASHED BOXY HOODIE', price: 11800, compare: 14500, stock: '86% CLAIMED', pct: 86,
+            kicker: 'SIGNATURE PIECE · DROP 04',
+            desc: 'Cut from custom-milled 500GSM French terry cotton with enzyme stone wash, double-lined structured hood, and drop-shoulder boxy drape.',
+            imgs: ['kinetic-demo-images/hoodie.jpg', 'kinetic-demo-images/hero.jpg', 'kinetic-demo-images/tee.jpg'],
+            fabric: '100% combed heavyweight 500GSM cotton fleece. Enzyme garment-washed for a lived-in charcoal fade. Zero-shrink pre-treated.',
+            fit: 'Oversized boxy fit. Take your true size for the intended drop-shoulder silhouette, or size down for a standard fit.'
+          },
+          tee: {
+            title: '320GSM BONE BOXY TEE', price: 5400, compare: 6800, stock: '79% CLAIMED', pct: 79,
+            kicker: 'NEW DROP · ARCHIVE 04',
+            desc: 'Architectural 320GSM heavyweight jersey tee in raw bone with a thick 1.25" ribbed collar that never loses structure.',
+            imgs: ['kinetic-demo-images/tee.jpg', 'kinetic-demo-images/hero.jpg', 'kinetic-demo-images/hoodie.jpg'],
+            fabric: '100% heavyweight 320GSM ring-spun cotton jersey. Custom pigment dye in Raw Bone.',
+            fit: 'Relaxed cropped-boxy block with extended half-sleeves. True to size for an effortless oversized drape.'
+          },
+          bomber: {
+            title: 'MATTE TECH UTILITY BOMBER', price: 16800, compare: 21000, stock: '91% CLAIMED', pct: 91,
+            kicker: 'ARCHIVE 04 · OUTERWEAR',
+            desc: 'Water-repellent matte nylon technical bomber with articulated sleeves, storm-flap welt pockets, and tonal matte hardware.',
+            imgs: ['kinetic-demo-images/jacket.jpg', 'kinetic-demo-images/hero.jpg', 'kinetic-demo-images/hoodie.jpg'],
+            fabric: '3-layer matte ripstop nylon shell with lightweight recycled thermal fill and brushed YKK two-way metal zip.',
+            fit: 'Structured cropped bomber cut engineered to layer cleanly over 500GSM hoodies.'
+          },
+          cargo: {
+            title: 'ARCHIVE WIDE UTILITY CARGO', price: 13400, compare: 16500, stock: '84% CLAIMED', pct: 84,
+            kicker: 'DROP 04 · BOTTOMS',
+            desc: 'Heavyweight 14oz matte cotton-twill cargo pant featuring articulated knee pleats, bellows pockets, and hidden cinch hem toggles.',
+            imgs: ['kinetic-demo-images/hero.jpg', 'kinetic-demo-images/jacket.jpg', 'kinetic-demo-images/hoodie.jpg'],
+            fabric: '14oz brushed ripstop cotton twill with reinforced double-needle seams and anodized matte hardware.',
+            fit: 'Relaxed straight-wide leg with adjustable ankle toggles to stack cleanly over sneakers or boots.'
+          }
+        };
+
+        const p = new URLSearchParams(location.search);
+        const key = PIECES[p.get('item')] ? p.get('item') : 'hoodie';
+        const piece = PIECES[key];
+        const fmt = (c) => '$' + (c / 100).toFixed(2);
+        const bundlePrice = piece.price + 2900;
+
+        document.title = piece.title + ' — KINETIC';
+        document.getElementById('KCrumb').textContent = piece.title;
+        document.getElementById('KKicker').textContent = piece.kicker;
+        document.getElementById('KTitle').textContent = piece.title;
+        document.getElementById('KPrice').textContent = fmt(piece.price);
+        document.getElementById('KCompare').textContent = fmt(piece.compare);
+        document.getElementById('KDesc').textContent = piece.desc;
+        document.getElementById('KStockLbl').textContent = 'LIMITED RUN — ' + piece.stock;
+        document.getElementById('KStockFill').style.width = piece.pct + '%';
+        document.getElementById('KB1').textContent = fmt(piece.price);
+        document.getElementById('KB2').textContent = fmt(bundlePrice);
+        document.getElementById('KFabric').textContent = piece.fabric;
+        document.getElementById('KFit').textContent = piece.fit;
+
+        const mainImg = document.getElementById('KPdpImg');
+        mainImg.src = piece.imgs[0];
+        const thumbs = document.getElementById('KPdpThumbs');
+        thumbs.innerHTML = piece.imgs.map((s, i) => `<button type="button" class="k-thumb${i === 0 ? ' is-active' : ''}" data-s="${s}"><img src="${s}" alt="View ${i + 1}"></button>`).join('');
+        thumbs.addEventListener('click', (e) => {
+          const b = e.target.closest('[data-s]');
+          if (!b) return;
+          thumbs.querySelectorAll('.k-thumb').forEach((x) => x.classList.remove('is-active'));
+          b.classList.add('is-active');
+          mainImg.src = b.dataset.s;
+        });
+
+        let sz = 'L';
+        let kb = 1;
+        document.querySelectorAll('#KSizes .k-size-btn').forEach((b) => {
+          b.addEventListener('click', () => {
+            sz = b.dataset.sz;
+            document.getElementById('KSizeLbl').textContent = sz;
+            document.querySelectorAll('#KSizes .k-size-btn').forEach((x) => x.classList.toggle('is-active', x === b));
+          });
+        });
+
+        const addBtn = document.getElementById('KAddBtn');
+        const sync = () => {
+          const pr = kb === 2 ? bundlePrice : piece.price;
+          document.getElementById('KPrice').textContent = fmt(pr);
+          addBtn.textContent = kb === 2 ? `ADD 2-PIECE FIT BUNDLE — ${fmt(pr)}` : `ADD TO BAG — ${fmt(pr)}`;
+        };
+        sync();
+        document.querySelectorAll('[data-kb]').forEach((b) => {
+          b.addEventListener('click', () => {
+            kb = Number(b.dataset.kb);
+            document.querySelectorAll('[data-kb]').forEach((x) => x.classList.toggle('is-active', x === b));
+            sync();
+          });
+        });
+
+        // 3 Recommended Products with Quick Add
+        const recEntries = Object.entries(PIECES).filter(([k]) => k !== key).slice(0, 3);
+        document.getElementById('KRelated').innerHTML = recEntries.map(([k, it]) => `
+          <article class="k-pcard">
+            <div class="k-pcard__media"><a href="kinetic-product.html?item=${k}" class="k-pcard__media-link"><img src="${it.imgs[0]}" alt="${it.title}"></a><span class="k-pcard__tag">ARCHIVE 04</span></div>
+            <div class="k-pcard__body">
+              <div class="k-pcard__top"><a href="kinetic-product.html?item=${k}" class="k-pcard__title">${it.title}</a><span class="k-pcard__price">${fmt(it.price)}</span></div>
+              <button type="button" class="k-btn k-btn--primary k-btn--full" style="min-height:40px;margin-top:auto;" data-krec-add="${k}">Quick Add (L)</button>
+            </div>
+          </article>`).join('');
+
+        const bag = [];
+        const drawer = document.getElementById('KDrawer');
+        const mobNav = document.getElementById('KMobNav');
+        const open = () => { drawer.classList.add('is-open'); drawer.setAttribute('aria-hidden', 'false'); };
+        const close = () => { drawer.classList.remove('is-open'); drawer.setAttribute('aria-hidden', 'true'); };
+        const openMenu = () => { mobNav.classList.add('is-open'); mobNav.setAttribute('aria-hidden', 'false'); };
+        const closeMenu = () => { mobNav.classList.remove('is-open'); mobNav.setAttribute('aria-hidden', 'true'); };
+
+        document.addEventListener('click', (e) => {
+          if (e.target.closest('[data-kpdp-open]')) open();
+          if (e.target.closest('[data-kpdp-close]')) close();
+          if (e.target.closest('[data-kmenu-open]')) openMenu();
+          if (e.target.closest('[data-kmenu-close]')) closeMenu();
+          const rb = e.target.closest('[data-krec-add]');
+          if (rb) {
+            const it = PIECES[rb.dataset.krecAdd];
+            addBag(it.title, 'Size L', it.price, it.imgs[0]);
+          }
+        });
+        document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { close(); closeMenu(); } });
+
+        function render() {
+          const cnt = bag.reduce((s, i) => s + i.qty, 0);
+          const tot = bag.reduce((s, i) => s + i.price * i.qty, 0);
+          document.querySelectorAll('[data-kpdp-count]').forEach((e) => (e.textContent = cnt));
+          document.getElementById('KSub').textContent = fmt(tot);
+          document.getElementById('KShip').textContent = tot >= 12000 ? '✓ FREE EXPRESS SHIPPING UNLOCKED' : 'ADD ' + fmt(12000 - tot) + ' MORE FOR FREE SHIPPING';
+          document.getElementById('KItems').innerHTML = bag.length
+            ? bag.map((it) => `<div class="k-citem"><img src="${it.img}"><div><strong>${it.title}</strong><div style="font-size:0.78rem;color:var(--k-muted);">${it.variant} · Qty ${it.qty}</div><strong>${fmt(it.price * it.qty)}</strong></div></div>`).join('')
+            : '<p style="text-align:center;color:var(--k-muted);padding:36px 0;">YOUR BAG IS EMPTY.</p>';
+        }
+        function addBag(title, variant, price, img) {
+          const f = bag.find((x) => x.title === title && x.variant === variant);
+          if (f) f.qty++; else bag.push({ title, variant, price, img, qty: 1 });
+          render(); open();
+        }
+        addBtn.addEventListener('click', () => {
+          const pr = kb === 2 ? bundlePrice : piece.price;
+          const t = kb === 2 ? `${piece.title} + 320GSM Tee` : piece.title;
+          addBag(t, 'Size ' + sz, pr, piece.imgs[0]);
+        });
+        render();
+      })();
+    </script>
+  </body>
+</html>
