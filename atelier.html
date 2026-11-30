@@ -48,8 +48,8 @@
         </button>
         <nav class="a-nav">
           <a href="#bestsellers">Bestsellers</a>
-          <a href="#ritual">Signature Serum</a>
-          <a href="#compare">Why Atelier</a>
+          <a href="#results">Results</a>
+          <a href="#ugc">Routines</a>
           <a href="#reviews">Reviews</a>
           <a href="#faq">FAQ</a>
         </nav>
@@ -72,10 +72,11 @@
         </div>
         <nav class="a-mobnav__links">
           <a href="#bestsellers" data-amenu-close>Bestsellers</a>
+          <a href="#results" data-amenu-close>Before &amp; After Results</a>
+          <a href="#ugc" data-amenu-close>Real Routines (Video)</a>
           <a href="atelier-product.html?item=serum">Botanical Glow Serum</a>
           <a href="atelier-product.html?item=cream">Sculpted Barrier Cream</a>
           <a href="atelier-product.html?item=ritual">3-Piece Ritual Set</a>
-          <a href="#compare" data-amenu-close>Why Atelier</a>
           <a href="#reviews" data-amenu-close>Verified Reviews</a>
           <a href="#faq" data-amenu-close>FAQ</a>
         </nav>
@@ -154,19 +155,19 @@
       <section class="a-section" style="padding-bottom: 12px; border-bottom: none;">
         <div class="a-container">
           <div class="a-bento">
-            <a href="atelier-product.html?item=serum" class="a-bento__item a-bento__item--tall">
+            <a href="atelier-product.html?item=serum" class="a-bento__item a-bento__item--tall" data-reveal style="--stagger:0ms;">
               <img src="atelier-demo-images/serum.jpg" alt="Botanical Serums">
               <span class="a-bento__label">Botanical Serums &rarr;</span>
             </a>
-            <a href="atelier-product.html?item=cream" class="a-bento__item">
+            <a href="atelier-product.html?item=cream" class="a-bento__item" data-reveal style="--stagger:70ms;">
               <img src="atelier-demo-images/cream.jpg" alt="Barrier Creams">
               <span class="a-bento__label">Barrier Creams</span>
             </a>
-            <a href="atelier-product.html?item=mist" class="a-bento__item">
+            <a href="atelier-product.html?item=mist" class="a-bento__item" data-reveal style="--stagger:140ms;">
               <img src="atelier-demo-images/hero.jpg" alt="Daily Essentials">
               <span class="a-bento__label">Daily Essentials</span>
             </a>
-            <a href="atelier-product.html?item=ritual" class="a-bento__item a-bento__item--tall">
+            <a href="atelier-product.html?item=ritual" class="a-bento__item a-bento__item--tall" data-reveal style="--stagger:210ms;">
               <img src="atelier-demo-images/bundle.jpg" alt="Giftable Ritual Sets">
               <span class="a-bento__label">Ritual Sets (Save $28) &rarr;</span>
             </a>
@@ -177,14 +178,14 @@
       <!-- BESTSELLERS GRID -->
       <section id="bestsellers" class="a-section">
         <div class="a-container">
-          <div class="a-head a-head--center">
+          <div class="a-head a-head--center" data-reveal>
             <span class="a-kicker">CURATED ESSENTIALS</span>
             <h2 class="a-title">The Bestsellers</h2>
             <p class="a-sub">Three timeless formulas engineered to replace cluttered routines.</p>
           </div>
 
           <div class="a-grid-3">
-            <article class="a-pcard">
+            <article class="a-pcard" data-reveal style="--stagger:0ms;">
               <div class="a-pcard__media">
                 <a href="atelier-product.html?item=serum" class="a-pcard__media-link">
                   <img src="atelier-demo-images/serum.jpg" alt="Botanical Glow Serum">
@@ -200,7 +201,7 @@
               </div>
             </article>
 
-            <article class="a-pcard">
+            <article class="a-pcard" data-reveal style="--stagger:90ms;">
               <div class="a-pcard__media">
                 <a href="atelier-product.html?item=cream" class="a-pcard__media-link">
                   <img src="atelier-demo-images/cream.jpg" alt="Sculpted Barrier Cream">
@@ -216,7 +217,7 @@
               </div>
             </article>
 
-            <article class="a-pcard">
+            <article class="a-pcard" data-reveal style="--stagger:180ms;">
               <div class="a-pcard__media">
                 <a href="atelier-product.html?item=ritual" class="a-pcard__media-link">
                   <img src="atelier-demo-images/bundle.jpg" alt="The Complete 3-Piece Ritual">
@@ -293,6 +294,150 @@
         </div>
       </section>
 
+      <!-- INTERACTIVE BEFORE & AFTER COMPARISON SLIDER -->
+      <section id="results" class="a-section">
+        <div class="a-container">
+          <div class="a-ba-grid">
+            <div class="a-ba-wrap" id="ABeforeAfter" data-reveal>
+              <img class="a-ba-img a-ba-img--after" src="atelier-demo-images/hero-model.jpg" alt="Day 28 calm radiant skin after Atelier ritual">
+              <img class="a-ba-img a-ba-img--before" id="ABaBefore" src="atelier-demo-images/hero-model.jpg" alt="Day 1 before starting Atelier ritual">
+              <span class="a-ba-badge a-ba-badge--before">Before · Day 1</span>
+              <span class="a-ba-badge a-ba-badge--after">After · Day 28</span>
+              <div class="a-ba-line" id="ABaLine"></div>
+              <div class="a-ba-knob" id="ABaKnob" aria-hidden="true">↔</div>
+              <input type="range" class="a-ba-range" id="ABaRange" min="6" max="94" value="50" aria-label="Drag to compare before and after skin results">
+            </div>
+
+            <div data-reveal style="--stagger:90ms;">
+              <span class="a-kicker">CLINICAL SKIN TRIAL · 28 DAYS</span>
+              <h2 class="a-title">Visibly <span class="a-underline">calmer</span> skin you can measure</h2>
+              <p class="a-sub" style="margin-top:12px;">
+                Drag the divider left or right to compare Day 1 dullness and surface redness against Day 28 barrier radiance using Botanical Glow Serum + Sculpted Barrier Cream twice daily.
+              </p>
+
+              <div class="a-ba-stats">
+                <div class="a-ba-stat" data-reveal style="--stagger:0ms;">
+                  <strong>97%</strong>
+                  <span>felt calmer, softer skin after week one</span>
+                </div>
+                <div class="a-ba-stat" data-reveal style="--stagger:80ms;">
+                  <strong>94%</strong>
+                  <span>saw visibly brighter tone by day 28</span>
+                </div>
+                <div class="a-ba-stat" data-reveal style="--stagger:160ms;">
+                  <strong>92%</strong>
+                  <span>replaced 3+ serums with one ritual</span>
+                </div>
+              </div>
+
+              <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;">
+                <button type="button" class="a-btn a-btn--primary" data-add="The Complete 3-Piece Ritual" data-var="3-Piece Gift Set" data-price="12800" data-img="atelier-demo-images/bundle.jpg">Shop the 28-Day Ritual &rarr;</button>
+                <a href="atelier-product.html?item=serum" class="a-btn a-btn--outline">Read Clinical Notes</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5-CARD 3D FANNED UGC VERTICAL VIDEO REVIEWS DECK -->
+      <section id="ugc" class="a-section a-section--tint">
+        <div class="a-container">
+          <div class="a-head a-head--center" data-reveal>
+            <span class="a-kicker">#YOURRITUAL · REAL VIDEO REVIEWS</span>
+            <h2 class="a-title">Real people, <span class="a-underline">real</span> routines</h2>
+            <p class="a-sub">Tap any vertical reel to play, or tap + to add the exact product straight to your bag.</p>
+          </div>
+
+          <div class="a-ugc-deck" id="AUgcDeck" data-reveal style="--stagger:80ms;">
+            <article class="a-ugc-card" data-pos="-2" data-ugc-idx="0">
+              <div class="a-ugc-progress"><span></span></div>
+              <span class="a-ugc-handle">@noor.daily</span>
+              <img src="atelier-demo-images/hero-model.jpg" alt="Noor skincare review" style="object-position: 74% 18%;">
+              <button type="button" class="a-ugc-play" aria-label="Play review video">▶</button>
+              <p class="a-ugc-quote">“My morning redness calmed down by day five — zero heavy residue.”</p>
+              <div class="a-ugc-prod">
+                <img src="atelier-demo-images/cream.jpg" alt="Sculpted Barrier Cream">
+                <div class="a-ugc-prod__meta">
+                  <strong>Sculpted Barrier Cream</strong>
+                  <span>$64.00</span>
+                </div>
+                <button type="button" class="a-ugc-add" data-add="Sculpted Barrier Cream" data-var="50ml · Ceramic Jar" data-price="6400" data-img="atelier-demo-images/cream.jpg" aria-label="Add Sculpted Barrier Cream to bag">+</button>
+              </div>
+            </article>
+
+            <article class="a-ugc-card" data-pos="-1" data-ugc-idx="1">
+              <div class="a-ugc-progress"><span></span></div>
+              <span class="a-ugc-handle">@claire.skin</span>
+              <img src="atelier-demo-images/ugc-3.jpg" alt="Claire applying Botanical Glow Serum">
+              <button type="button" class="a-ugc-play" aria-label="Play review video">▶</button>
+              <p class="a-ugc-quote">“Two golden drops right out of the shower and my skin drinks it up.”</p>
+              <div class="a-ugc-prod">
+                <img src="atelier-demo-images/serum.jpg" alt="Botanical Glow Serum">
+                <div class="a-ugc-prod__meta">
+                  <strong>Botanical Glow Serum</strong>
+                  <span>$58.00</span>
+                </div>
+                <button type="button" class="a-ugc-add" data-add="Botanical Glow Serum" data-var="30ml · Full Size" data-price="5800" data-img="atelier-demo-images/serum.jpg" aria-label="Add Botanical Glow Serum to bag">+</button>
+              </div>
+            </article>
+
+            <article class="a-ugc-card" data-pos="0" data-ugc-idx="2">
+              <div class="a-ugc-progress"><span></span></div>
+              <span class="a-ugc-handle">@maya.routine</span>
+              <img src="atelier-demo-images/ugc-1.jpg" alt="Maya holding Botanical Glow Serum">
+              <button type="button" class="a-ugc-play" aria-label="Play review video">▶</button>
+              <p class="a-ugc-quote">“Replaced four bottles on my shelf — the glow is unreal under daylight.”</p>
+              <div class="a-ugc-prod">
+                <img src="atelier-demo-images/serum.jpg" alt="Botanical Glow Serum">
+                <div class="a-ugc-prod__meta">
+                  <strong>Botanical Glow Serum</strong>
+                  <span>$58.00</span>
+                </div>
+                <button type="button" class="a-ugc-add" data-add="Botanical Glow Serum" data-var="30ml · Full Size" data-price="5800" data-img="atelier-demo-images/serum.jpg" aria-label="Add Botanical Glow Serum to bag">+</button>
+              </div>
+            </article>
+
+            <article class="a-ugc-card" data-pos="1" data-ugc-idx="3">
+              <div class="a-ugc-progress"><span></span></div>
+              <span class="a-ugc-handle">@lin.glow</span>
+              <img src="atelier-demo-images/ugc-2.jpg" alt="Lin holding Sculpted Barrier Cream">
+              <button type="button" class="a-ugc-play" aria-label="Play review video">▶</button>
+              <p class="a-ugc-quote">“Whipped like silk and sits cleanly under mineral SPF without pilling.”</p>
+              <div class="a-ugc-prod">
+                <img src="atelier-demo-images/cream.jpg" alt="Sculpted Barrier Cream">
+                <div class="a-ugc-prod__meta">
+                  <strong>Sculpted Barrier Cream</strong>
+                  <span>$64.00</span>
+                </div>
+                <button type="button" class="a-ugc-add" data-add="Sculpted Barrier Cream" data-var="50ml · Ceramic Jar" data-price="6400" data-img="atelier-demo-images/cream.jpg" aria-label="Add Sculpted Barrier Cream to bag">+</button>
+              </div>
+            </article>
+
+            <article class="a-ugc-card" data-pos="2" data-ugc-idx="4">
+              <div class="a-ugc-progress"><span></span></div>
+              <span class="a-ugc-handle">@sofia.care</span>
+              <img src="atelier-demo-images/bundle.jpg" alt="Sofia 3-Piece Ritual Set">
+              <button type="button" class="a-ugc-play" aria-label="Play review video">▶</button>
+              <p class="a-ugc-quote">“Ordered the 3-piece gift box for myself — saved $28 and never looked back.”</p>
+              <div class="a-ugc-prod">
+                <img src="atelier-demo-images/bundle.jpg" alt="The Complete 3-Piece Ritual">
+                <div class="a-ugc-prod__meta">
+                  <strong>3-Piece Ritual Set</strong>
+                  <span>$128.00</span>
+                </div>
+                <button type="button" class="a-ugc-add" data-add="The Complete 3-Piece Ritual" data-var="3-Piece Gift Set" data-price="12800" data-img="atelier-demo-images/bundle.jpg" aria-label="Add 3-Piece Ritual Set to bag">+</button>
+              </div>
+            </article>
+          </div>
+
+          <div class="a-ugc-controls">
+            <button type="button" class="a-ugc-nav" id="AUgcPrev" aria-label="Previous creator video">&larr;</button>
+            <span class="a-ugc-hint">Click any reel to preview</span>
+            <button type="button" class="a-ugc-nav" id="AUgcNext" aria-label="Next creator video">&rarr;</button>
+          </div>
+        </div>
+      </section>
+
       <!-- INTERACTIVE SHOPPABLE LOOKBOOK (CLICKABLE + HOTSPOTS) -->
       <section class="a-section">
         <div class="a-container">
@@ -329,12 +474,12 @@
             <span style="font-size:0.78rem;color:var(--a-muted);">Tag us for a feature</span>
           </div>
           <div class="a-social-strip">
-            <a href="atelier-product.html?item=serum" class="a-social-tile"><img src="atelier-demo-images/serum.jpg" alt="Ritual 1"></a>
-            <a href="atelier-product.html?item=cream" class="a-social-tile"><img src="atelier-demo-images/cream.jpg" alt="Ritual 2"></a>
-            <a href="atelier-product.html?item=ritual" class="a-social-tile"><img src="atelier-demo-images/bundle.jpg" alt="Ritual 3"></a>
-            <a href="atelier-product.html?item=mist" class="a-social-tile"><img src="atelier-demo-images/hero.jpg" alt="Ritual 4"></a>
-            <a href="atelier-product.html?item=serum" class="a-social-tile"><img src="atelier-demo-images/serum.jpg" alt="Ritual 5"></a>
-            <a href="atelier-product.html?item=ritual" class="a-social-tile"><img src="atelier-demo-images/bundle.jpg" alt="Ritual 6"></a>
+            <a href="atelier-product.html?item=serum" class="a-social-tile" data-reveal style="--stagger:0ms;"><img src="atelier-demo-images/serum.jpg" alt="Ritual 1"></a>
+            <a href="atelier-product.html?item=cream" class="a-social-tile" data-reveal style="--stagger:50ms;"><img src="atelier-demo-images/cream.jpg" alt="Ritual 2"></a>
+            <a href="atelier-product.html?item=ritual" class="a-social-tile" data-reveal style="--stagger:100ms;"><img src="atelier-demo-images/bundle.jpg" alt="Ritual 3"></a>
+            <a href="atelier-product.html?item=mist" class="a-social-tile" data-reveal style="--stagger:150ms;"><img src="atelier-demo-images/hero.jpg" alt="Ritual 4"></a>
+            <a href="atelier-product.html?item=serum" class="a-social-tile" data-reveal style="--stagger:200ms;"><img src="atelier-demo-images/serum.jpg" alt="Ritual 5"></a>
+            <a href="atelier-product.html?item=ritual" class="a-social-tile" data-reveal style="--stagger:250ms;"><img src="atelier-demo-images/bundle.jpg" alt="Ritual 6"></a>
           </div>
         </div>
       </section>
@@ -368,17 +513,17 @@
             <h2 class="a-title">Loved by 12,000+ Rituals</h2>
           </div>
           <div class="a-grid-3 a-grid-3--reviews">
-            <article class="a-review">
+            <article class="a-review" data-reveal style="--stagger:0ms;">
               <div class="a-pcard__stars">★★★★★</div>
               <p>"Replaced four different serums on my bathroom counter. My skin woke up calmer within the first week."</p>
               <div class="a-review__foot"><strong>Claire M.</strong><span style="color:var(--a-success);">✓ Verified Buyer</span></div>
             </article>
-            <article class="a-review">
+            <article class="a-review" data-reveal style="--stagger:90ms;">
               <div class="a-pcard__stars">★★★★★</div>
               <p>"The ceramic barrier cream feels like silk and sits beautifully under makeup without ever pilling."</p>
               <div class="a-review__foot"><strong>Hannah L.</strong><span style="color:var(--a-success);">✓ Verified Buyer</span></div>
             </article>
-            <article class="a-review">
+            <article class="a-review" data-reveal style="--stagger:180ms;">
               <div class="a-pcard__stars">★★★★★</div>
               <p>"Packaging is gorgeous, shipping was fast, and the 3-piece ritual set made the easiest birthday gift."</p>
               <div class="a-review__foot"><strong>Sofia R.</strong><span style="color:var(--a-success);">✓ Verified Buyer</span></div>
@@ -406,10 +551,10 @@
       <section class="a-section a-section--tint" style="padding-block:48px;">
         <div class="a-container">
           <div class="a-trust-grid">
-            <div class="a-trust-card"><div class="a-trust-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3z" stroke="currentColor" stroke-width="1.6"/><path d="M8.5 12.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div><strong>30-Day Guarantee</strong><span>Risk-free full refund</span></div>
-            <div class="a-trust-card"><div class="a-trust-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M1 3h15v13H1zM16 8h4l3 3v5h-7V8z" stroke="currentColor" stroke-width="1.6"/><circle cx="5.5" cy="18.5" r="2.5" stroke="currentColor" stroke-width="1.6"/><circle cx="18.5" cy="18.5" r="2.5" stroke="currentColor" stroke-width="1.6"/></svg></div><strong>Complimentary Shipping</strong><span>Free over $75</span></div>
-            <div class="a-trust-card"><div class="a-trust-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="4" y="11" width="16" height="10" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M8 11V7a4 4 0 0 1 8 0v4" stroke="currentColor" stroke-width="1.6"/></svg></div><strong>Encrypted Checkout</strong><span>Shop Pay, Apple Pay &amp; cards</span></div>
-            <div class="a-trust-card"><div class="a-trust-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 3l2.6 5.3 5.9.8-4.2 4.1 1 5.8L12 16.2 6.7 19l1-5.8L3.5 9.1l5.9-.8L12 3z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div><strong>Small-Batch Craft</strong><span>4.9/5 verified rating</span></div>
+            <div class="a-trust-card" data-reveal style="--stagger:0ms;"><div class="a-trust-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3z" stroke="currentColor" stroke-width="1.6"/><path d="M8.5 12.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div><strong>30-Day Guarantee</strong><span>Risk-free full refund</span></div>
+            <div class="a-trust-card" data-reveal style="--stagger:60ms;"><div class="a-trust-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M1 3h15v13H1zM16 8h4l3 3v5h-7V8z" stroke="currentColor" stroke-width="1.6"/><circle cx="5.5" cy="18.5" r="2.5" stroke="currentColor" stroke-width="1.6"/><circle cx="18.5" cy="18.5" r="2.5" stroke="currentColor" stroke-width="1.6"/></svg></div><strong>Complimentary Shipping</strong><span>Free over $75</span></div>
+            <div class="a-trust-card" data-reveal style="--stagger:120ms;"><div class="a-trust-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="4" y="11" width="16" height="10" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M8 11V7a4 4 0 0 1 8 0v4" stroke="currentColor" stroke-width="1.6"/></svg></div><strong>Encrypted Checkout</strong><span>Shop Pay, Apple Pay &amp; cards</span></div>
+            <div class="a-trust-card" data-reveal style="--stagger:180ms;"><div class="a-trust-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 3l2.6 5.3 5.9.8-4.2 4.1 1 5.8L12 16.2 6.7 19l1-5.8L3.5 9.1l5.9-.8L12 3z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div><strong>Small-Batch Craft</strong><span>4.9/5 verified rating</span></div>
           </div>
         </div>
       </section>
@@ -420,7 +565,7 @@
         <div class="a-footer__grid">
           <div><span class="a-logo" style="color:#faf8f5;">ATELIER</span><p style="color:rgba(250,248,245,0.68);font-size:0.88rem;margin-top:12px;">100% Original Shopify OS 2.0 Editorial Theme by Polygon Branding — designed for beauty, boutique, fashion &amp; wellness stores.</p></div>
           <div><h4>Shop</h4><ul><li><a href="#bestsellers">Bestsellers</a></li><li><a href="#ritual">Signature Serum</a></li><li><a href="#compare">Why Atelier</a></li></ul></div>
-          <div><h4>Care</h4><ul><li><a href="#faq">FAQ</a></li><li><a href="#reviews">Reviews</a></li><li><a href="volt.html">View VOLT Dark Theme &rarr;</a></li></ul></div>
+          <div><h4>Care</h4><ul><li><a href="#faq">FAQ</a></li><li><a href="#reviews">Reviews</a></li><li><a href="index.html">View VOLT Dark Theme &rarr;</a></li></ul></div>
           <div>
             <h4>Join The List</h4>
             <p style="color:rgba(250,248,245,0.68);font-size:0.85rem;margin:0;">Unlock 10% off your first ritual.</p>
@@ -563,12 +708,95 @@
         window._aQty = (i, d) => { bag[i].qty += d; if (bag[i].qty <= 0) bag.splice(i, 1); render(); };
 
         document.querySelectorAll('[data-add]').forEach((b) => {
-          b.addEventListener('click', () => add(b.dataset.add, b.dataset.var, Number(b.dataset.price), b.dataset.img));
+          b.addEventListener('click', (e) => {
+            e.stopPropagation();
+            add(b.dataset.add, b.dataset.var, Number(b.dataset.price), b.dataset.img);
+          });
         });
         mainAdd.addEventListener('click', () => {
           if (bundle === 2) add('Botanical Glow Serum — Routine Duo', '2× 30ml (Save 15%)', 9800, 'atelier-demo-images/serum.jpg');
           else add('Botanical Glow Serum', '30ml · Full Size', 5800, 'atelier-demo-images/serum.jpg');
         });
+
+        // Interactive Before & After Comparison Slider
+        const baRange = document.getElementById('ABaRange');
+        const baBefore = document.getElementById('ABaBefore');
+        const baLine = document.getElementById('ABaLine');
+        const baKnob = document.getElementById('ABaKnob');
+        if (baRange && baBefore && baLine && baKnob) {
+          const updateBA = (val) => {
+            const pct = Math.min(94, Math.max(6, Number(val)));
+            baBefore.style.clipPath = 'inset(0 ' + (100 - pct) + '% 0 0)';
+            baLine.style.left = pct + '%';
+            baKnob.style.left = pct + '%';
+          };
+          baRange.addEventListener('input', (e) => updateBA(e.target.value));
+          updateBA(baRange.value);
+        }
+
+        // 5-Card 3D Fanned UGC Vertical Video Reviews Deck
+        const ugcCards = Array.from(document.querySelectorAll('#AUgcDeck .a-ugc-card'));
+        if (ugcCards.length) {
+          let activeIdx = 2;
+          const total = ugcCards.length;
+          const renderDeck = () => {
+            ugcCards.forEach((card, i) => {
+              let diff = i - activeIdx;
+              if (diff > Math.floor(total / 2)) diff -= total;
+              if (diff < -Math.floor(total / 2)) diff += total;
+              card.setAttribute('data-pos', String(diff));
+              card.style.order = String(diff + 5);
+              if (diff !== 0) {
+                card.classList.remove('is-playing');
+                const btn = card.querySelector('.a-ugc-play');
+                if (btn) btn.textContent = '▶';
+              }
+            });
+          };
+          ugcCards.forEach((card, idx) => {
+            card.addEventListener('click', (e) => {
+              if (e.target.closest('.a-ugc-add')) return;
+              if (idx !== activeIdx) {
+                activeIdx = idx;
+                renderDeck();
+                card.classList.add('is-playing');
+                const btn = card.querySelector('.a-ugc-play');
+                if (btn) btn.textContent = '❚❚';
+              } else {
+                const playing = card.classList.toggle('is-playing');
+                const btn = card.querySelector('.a-ugc-play');
+                if (btn) btn.textContent = playing ? '❚❚' : '▶';
+              }
+            });
+          });
+          const prevBtn = document.getElementById('AUgcPrev');
+          const nextBtn = document.getElementById('AUgcNext');
+          if (prevBtn) prevBtn.addEventListener('click', () => { activeIdx = (activeIdx - 1 + total) % total; renderDeck(); });
+          if (nextBtn) nextBtn.addEventListener('click', () => { activeIdx = (activeIdx + 1) % total; renderDeck(); });
+          renderDeck();
+        }
+
+        // Scroll-Reveal Stagger Animations (Emil Design Eng: reveal once on first entry)
+        const revealEls = document.querySelectorAll('[data-reveal]');
+        if (revealEls.length && 'IntersectionObserver' in window) {
+          document.documentElement.classList.add('js-reveal');
+          const io = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                io.unobserve(entry.target);
+              }
+            });
+          }, { threshold: 0.02, rootMargin: '0px 0px -10px 0px' });
+          revealEls.forEach((el) => {
+            const rect = el.getBoundingClientRect();
+            if (rect.top < window.innerHeight * 0.96) {
+              el.classList.add('is-visible');
+            } else {
+              io.observe(el);
+            }
+          });
+        }
 
         // Interactive Shoppable Lookbook Hotspots
         const ALOOK = {
