@@ -596,9 +596,9 @@ h1, h2, h3, .a-serif {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: 86% 62%;
-    transform: scale(1.24);
-    transform-origin: 86% 62%;
+    object-position: 72% 22%;
+    transform: scale(1.16);
+    transform-origin: 72% 22%;
   }
   .a-hero__scrim {
     background: linear-gradient(180deg, transparent 58%, var(--a-bg) 100%);
