@@ -429,17 +429,25 @@ button, input { font-family: inherit; color: inherit; }
   z-index: 10;
   width: 44px;
   height: 44px;
+  padding: 0;
   border-radius: 50%;
   border: 1.5px solid var(--border);
   background: rgba(255, 255, 255, 0.92);
   color: var(--ink);
-  font-size: 22px;
+  line-height: 0;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
   box-shadow: var(--shadow-soft);
   transition: transform 0.2s var(--ease), background-color 0.2s ease;
+}
+
+.mw-hero-arrow svg {
+  display: block;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
 }
 
 .mw-hero-arrow:hover {
@@ -2793,7 +2801,8 @@ main {
   .mw-arch-frame { width: min(235px, 68vw); }
   .mw-double-pol { height: 240px; }
   .mw-cloud-card { border-radius: 28px; padding: 22px 18px; }
-  .mw-hero-arrow { width: 36px; height: 36px; font-size: 18px; }
+  .mw-hero-arrow { width: 36px; height: 36px; }
+  .mw-hero-arrow svg { width: 16px; height: 16px; }
   .mw-hero-arrow--prev { left: 8px; }
   .mw-hero-arrow--next { right: 8px; }
   .mw-footer-grid { grid-template-columns: 1fr; gap: 26px; }
