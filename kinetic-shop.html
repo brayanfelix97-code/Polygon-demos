@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Shop All Archive — KINETIC 2.0 Streetwear Shopify 2.0 Theme</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="sellable-theme-kinetic/assets/kinetic-theme.css">
+</head>
+<body>
+  <div class="k-announce">
+    <div class="k-announce__inner">
+      <button type="button" class="k-announce__btn" id="KAnnPrev">&lsaquo;</button>
+      <div class="k-announce__track">
+        <div class="k-announce__msg is-active">DROP 04 ARCHIVE &middot; <span>FREE EXPRESS SHIPPING $120+</span></div>
+        <div class="k-announce__msg">NO RESTOCKS &middot; <span>LIMITED 500GSM FLEECE RUN</span></div>
+      </div>
+      <button type="button" class="k-announce__btn" id="KAnnNext">&rsaquo;</button>
+    </div>
+  </div>
+
+  <header class="k-header">
+    <div class="k-container k-header__inner">
+      <div class="k-header__left">
+        <button type="button" class="k-menu-btn" data-kmenu-open aria-label="Open menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>
+        </button>
+        <a href="streetwear.html" class="k-logo">KINETIC</a>
+      </div>
+      <nav class="k-nav">
+        <a href="streetwear.html">&larr; Home</a>
+        <a href="kinetic-shop.html" style="color:var(--k-hot);">Shop All</a>
+        <a href="kinetic-product.html?item=hoodie">500GSM Hoodie</a>
+        <a href="kinetic-links.html">Links Page</a>
+      </nav>
+      <div class="k-header__right">
+        <button type="button" class="k-wish-nav" data-kwish-open><span class="k-hide-sm">SAVED</span> (<span data-kwish-count>1</span>)</button>
+        <button type="button" class="k-bag-btn" data-k-open>BAG (<span data-k-count>0</span>)</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="k-section">
+      <div class="k-container">
+        <div class="k-head">
+          <div>
+            <span class="k-kicker">/COLLECTIONS/ALL // DROP 04</span>
+            <h1 class="k-title">SHOP ALL ARCHIVE</h1>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+            <button type="button" class="k-size-btn is-active" style="padding:8px 14px;" data-kcat="all">ALL</button>
+            <button type="button" class="k-size-btn" style="padding:8px 14px;" data-kcat="hoodies">HOODIES</button>
+            <button type="button" class="k-size-btn" style="padding:8px 14px;" data-kcat="tees">TEES</button>
+            <button type="button" class="k-size-btn" style="padding:8px 14px;" data-kcat="outerwear">OUTERWEAR</button>
+            <button type="button" class="k-size-btn" style="padding:8px 14px;" data-kcat="bottoms">BOTTOMS</button>
+            <select id="KShopSort" style="height:36px;border:1.5px solid var(--k-ink);background:var(--k-card);padding:0 12px;font-weight:700;font-size:0.74rem;text-transform:uppercase;">
+              <option value="featured">SORT: FEATURED</option>
+              <option value="asc">PRICE: LOW TO HIGH</option>
+              <option value="desc">PRICE: HIGH TO LOW</option>
+            </select>
+          </div>
+        </div>
+        <div class="k-grid-3" id="KShopGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="k-drawer" id="KDrawer" aria-hidden="true">
+    <div class="k-drawer__bg" data-k-close></div>
+    <aside class="k-drawer__panel">
+      <div class="k-drawer__head"><h2 class="k-display" style="font-size:1.45rem;">YOUR BAG (<span data-k-count>0</span>)</h2><button type="button" data-k-close style="background:none;border:none;font-size:1.2rem;cursor:pointer;">✕</button></div>
+      <div class="k-ship-prog" id="KShipBox"><p class="k-ship-prog__txt" id="KShip"></p><div class="k-ship-prog__track"><div class="k-ship-prog__fill" id="KShipFill"></div></div></div>
+      <div class="k-drawer__body" id="KItems"></div>
+      <div class="k-drawer__upsells"><h3>COMPLETE THE FIT</h3><div id="KUpsells"></div></div>
+      <div class="k-drawer__foot"><div style="display:flex;justify-content:space-between;font-weight:700;"><span>SUBTOTAL</span><strong id="KSub">$0.00</strong></div><button type="button" class="k-btn k-btn--primary k-btn--full" onclick="alert('Opens Shopify Checkout!')">CHECKOUT &rarr;</button></div>
+    </aside>
+  </div>
+  <div class="k-drawer" id="KWishDrawer" aria-hidden="true">
+    <div class="k-drawer__bg" data-k-close></div>
+    <aside class="k-drawer__panel"><div class="k-drawer__head"><h2 class="k-display" style="font-size:1.45rem;">SAVED ARCHIVE (<span data-kwish-count>1</span>)</h2><button type="button" data-k-close style="background:none;border:none;font-size:1.2rem;cursor:pointer;">✕</button></div><div class="k-drawer__body" id="KWishItems"></div></aside>
+  </div>
+
+  <script src="kinetic-assets/kinetic.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const items = [
+        ...window.KINETIC_CATALOG,
+        { id: 'hoodie', title: '500GSM ARCHIVE ZIP HOODIE', cat: 'hoodies', tag: 'DROP 04', hot: false, price: 12800, img: 'kinetic-demo-images/hoodie.jpg' },
+        { id: 'bomber', title: 'STORM SHELL TECHNICAL PARKA', cat: 'outerwear', tag: 'LIMITED', hot: true, price: 19200, img: 'kinetic-demo-images/jacket.jpg' }
+      ];
+      let cat = 'all', sort = 'featured';
+      const grid = document.getElementById('KShopGrid');
+      const fmt = (c) => '$' + (c / 100).toFixed(0);
+      function draw() {
+        let list = items.filter((x) => cat === 'all' || x.cat === cat);
+        if (sort === 'asc') list = [...list].sort((a, b) => a.price - b.price);
+        if (sort === 'desc') list = [...list].sort((a, b) => b.price - a.price);
+        grid.innerHTML = list.map((p) => `
+          <article class="k-pcard">
+            <div class="k-pcard__media">
+              <a href="kinetic-product.html?item=${p.id}" class="k-pcard__media-link"><img src="${p.img}" alt="${p.title}"></a>
+              <span class="k-pcard__tag ${p.hot ? 'k-pcard__tag--hot' : ''}">${p.tag}</span>
+              <button type="button" class="k-wish-btn" data-kwish-toggle="${p.id}" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.8-9.5-9.2C1 8 3 4.8 6.4 4.8c2 0 3.5 1.1 4.6 2.6 1.1-1.5 2.6-2.6 4.6-2.6 3.4 0 5.4 3.2 3.9 6.5-2 4.4-9.5 9.2-9.5 9.2z"/></svg></button>
+            </div>
+            <div class="k-pcard__body">
+              <div class="k-pcard__top"><a href="kinetic-product.html?item=${p.id}" class="k-pcard__title">${p.title}</a><span class="k-pcard__price">${fmt(p.price)}</span></div>
+              <button type="button" class="k-btn k-btn--primary k-btn--full" style="min-height:42px;margin-top:auto;" data-ksadd="${p.id}">Quick Add (L)</button>
+            </div>
+          </article>`).join('');
+        grid.querySelectorAll('[data-ksadd]').forEach((b) => b.addEventListener('click', () => window.KINETIC.addById(b.dataset.ksadd, 'L')));
+        grid.querySelectorAll('[data-kwish-toggle]').forEach((b) => b.addEventListener('click', () => window.KINETIC.toggleWish(b.dataset.kwishToggle)));
+      }
+      document.querySelectorAll('[data-kcat]').forEach((b) => b.addEventListener('click', () => {
+        document.querySelectorAll('[data-kcat]').forEach((x) => x.classList.remove('is-active'));
+        b.classList.add('is-active'); cat = b.dataset.kcat; draw();
+      }));
+      document.getElementById('KShopSort').addEventListener('change', (e) => { sort = e.target.value; draw(); });
+      draw();
+    });
+  </script>
+</body>
+</html>

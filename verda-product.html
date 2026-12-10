@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Daily Matcha Greens+ — VERDA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="sellable-theme-verda/assets/verda-theme.css">
+</head>
+<body>
+  <div class="v-ann"><span>SUBSCRIBE &amp; SAVE <strong>20% + FREE GLASS SHAKER</strong> · 60-DAY GUARANTEE</span></div>
+  <header class="v-head">
+    <div class="v-wrap v-head__in">
+      <div class="v-head__brand">
+        <button type="button" class="v-mob-btn" data-vmob-open aria-label="Open menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+        <a href="verda.html" class="v-logo"><span class="v-logo__dot"></span><span>VERDA</span></a>
+      </div>
+      <nav class="v-nav"><a href="verda.html">Home</a><a href="verda-shop.html">Shop Formulas</a><a href="verda.html#ingredients">Clinical Doses</a><a href="verda-links.html">Bio Links</a></nav>
+      <div class="v-acts"><button type="button" class="v-pill-btn v-pill-btn--cart" data-vbag-open>Cart <span class="v-cnt" data-vbag-count>0</span></button></div>
+    </div>
+  </header>
+
+  <main class="v-sec">
+    <div class="v-wrap">
+      <div class="v-buy">
+        <div class="v-buy__media">
+          <div class="v-buy__frame"><img id="VBuyImg" src="verda-demo-images/tub-matcha.jpg" alt="Daily Matcha Greens+"></div>
+          <p id="VFlavorNote" style="font-size:13px;color:var(--v-muted);margin:12px 0 0;text-align:center;">Smooth umami Uji matcha with subtle vanilla</p>
+        </div>
+        <div class="v-buy__info">
+          <div>
+            <div style="font-size:13px;font-weight:700;color:var(--v-forest);margin-bottom:6px;">★★★★★ <span style="color:var(--v-muted);font-weight:500;">4.94 (3,420 Reviews)</span></div>
+            <h1 class="v-title" id="VPdpTitle" style="font-size:clamp(1.9rem,3vw,2.6rem);">Daily Matcha Greens+</h1>
+            <p class="v-sub" id="VPdpDesc" style="margin-top:6px;">Ceremonial Uji matcha, 300mg KSM-66 ashwagandha &amp; 200mg L-theanine for calm, crash-free daily focus.</p>
+          </div>
+          <div>
+            <span class="v-lbl">1. Choose Flavor</span>
+            <div class="v-flavors">
+              <button type="button" class="v-flav is-active" data-vflav="matcha"><span class="v-fdot" style="background:#3e7a46;"></span>Ceremonial Matcha</button>
+              <button type="button" class="v-flav" data-vflav="citrus"><span class="v-fdot" style="background:#e8c448;"></span>Yuzu Citrus</button>
+              <button type="button" class="v-flav" data-vflav="kit"><span class="v-fdot" style="background:#113322;"></span>Starter Shaker Kit</button>
+            </div>
+          </div>
+          <div>
+            <span class="v-lbl">2. Select Supply Tier</span>
+            <div class="v-tiers">
+              <button type="button" class="v-tier is-active" data-vtier="1"><small>30-Day Supply</small><strong>1 Canister</strong></button>
+              <button type="button" class="v-tier" data-vtier="2"><small>60-Day · 15% Off</small><strong>2 Canisters</strong></button>
+              <button type="button" class="v-tier" data-vtier="3"><small>90-Day · 25% Off</small><strong>3 Canisters</strong></button>
+            </div>
+          </div>
+          <div>
+            <span class="v-lbl">3. Purchase Option</span>
+            <div class="v-sub-opts">
+              <div class="v-sub-card is-active" data-vplan="sub">
+                <div class="v-sub-top"><div><strong>Subscribe &amp; Save</strong><span class="v-save-pill">20% Off</span></div><strong id="VSubPrice" style="font-size:19px;">$51.20</strong></div>
+                <div class="v-sub-perks"><span>✓ Free Borosilicate Shaker · Pause or skip anytime</span><select id="VCadence" class="v-select" onclick="event.stopPropagation();"><option value="Every 30 Days">Every 30 Days</option><option value="Every 45 Days">Every 45 Days</option><option value="Every 60 Days">Every 60 Days</option></select></div>
+              </div>
+              <div class="v-sub-card" data-vplan="otp"><div class="v-sub-top"><strong>One-Time Purchase</strong><strong id="VOtpPrice" style="font-size:19px;">$64.00</strong></div></div>
+            </div>
+          </div>
+          <button type="button" class="v-btn v-btn--pri v-btn--full" id="VBuyAddBtn">Start Ritual — $51.20</button>
+          <button type="button" class="v-btn v-btn--out v-btn--full" data-vfda-open>View Clinical Supplement Facts</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div class="v-drawer v-drawer--left" id="VMobDrawer" aria-hidden="true"><div class="v-drawer__bg" data-vmob-close></div><aside class="v-drawer__panel" role="dialog" aria-modal="true" aria-label="Mobile Navigation"><div class="v-drawer__head"><a href="verda.html" class="v-logo" data-vmob-close><span class="v-logo__dot"></span><span>VERDA</span></a><button type="button" data-vmob-close style="background:none;border:none;color:#f5f6f0;font-size:20px;cursor:pointer;" aria-label="Close menu">✕</button></div><div class="v-drawer__body"><nav class="v-mob-nav" aria-label="Mobile menu"><a href="verda.html" data-vmob-close>Home <span>→</span></a><a href="verda-shop.html" data-vmob-close>Shop Formulas <span>→</span></a><a href="verda.html#ingredients" data-vmob-close>Clinical Doses <span>→</span></a><a href="verda-links.html" data-vmob-close>Bio Links <span>→</span></a></nav><div class="v-mob-promo"><small>SUBSCRIBE &amp; SAVE 20%</small><strong>60-Day Empty-Tub Guarantee on every order.</strong><a href="verda-shop.html" class="v-btn v-btn--lime v-btn--full" style="min-height:42px;font-size:12.5px;" data-vmob-close>Browse All Formulas →</a></div></div></aside></div>
+  <div class="v-drawer" id="VBagDrawer" aria-hidden="true"><div class="v-drawer__bg" data-vbag-close></div><aside class="v-drawer__panel"><div class="v-drawer__head"><h2>Your Ritual (<span data-vbag-count>0</span>)</h2><button type="button" data-vbag-close style="background:none;border:none;font-size:20px;cursor:pointer;">✕</button></div><div class="v-ship"><div id="VShipTxt">Add <strong>$75.00</strong> more for Free Shipping + Free Shaker</div><div class="v-ship-bar"><span class="v-ship-fill" id="VShipFill" style="width:0%;"></span></div></div><div class="v-drawer__body"><div id="VBagItems" style="display:flex;flex-direction:column;gap:10px;"></div></div><div class="v-drawer__foot"><div style="display:flex;justify-content:space-between;"><span>Subtotal</span><strong id="VBagSub">$0.00</strong></div><button type="button" class="v-btn v-btn--pri v-btn--full">Proceed to Checkout →</button></div></aside></div>
+  <div class="v-modal" id="VFdaModal" aria-hidden="true"><div class="v-modal__bg" data-vfda-close></div><div class="v-modal__card"><div style="display:flex;justify-content:space-between;align-items:center;border-bottom:6px solid #0d1f16;padding-bottom:8px;margin-bottom:10px;"><h2 style="font-size:26px;font-weight:800;margin:0;">Supplement Facts</h2><button type="button" data-vfda-close style="background:none;border:none;font-size:20px;cursor:pointer;">✕</button></div><div class="v-fda-row"><strong>Ceremonial Uji Matcha</strong><span class="v-mono">2,000 mg</span></div><div class="v-fda-row"><strong>Organic Spirulina</strong><span class="v-mono">1,500 mg</span></div><div class="v-fda-row"><strong>KSM-66® Ashwagandha</strong><span class="v-mono">300 mg</span></div><div class="v-fda-row"><strong>Magnesium Glycinate</strong><span class="v-mono">250 mg</span></div><div class="v-fda-row" style="border-bottom:none;"><strong>Suntheanine® L-Theanine</strong><span class="v-mono">200 mg</span></div></div></div>
+
+  <script src="verda-assets/verda.js"></script>
+</body>
+</html>

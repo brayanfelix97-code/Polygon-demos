@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Shop All — ROSÉE 2.0 Blush Boutique Shopify Theme</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400;1,6..96,500&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="rosee-assets/rosee.css">
+</head>
+<body>
+  <div class="r-announce" role="region" aria-label="Store announcements">
+    <div class="r-announce__inner">
+      <button type="button" class="r-announce__btn" id="RAnnPrev" aria-label="Previous announcement">&lsaquo;</button>
+      <div class="r-announce__track">
+        <div class="r-announce__msg is-active">Complimentary Express Shipping on Orders Over $150</div>
+        <div class="r-announce__msg">Free Custom Monogram Embroidery on Eligible Pieces</div>
+      </div>
+      <button type="button" class="r-announce__btn" id="RAnnNext" aria-label="Next announcement">&rsaquo;</button>
+    </div>
+  </div>
+
+  <header class="r-header">
+    <div class="r-wrap r-header__bar">
+      <div style="display:flex;align-items:center;gap:10px;">
+        <button type="button" class="r-mob-toggle" id="RMobToggle" aria-label="Open menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+        </button>
+        <nav class="r-nav" aria-label="Primary navigation">
+          <a href="rosee.html" class="r-nav__link">&larr; Home</a>
+          <a href="rosee-shop.html" class="r-nav__link" style="color:var(--r-accent-deep);">Shop All</a>
+          <a href="rosee-product.html?item=silk-slip" class="r-nav__link">Personalize</a>
+          <a href="rosee-links.html" class="r-nav__link">Links Page</a>
+        </nav>
+      </div>
+
+      <a href="rosee.html" class="r-logo" aria-label="ROSÉE Home">ROSÉE <span>ATELIER</span></a>
+
+      <div class="r-actions">
+        <button type="button" class="r-icon-btn" id="ROpenWish" aria-label="Open wishlist">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20.5s-7.5-4.8-9.5-9.2C1 8 3 4.8 6.4 4.8c2 0 3.5 1.1 4.6 2.6 1.1-1.5 2.6-2.6 4.6-2.6 3.4 0 5.4 3.2 3.9 6.5-2 4.4-9.5 9.2-9.5 9.2z"/></svg>
+          <span class="r-hide-sm">Saved</span>
+          <span class="r-badge-count" data-wish-count>1</span>
+        </button>
+        <button type="button" class="r-icon-btn r-icon-btn--bag" id="ROpenCart" aria-label="Open bag">
+          <span class="r-hide-sm">Bag</span>
+          <span class="r-badge-count" data-cart-count>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="r-sec" style="padding-top:44px;">
+      <div class="r-wrap">
+        <div class="r-sec-head">
+          <div>
+            <span class="r-hero__kicker" style="margin-bottom:14px;">All Collections &middot; /collections/all</span>
+            <h1>Shop <em>All Pieces</em></h1>
+            <p id="RShopCount">Showing 8 curated silhouettes &middot; Quick-add any size for confetti celebration or tap to personalize.</p>
+          </div>
+          <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;">
+            <div class="r-filter-tabs" role="tablist" aria-label="Filter collection">
+              <button type="button" class="r-tab is-active" data-shop-cat="all">All (8)</button>
+              <button type="button" class="r-tab" data-shop-cat="dresses">Dresses</button>
+              <button type="button" class="r-tab" data-shop-cat="tailoring">Tailoring</button>
+              <button type="button" class="r-tab" data-shop-cat="knitwear">Knitwear</button>
+              <button type="button" class="r-tab" data-shop-cat="accessories">Accessories</button>
+            </div>
+            <label for="RShopSort" class="sr-only">Sort products</label>
+            <select id="RShopSort" style="height:40px;border-radius:999px;padding:0 16px;border:1px solid var(--r-line-strong);background:var(--r-silk);font-size:0.8rem;font-weight:500;">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="r-grid" id="RShopGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="r-footer">
+    <div class="r-wrap">
+      <div class="r-footer__bottom" style="padding-top:0;">
+        <span>&copy; 2026 ROSÉE Atelier &middot; Shopify OS 2.0 Theme by Polygon Branding</span>
+        <span><a href="rosee.html" style="text-decoration:underline;">Back to Storefront</a> &middot; <a href="rosee-links.html" style="text-decoration:underline;">Bonus Links Page</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="r-backdrop" id="RBackdrop"></div>
+  <nav class="r-mobnav" id="RMobNav" aria-hidden="true" aria-label="Mobile menu">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+      <span class="r-logo" style="font-size:1.5rem;">ROSÉE</span>
+      <button type="button" class="r-close-btn" data-close-drawer aria-label="Close">✕</button>
+    </div>
+    <a href="rosee.html">Home</a>
+    <a href="rosee-shop.html" data-close-drawer>Shop All</a>
+    <a href="rosee-product.html?item=silk-slip">Personalize</a>
+    <a href="rosee-links.html">Bonus Links Page</a>
+  </nav>
+
+  <aside class="r-drawer" id="RCartDrawer" aria-hidden="true" role="dialog" aria-label="Shopping bag">
+    <div class="r-drawer__head">
+      <h2>Your Atelier Bag (<span data-cart-count>0</span>)</h2>
+      <button type="button" class="r-close-btn" data-close-drawer aria-label="Close bag">✕</button>
+    </div>
+    <div class="r-ship-bar" id="RShipBar">
+      <p class="r-ship-bar__txt" id="RShipTxt"></p>
+      <div class="r-ship-bar__track"><div class="r-ship-bar__fill" id="RShipFill"></div></div>
+    </div>
+    <div class="r-drawer__body" id="RCartItems"></div>
+    <div class="r-upsells">
+      <h3>Complete the Look &middot; 1-Click Upsells</h3>
+      <div class="r-upsell-list" id="RUpsellList"></div>
+    </div>
+    <div class="r-drawer__foot">
+      <div class="r-sub-row"><span>Subtotal</span><strong id="RCartSub">$0.00</strong></div>
+      <button type="button" class="r-btn r-btn--ink r-btn--full" onclick="alert('In Shopify OS 2.0, this opens Express Checkout!')">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <aside class="r-drawer" id="RWishDrawer" aria-hidden="true" role="dialog" aria-label="Saved wishlist">
+    <div class="r-drawer__head">
+      <h2>Saved Wishlist (<span data-wish-count>1</span>)</h2>
+      <button type="button" class="r-close-btn" data-close-drawer aria-label="Close wishlist">✕</button>
+    </div>
+    <div class="r-drawer__body" id="RWishItems"></div>
+  </aside>
+
+  <script src="rosee-assets/rosee.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const catalog = [
+        { id: 'silk-slip', title: 'Céleste Bias Silk Slip Dress', cat: 'dresses', tag: 'Bestseller', price: 168, img: 'rosee-demo-images/prod-silk-dress.jpg', stock: 'Only 2 left in S', low: true, link: 'silk-slip' },
+        { id: 'linen-blazer', title: 'Margaux Tailored Linen Blazer', cat: 'tailoring', tag: 'New Drop', price: 215, img: 'rosee-demo-images/prod-linen-blazer.jpg', stock: 'In stock · Ships 24h', low: false, link: 'linen-blazer' },
+        { id: 'cashmere-set', title: 'Élodie Cashmere Wrap Cardigan', cat: 'knitwear', tag: 'Monogram Ready', price: 184, img: 'rosee-demo-images/prod-cashmere-set.jpg', stock: 'Only 1 left in S', low: true, link: 'cashmere-set' },
+        { id: 'atelier-bag', title: 'Sérène Mini Tote & Heels', cat: 'accessories', tag: 'Limited Capsule', price: 142, img: 'rosee-demo-images/prod-tote-heels.jpg', stock: 'Only 3 left · Limited', low: true, link: 'atelier-bag' },
+        { id: 'silk-slip', title: 'Rosewater Satin Evening Gown', cat: 'dresses', tag: 'Resort Capsule', price: 245, img: 'rosee-demo-images/hero-slide-1.jpg', stock: 'Only 3 left in M', low: true, link: 'silk-slip' },
+        { id: 'linen-blazer', title: 'Camille Wide-Leg Linen Suit', cat: 'tailoring', tag: 'Studio Edit', price: 268, img: 'rosee-demo-images/hero-slide-2.jpg', stock: 'In stock · Ships 24h', low: false, link: 'linen-blazer' },
+        { id: 'cashmere-set', title: 'Ballet Knit & Satin Skirt Set', cat: 'knitwear', tag: '2-Piece Set', price: 228, img: 'rosee-demo-images/hero-slide-3.jpg', stock: 'Only 2 left in XS', low: true, link: 'cashmere-set' },
+        { id: 'atelier-bag', title: 'Parisian Atelier Organza Edit', cat: 'dresses', tag: 'Small Batch', price: 196, img: 'rosee-demo-images/banner-capsule.jpg', stock: 'In stock · Ships 24h', low: false, link: 'silk-slip' }
+      ];
+
+      let activeCat = 'all';
+      let activeSort = 'featured';
+      const grid = document.getElementById('RShopGrid');
+      const countEl = document.getElementById('RShopCount');
+
+      function renderGrid() {
+        let items = catalog.filter((x) => activeCat === 'all' || x.cat === activeCat);
+        if (activeSort === 'price-asc') items = [...items].sort((a, b) => a.price - b.price);
+        if (activeSort === 'price-desc') items = [...items].sort((a, b) => b.price - a.price);
+        countEl.textContent = `Showing ${items.length} curated ${items.length === 1 ? 'silhouette' : 'silhouettes'} · Quick-add any size or tap to personalize.`;
+
+        grid.innerHTML = items.map((p) => `
+          <article class="r-card" data-prod-id="${p.id}">
+            <div class="r-card__media">
+              <span class="r-card__tag">${p.tag}</span>
+              <button type="button" class="r-wish-btn" data-wish-toggle="${p.id}" aria-label="Save ${p.title} to wishlist">
+                <svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.8-9.5-9.2C1 8 3 4.8 6.4 4.8c2 0 3.5 1.1 4.6 2.6 1.1-1.5 2.6-2.6 4.6-2.6 3.4 0 5.4 3.2 3.9 6.5-2 4.4-9.5 9.2-9.5 9.2z"/></svg>
+              </button>
+              <a href="rosee-product.html?item=${p.link}"><img src="${p.img}" alt="${p.title}" loading="lazy"></a>
+              <div class="r-quick">
+                <div class="r-quick__sizes">
+                  <button type="button" class="r-quick__sz" data-size="XS">XS</button>
+                  <button type="button" class="r-quick__sz is-active" data-size="S">S</button>
+                  <button type="button" class="r-quick__sz" data-size="M">M</button>
+                  <button type="button" class="r-quick__sz" data-size="L">L</button>
+                </div>
+                <button type="button" class="r-quick__add">Quick Add to Bag</button>
+              </div>
+            </div>
+            <div class="r-card__meta">
+              <h3 class="r-card__title"><a href="rosee-product.html?item=${p.link}">${p.title}</a></h3>
+              <span class="r-card__price">$${p.price}</span>
+            </div>
+            <div class="r-card__sub">
+              <span class="r-stock ${p.low ? '' : 'r-stock--good'}"><i class="r-stock__dot"></i>${p.stock}</span>
+              <a href="rosee-product.html?item=${p.link}" class="r-card__pers">+ Personalize</a>
+            </div>
+          </article>`).join('');
+
+        grid.querySelectorAll('.r-card').forEach((card) => {
+          let sz = 'S';
+          card.querySelectorAll('.r-quick__sz').forEach((b) => b.addEventListener('click', () => {
+            card.querySelectorAll('.r-quick__sz').forEach((x) => x.classList.remove('is-active'));
+            b.classList.add('is-active');
+            sz = b.dataset.size;
+          }));
+          card.querySelector('.r-quick__add').addEventListener('click', () => window.ROSEE.addToCart(card.dataset.prodId, sz, null, true));
+        });
+        grid.querySelectorAll('[data-wish-toggle]').forEach((b) => b.addEventListener('click', () => window.ROSEE.toggleWishlist(b.dataset.wishToggle)));
+      }
+
+      document.querySelectorAll('[data-shop-cat]').forEach((tab) => tab.addEventListener('click', () => {
+        document.querySelectorAll('[data-shop-cat]').forEach((t) => t.classList.remove('is-active'));
+        tab.classList.add('is-active');
+        activeCat = tab.dataset.shopCat;
+        renderGrid();
+      }));
+      document.getElementById('RShopSort').addEventListener('change', (e) => { activeSort = e.target.value; renderGrid(); });
+      renderGrid();
+    });
+  </script>
+</body>
+</html>

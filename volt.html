@@ -7,7 +7,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/volt-theme.css">
+    <link rel="stylesheet" href="sellable-theme/assets/volt-theme.css">
     <style>
       /* Floating Live Theme Customizer Bar (Localhost Demo Only) */
       .demo-bar {
@@ -152,7 +152,7 @@
             </div>
 
             <div class="v-hero__pills">
-              <span class="v-pill v-pill--success">🛡️ 30-Day Money-Back Guarantee</span>
+              <span class="v-pill v-pill--success"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="flex-shrink:0;"><path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 12.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>30-Day Money-Back Guarantee</span>
               <span class="v-pill v-pill--hot"><span class="v-pulse"></span>Limited Holiday Inventory</span>
             </div>
           </div>
@@ -316,32 +316,6 @@
               <img src="product-images-r36-max/colors/02-glacier-white.jpg" alt="Glacier White Edition">
               <div class="v-bento__label"><span>BESTSELLER · 4000MAH</span><strong>Glacier White &rarr;</strong></div>
             </a>
-          </div>
-        </div>
-      </section>
-
-      <!-- INTERACTIVE HARDWARE HOTSPOT SHOWCASE -->
-      <section class="v-section v-section--void">
-        <div class="v-container">
-          <div class="v-section-head v-section-head--center">
-            <span class="v-kicker">INTERACTIVE HARDWARE TOUR</span>
-            <h2 class="v-section-title">Tap a Pin to Inspect &amp; Order.</h2>
-          </div>
-          <div class="v-lookbook">
-            <img src="product-images/00-original-hero-black-widescreen.jpg" alt="Retronit Hardware Hotspots">
-            <button type="button" class="v-pin is-active" style="left: 72%; top: 38%;" data-vpin="screen" aria-label="Inspect 4.0 inch IPS Display">+</button>
-            <button type="button" class="v-pin" style="left: 65%; top: 68%;" data-vpin="sticks" aria-label="Inspect Dual Hall 360 Joysticks">+</button>
-            <div class="v-lookcard">
-              <img id="VLookImg" src="product-images/colors/01-black.jpg" alt="Retronit Console">
-              <div class="v-lookcard__info">
-                <a id="VLookTitle" href="volt-product.html?item=ans13" class="v-lookcard__title">4.0" 720×720 HD IPS Display</a>
-                <span id="VLookSub" class="v-lookcard__sub">Retronit ANS13 · $64.99 (Save $35)</span>
-                <div class="v-lookcard__acts">
-                  <button type="button" class="v-lookcard__add" id="VLookAdd">Quick Add</button>
-                  <a id="VLookView" href="volt-product.html?item=ans13" class="v-lookcard__view">Details</a>
-                </div>
-              </div>
-            </div>
           </div>
         </div>
       </section>
@@ -624,7 +598,7 @@
       <button type="button" class="demo-preset" data-preset="#ffc83d" data-preset2="#ff3b5c"><span class="demo-dot" style="background:#ffc83d;"></span>Solar Gold</button>
     </div>
 
-    <script src="assets/volt-theme.js" defer></script>
+    <script src="sellable-theme/assets/volt-theme.js" defer></script>
     <script>
       (function () {
         // 1-Click Preset Rebrander
@@ -768,24 +742,6 @@
             addToCart(btn.dataset.quickAdd, btn.dataset.quickVariant, Number(btn.dataset.quickPrice), btn.dataset.quickImg);
           });
         });
-
-        const VLOOK = {
-          screen: { title: '4.0" 720×720 HD IPS Display', sub: 'Retronit ANS13 · $64.99 (Save $35)', prod: 'Retronit ANS13 (64GB)', variant: 'Obsidian Black', price: 6499, img: 'product-images/colors/01-black.jpg', url: 'volt-product.html?item=ans13' },
-          sticks: { title: 'Dual 360° Hall-Effect Sticks', sub: 'Retronit R36 MAX · $79.99 (128GB)', prod: 'Retronit R36 MAX (128GB)', variant: 'Obsidian Black · 128GB', price: 7999, img: 'product-images-r36-max/colors/01-obsidian-black.jpg', url: 'volt-product.html?item=r36max-128' }
-        };
-        let vPin = VLOOK.screen;
-        document.querySelectorAll('[data-vpin]').forEach((pin) => {
-          pin.addEventListener('click', () => {
-            vPin = VLOOK[pin.dataset.vpin];
-            document.querySelectorAll('[data-vpin]').forEach((p) => p.classList.toggle('is-active', p === pin));
-            document.getElementById('VLookImg').src = vPin.img;
-            document.getElementById('VLookTitle').textContent = vPin.title;
-            document.getElementById('VLookTitle').href = vPin.url;
-            document.getElementById('VLookView').href = vPin.url;
-            document.getElementById('VLookSub').textContent = vPin.sub;
-          });
-        });
-        document.getElementById('VLookAdd').addEventListener('click', () => addToCart(vPin.prod, vPin.variant, vPin.price, vPin.img));
 
         renderCart();
       })();

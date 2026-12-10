@@ -1,0 +1,624 @@
+<!doctype html>
+<!--
+  THESIS: ROSÉE 2.0 replaces the dated centered-box boutique template with a sunlit Runway Fitting Sheet & Capsule Lookboard where full-bleed cross-fading editorial photography meets an interactive pinned garment card on frame one.
+  OWN-WORLD: Soft blush plaster (#F6EBE8), dusty rose (#E9D4CE), warm champagne (#DFC7BE), silk ivory (#FDFBF9), deep espresso-obsidian (#181314), muted rose accent (#A85D5A); Bodoni Moda display + Jost UI sans with live custom font upload.
+  STORY: Fashion shoppers immediately feel a flagship Paris/Seoul boutique, quick-add any size with celebratory confetti, unlock free shipping over $150, personalize garments, and explore the built-in links page.
+  FIRST VIEWPORT: Rotating announcement bar + sticky mega-menu header above an 84vh cross-fading runway hero—sculptural display headline and primary CTA on left negative space, floating Pinned Look quick-add card on bottom right.
+  FORM: Runway Fitting Sheet & Capsule Lookboard (Candidate 3 of 7, seed key 6567ac68, degraded local roll).
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ROSÉE 2.0 — Blush Editorial Clothing Shopify OS 2.0 Theme</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400;1,6..96,500&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="rosee-assets/rosee.css">
+</head>
+<body>
+  <!-- 1. ROTATING ANNOUNCEMENT BAR -->
+  <div class="r-announce" role="region" aria-label="Store announcements">
+    <div class="r-announce__inner">
+      <button type="button" class="r-announce__btn" id="RAnnPrev" aria-label="Previous announcement">&lsaquo;</button>
+      <div class="r-announce__track">
+        <div class="r-announce__msg is-active">Complimentary Express Shipping on Orders Over $150</div>
+        <div class="r-announce__msg">New Resort Blush Capsule Is Live &mdash; <a href="#new-arrivals">Shop the Edit</a></div>
+        <div class="r-announce__msg">Free Custom Monogram Embroidery on Cashmere &amp; Silk &mdash; <a href="rosee-product.html?item=silk-slip">Personalize</a></div>
+      </div>
+      <button type="button" class="r-announce__btn" id="RAnnNext" aria-label="Next announcement">&rsaquo;</button>
+    </div>
+  </div>
+
+  <!-- 2. STICKY HEADER + MEGA MENU WITH PROMO IMAGES -->
+  <header class="r-header">
+    <div class="r-wrap r-header__bar">
+      <div style="display:flex;align-items:center;gap:10px;">
+        <button type="button" class="r-mob-toggle" id="RMobToggle" aria-label="Open menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+        </button>
+        <nav class="r-nav" aria-label="Primary navigation">
+          <div class="r-nav__item">
+            <a href="#new-arrivals" class="r-nav__link" data-mega-trigger>Shop <svg width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 4l4 4 4-4"/></svg></a>
+          </div>
+          <a href="#capsules" class="r-nav__link">Capsules</a>
+          <a href="rosee-product.html?item=silk-slip" class="r-nav__link">Personalize</a>
+          <a href="rosee-links.html" class="r-nav__link">Links Page</a>
+        </nav>
+      </div>
+
+      <a href="rosee.html" class="r-logo" aria-label="ROSÉE Home">ROSÉE <span>ATELIER</span></a>
+
+      <div class="r-actions">
+        <button type="button" class="r-icon-btn" id="ROpenWish" aria-label="Open wishlist">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20.5s-7.5-4.8-9.5-9.2C1 8 3 4.8 6.4 4.8c2 0 3.5 1.1 4.6 2.6 1.1-1.5 2.6-2.6 4.6-2.6 3.4 0 5.4 3.2 3.9 6.5-2 4.4-9.5 9.2-9.5 9.2z"/></svg>
+          <span class="r-hide-sm">Saved</span>
+          <span class="r-badge-count" data-wish-count>1</span>
+        </button>
+        <button type="button" class="r-icon-btn r-icon-btn--bag" id="ROpenCart" aria-label="Open shopping bag">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l1 12H5L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="r-hide-sm">Bag</span>
+          <span class="r-badge-count" data-cart-count>0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- MEGA MENU WITH PROMO IMAGES -->
+    <div class="r-mega" id="RMegaMenu" role="region" aria-label="Shop mega menu">
+      <div class="r-wrap r-mega__grid">
+        <div class="r-mega__col">
+          <h4>Ready to Wear</h4>
+          <ul>
+            <li><a href="rosee-shop.html">Shop All Pieces</a></li>
+            <li><a href="rosee-product.html?item=silk-slip">Bias Silk Dresses</a></li>
+            <li><a href="rosee-product.html?item=linen-blazer">Tailored Linen Suiting</a></li>
+            <li><a href="rosee-product.html?item=cashmere-set">Cashmere Knitwear</a></li>
+            <li><a href="rosee-shop.html">Bestsellers</a></li>
+          </ul>
+        </div>
+        <div class="r-mega__col">
+          <h4>Curated Edits</h4>
+          <ul>
+            <li><a href="#capsule-drop">Resort Blush Drop</a></li>
+            <li><a href="rosee-product.html?item=silk-slip">Monogram Studio</a></li>
+            <li><a href="rosee-product.html?item=atelier-bag">Leather &amp; Heels</a></li>
+            <li><a href="#reviews">Client Favorites</a></li>
+          </ul>
+        </div>
+        <div class="r-mega__col">
+          <h4>Boutique Pages</h4>
+          <ul>
+            <li><a href="rosee-product.html?item=silk-slip">Personalization PDP</a></li>
+            <li><a href="rosee-links.html">Bio Links Landing Page</a></li>
+            <li><a href="#social">Shop @rosee.atelier</a></li>
+            <li><a href="#capsule-drop">VIP 10% Off Club</a></li>
+          </ul>
+        </div>
+        <a href="#capsule-drop" class="r-mega__promo">
+          <img src="rosee-demo-images/banner-capsule.jpg" alt="Resort Blush Silk Capsule collection on brass rail">
+          <div class="r-mega__promo-cap">
+            <div><span>Featured Capsule</span><strong>Resort Blush Edit</strong></div>
+            <span>&rarr;</span>
+          </div>
+        </a>
+        <a href="rosee-product.html?item=atelier-bag" class="r-mega__promo">
+          <img src="rosee-demo-images/prod-tote-heels.jpg" alt="Blush calfskin mini tote and champagne slingback heels">
+          <div class="r-mega__promo-cap">
+            <div><span>Accessories</span><strong>Leather &amp; Satin Heels</strong></div>
+            <span>&rarr;</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 3. RESPONSIVE CROSS-FADING EDITORIAL RUNWAY HERO + PINNED LOOK CARD -->
+    <section class="r-hero" aria-label="Editorial Runway Campaign">
+      <div class="r-hero__slides">
+        <div class="r-hero__slide is-active"><img src="rosee-demo-images/hero-slide-1.jpg" alt="Model in dusty blush bias-cut silk slip dress in Parisian plaster gallery"></div>
+        <div class="r-hero__slide"><img src="rosee-demo-images/hero-slide-2.jpg" alt="Model in tailored rose-beige linen blazer and ivory trousers"></div>
+        <div class="r-hero__slide"><img src="rosee-demo-images/hero-slide-3.jpg" alt="Model in ballet-pink cashmere wrap cardigan and satin midi skirt"></div>
+      </div>
+      <div class="r-hero__veil" aria-hidden="true"></div>
+
+      <div class="r-wrap r-hero__inner">
+        <div class="r-hero__copy">
+          <div class="r-hero__kicker">
+            <span>Spring &ndash; Resort 2026</span>
+            <span style="opacity:0.35;">|</span>
+            <span style="color:var(--r-accent-deep);">Custom Font Ready</span>
+          </div>
+          <h1 class="r-hero__title" id="RHeroTitle">Soft Architecture,<br><em>Blush</em> in Motion.</h1>
+          <p class="r-hero__desc" id="RHeroDesc">Fluid mulberry silk, tailored Belgian linen &amp; monogram-ready cashmere crafted for modern silhouettes.</p>
+          <div class="r-hero__ctas">
+            <a href="#new-arrivals" class="r-btn r-btn--ink">Shop New Arrivals</a>
+            <a href="rosee-product.html?item=silk-slip" class="r-btn r-btn--outline">Personalize a Piece</a>
+          </div>
+          <div class="r-hero__controls">
+            <div class="r-hero__dots" role="tablist" aria-label="Hero campaign slides">
+              <button type="button" class="r-hero__dot is-active" aria-label="Slide 1"></button>
+              <button type="button" class="r-hero__dot" aria-label="Slide 2"></button>
+              <button type="button" class="r-hero__dot" aria-label="Slide 3"></button>
+            </div>
+            <span class="r-hero__slide-meta" id="RHeroSlideMeta">01 / 03</span>
+          </div>
+        </div>
+
+        <!-- Pinned Runway Look Quick-Add Card -->
+        <aside class="r-pinned-look" aria-label="Shop the runway look">
+          <div class="r-pinned-look__top">
+            <span class="r-pinned-look__label">Featured Runway Look</span>
+            <span class="r-stock"><i class="r-stock__dot"></i>Only 2 left in S</span>
+          </div>
+          <div class="r-pinned-look__row">
+            <a href="rosee-product.html?item=silk-slip" class="r-pinned-look__thumb">
+              <img src="rosee-demo-images/prod-silk-dress.jpg" alt="Céleste Bias Silk Slip Dress">
+            </a>
+            <div class="r-pinned-look__info">
+              <h3><a href="rosee-product.html?item=silk-slip">Céleste Silk Slip Dress</a></h3>
+              <div class="r-pinned-look__price">$168</div>
+              <div class="r-pinned-look__sizes" id="RPinnedSizes">
+                <button type="button" class="r-size-pill" data-size="XS">XS</button>
+                <button type="button" class="r-size-pill is-active" data-size="S">S</button>
+                <button type="button" class="r-size-pill" data-size="M">M</button>
+                <button type="button" class="r-size-pill" data-size="L">L</button>
+              </div>
+            </div>
+          </div>
+          <button type="button" class="r-btn r-btn--ink r-btn--full" id="RPinnedAdd" style="min-height:42px;">Quick Add &middot; $168</button>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 4. SCROLLING TEXT SECTION (MARQUEE) -->
+    <div class="r-marquee" aria-label="Brand highlights ticker">
+      <div class="r-marquee__track">
+        <span class="r-marquee__item">Complimentary Monogram Embroidery</span>
+        <span class="r-marquee__item">Free Express Shipping Over $150</span>
+        <span class="r-marquee__item">Small-Batch Parisian Blush Silk</span>
+        <span class="r-marquee__item">Instant Gift Notes at Checkout</span>
+        <span class="r-marquee__item">Zero-App Shopify OS 2.0 Craft</span>
+      </div>
+      <div class="r-marquee__track" aria-hidden="true">
+        <span class="r-marquee__item">Complimentary Monogram Embroidery</span>
+        <span class="r-marquee__item">Free Express Shipping Over $150</span>
+        <span class="r-marquee__item">Small-Batch Parisian Blush Silk</span>
+        <span class="r-marquee__item">Instant Gift Notes at Checkout</span>
+        <span class="r-marquee__item">Zero-App Shopify OS 2.0 Craft</span>
+      </div>
+    </div>
+
+    <!-- 5. NEW ARRIVALS LOOKBOARD (QUICK ADD + WISHLIST + LIVE INVENTORY) -->
+    <section class="r-sec" id="new-arrivals">
+      <div class="r-wrap">
+        <div class="r-sec-head">
+          <div>
+            <h2>The <em>New Arrivals</em> Lookboard</h2>
+            <p>Select your size right on the card for instant confetti add-to-bag, save to your wishlist, or open any piece for custom monogramming.</p>
+          </div>
+          <div class="r-filter-tabs" role="tablist" aria-label="Filter arrivals by category">
+            <button type="button" class="r-tab is-active" data-filter-cat="all">All Pieces</button>
+            <button type="button" class="r-tab" data-filter-cat="dresses">Dresses</button>
+            <button type="button" class="r-tab" data-filter-cat="tailoring">Tailoring</button>
+            <button type="button" class="r-tab" data-filter-cat="knitwear">Knitwear</button>
+            <button type="button" class="r-tab" data-filter-cat="accessories">Accessories</button>
+          </div>
+        </div>
+
+        <div class="r-grid">
+          <!-- Product 1 -->
+          <article class="r-card" data-prod-id="silk-slip" data-cat="dresses">
+            <div class="r-card__media">
+              <span class="r-card__tag">Bestseller</span>
+              <button type="button" class="r-wish-btn" data-wish-toggle="silk-slip" aria-label="Save Céleste Bias Silk Slip Dress to wishlist">
+                <svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.8-9.5-9.2C1 8 3 4.8 6.4 4.8c2 0 3.5 1.1 4.6 2.6 1.1-1.5 2.6-2.6 4.6-2.6 3.4 0 5.4 3.2 3.9 6.5-2 4.4-9.5 9.2-9.5 9.2z"/></svg>
+              </button>
+              <a href="rosee-product.html?item=silk-slip">
+                <img src="rosee-demo-images/prod-silk-dress.jpg" alt="Céleste Bias Silk Slip Dress in dusty blush">
+              </a>
+              <div class="r-quick">
+                <div class="r-quick__sizes">
+                  <button type="button" class="r-quick__sz" data-size="XS">XS</button>
+                  <button type="button" class="r-quick__sz is-active" data-size="S">S</button>
+                  <button type="button" class="r-quick__sz" data-size="M">M</button>
+                  <button type="button" class="r-quick__sz" data-size="L">L</button>
+                </div>
+                <button type="button" class="r-quick__add">Quick Add to Bag</button>
+              </div>
+            </div>
+            <div class="r-card__meta">
+              <h3 class="r-card__title"><a href="rosee-product.html?item=silk-slip">Céleste Bias Silk Slip Dress</a></h3>
+              <span class="r-card__price">$168</span>
+            </div>
+            <div class="r-card__sub">
+              <span class="r-stock"><i class="r-stock__dot"></i>Only 2 left in S</span>
+              <a href="rosee-product.html?item=silk-slip" class="r-card__pers">+ Personalize</a>
+            </div>
+          </article>
+
+          <!-- Product 2 -->
+          <article class="r-card" data-prod-id="linen-blazer" data-cat="tailoring">
+            <div class="r-card__media">
+              <span class="r-card__tag">New Drop</span>
+              <button type="button" class="r-wish-btn" data-wish-toggle="linen-blazer" aria-label="Save Margaux Tailored Linen Blazer to wishlist">
+                <svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.8-9.5-9.2C1 8 3 4.8 6.4 4.8c2 0 3.5 1.1 4.6 2.6 1.1-1.5 2.6-2.6 4.6-2.6 3.4 0 5.4 3.2 3.9 6.5-2 4.4-9.5 9.2-9.5 9.2z"/></svg>
+              </button>
+              <a href="rosee-product.html?item=linen-blazer">
+                <img src="rosee-demo-images/prod-linen-blazer.jpg" alt="Margaux Tailored Linen Blazer in rose beige">
+              </a>
+              <div class="r-quick">
+                <div class="r-quick__sizes">
+                  <button type="button" class="r-quick__sz" data-size="XS">XS</button>
+                  <button type="button" class="r-quick__sz is-active" data-size="S">S</button>
+                  <button type="button" class="r-quick__sz" data-size="M">M</button>
+                  <button type="button" class="r-quick__sz" data-size="L">L</button>
+                </div>
+                <button type="button" class="r-quick__add">Quick Add to Bag</button>
+              </div>
+            </div>
+            <div class="r-card__meta">
+              <h3 class="r-card__title"><a href="rosee-product.html?item=linen-blazer">Margaux Tailored Linen Blazer</a></h3>
+              <span class="r-card__price">$215</span>
+            </div>
+            <div class="r-card__sub">
+              <span class="r-stock r-stock--good"><i class="r-stock__dot"></i>In stock &middot; Ships 24h</span>
+              <a href="rosee-product.html?item=linen-blazer" class="r-card__pers">+ Personalize</a>
+            </div>
+          </article>
+
+          <!-- Product 3 -->
+          <article class="r-card" data-prod-id="cashmere-set" data-cat="knitwear">
+            <div class="r-card__media">
+              <span class="r-card__tag">Monogram Ready</span>
+              <button type="button" class="r-wish-btn" data-wish-toggle="cashmere-set" aria-label="Save Élodie Cashmere Wrap Cardigan to wishlist">
+                <svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.8-9.5-9.2C1 8 3 4.8 6.4 4.8c2 0 3.5 1.1 4.6 2.6 1.1-1.5 2.6-2.6 4.6-2.6 3.4 0 5.4 3.2 3.9 6.5-2 4.4-9.5 9.2-9.5 9.2z"/></svg>
+              </button>
+              <a href="rosee-product.html?item=cashmere-set">
+                <img src="rosee-demo-images/prod-cashmere-set.jpg" alt="Élodie Cashmere Wrap Cardigan in ballet pink">
+              </a>
+              <div class="r-quick">
+                <div class="r-quick__sizes">
+                  <button type="button" class="r-quick__sz" data-size="XS">XS</button>
+                  <button type="button" class="r-quick__sz is-active" data-size="S">S</button>
+                  <button type="button" class="r-quick__sz" data-size="M">M</button>
+                  <button type="button" class="r-quick__sz" data-size="L">L</button>
+                </div>
+                <button type="button" class="r-quick__add">Quick Add to Bag</button>
+              </div>
+            </div>
+            <div class="r-card__meta">
+              <h3 class="r-card__title"><a href="rosee-product.html?item=cashmere-set">Élodie Cashmere Wrap Cardigan</a></h3>
+              <span class="r-card__price">$184</span>
+            </div>
+            <div class="r-card__sub">
+              <span class="r-stock"><i class="r-stock__dot"></i>Only 1 left in S</span>
+              <a href="rosee-product.html?item=cashmere-set" class="r-card__pers">+ Monogram</a>
+            </div>
+          </article>
+
+          <!-- Product 4 -->
+          <article class="r-card" data-prod-id="atelier-bag" data-cat="accessories">
+            <div class="r-card__media">
+              <span class="r-card__tag">Limited Capsule</span>
+              <button type="button" class="r-wish-btn" data-wish-toggle="atelier-bag" aria-label="Save Sérène Calfskin Mini Tote to wishlist">
+                <svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.8-9.5-9.2C1 8 3 4.8 6.4 4.8c2 0 3.5 1.1 4.6 2.6 1.1-1.5 2.6-2.6 4.6-2.6 3.4 0 5.4 3.2 3.9 6.5-2 4.4-9.5 9.2-9.5 9.2z"/></svg>
+              </button>
+              <a href="rosee-product.html?item=atelier-bag">
+                <img src="rosee-demo-images/prod-tote-heels.jpg" alt="Sérène Calfskin Mini Tote and satin slingback heels">
+              </a>
+              <div class="r-quick">
+                <div class="r-quick__sizes">
+                  <button type="button" class="r-quick__sz is-active" data-size="OS">OS</button>
+                  <button type="button" class="r-quick__sz" data-size="37">37</button>
+                  <button type="button" class="r-quick__sz" data-size="38">38</button>
+                  <button type="button" class="r-quick__sz" data-size="39">39</button>
+                </div>
+                <button type="button" class="r-quick__add">Quick Add to Bag</button>
+              </div>
+            </div>
+            <div class="r-card__meta">
+              <h3 class="r-card__title"><a href="rosee-product.html?item=atelier-bag">Sérène Mini Tote &amp; Heels</a></h3>
+              <span class="r-card__price">$142</span>
+            </div>
+            <div class="r-card__sub">
+              <span class="r-stock"><i class="r-stock__dot"></i>Only 3 left &middot; Limited</span>
+              <a href="rosee-product.html?item=atelier-bag" class="r-card__pers">+ Emboss</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. RESPONSIVE IMAGE BANNERS (ASYMMETRIC EDITORIAL CAPSULE BENTO) -->
+    <section class="r-sec r-sec--silk" id="capsules">
+      <div class="r-wrap">
+        <div class="r-sec-head">
+          <div>
+            <h2>Curated <em>Silhouettes</em> by Occasion</h2>
+            <p>Responsive editorial image banners engineered to frame tall lookbook portraits and wide campaign stories cleanly across every device.</p>
+          </div>
+          <a href="rosee-product.html?item=silk-slip" class="r-btn r-btn--outline">Explore Monogram Studio</a>
+        </div>
+
+        <div class="r-banners">
+          <a href="rosee-product.html?item=silk-slip" class="r-banner r-banner--tall">
+            <img src="rosee-demo-images/banner-capsule.jpg" alt="Parisian showroom rail with blush silk dresses and linen suiting">
+            <div class="r-banner__body">
+              <div>
+                <h3>The Parisian Silk Atelier</h3>
+                <p>Small-batch bias dresses &amp; organza layers cut in blush rose.</p>
+              </div>
+              <span class="r-banner__arrow" aria-hidden="true">&#8599;</span>
+            </div>
+          </a>
+          <div class="r-banners__stack">
+            <a href="rosee-product.html?item=linen-blazer" class="r-banner">
+              <img src="rosee-demo-images/hero-slide-2.jpg" alt="Tailored rose-beige linen blazer">
+              <div class="r-banner__body">
+                <div>
+                  <h3>Sculpted Rose Tailoring</h3>
+                  <p>Breathable Belgian flax blazers &amp; pleated trousers.</p>
+                </div>
+                <span class="r-banner__arrow" aria-hidden="true">&#8599;</span>
+              </div>
+            </a>
+            <a href="rosee-product.html?item=atelier-bag" class="r-banner">
+              <img src="rosee-demo-images/prod-tote-heels.jpg" alt="Blush calfskin mini tote and champagne heels">
+              <div class="r-banner__body">
+                <div>
+                  <h3>Finishing Touches</h3>
+                  <p>Calfskin mini bags, satin slingbacks &amp; custom embossing.</p>
+                </div>
+                <span class="r-banner__arrow" aria-hidden="true">&#8599;</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. COUNTDOWN LAUNCH TIMER + VIP 10% OFF EARLY ACCESS -->
+    <section class="r-sec r-countdown-band" id="capsule-drop">
+      <div class="r-wrap r-countdown-grid">
+        <div class="r-countdown-media">
+          <img src="rosee-demo-images/hero-slide-3.jpg" alt="Resort Blush Cashmere and Satin Capsule Preview">
+        </div>
+        <div>
+          <span class="r-hero__kicker" style="margin-bottom:16px;">Limited Capsule Drop</span>
+          <h2 style="font-family:var(--r-display);font-size:clamp(2.1rem,3.6vw,3.2rem);font-weight:400;line-height:1.06;margin:0 0 12px;">
+            The <em>Rosewater</em> Evening Edit Unlocks Soon.
+          </h2>
+          <p style="margin:0;color:var(--r-ink-muted);max-width:48ch;">
+            Join our private VIP client list for 24-hour early access to limited numbered silk pieces plus <strong>10% off</strong> your first order.
+          </p>
+
+          <div class="r-timer" data-countdown aria-label="Capsule launch countdown timer">
+            <div class="r-timer__unit"><span class="r-timer__num" data-cd="d">02</span><span class="r-timer__lbl">Days</span></div>
+            <div class="r-timer__unit"><span class="r-timer__num" data-cd="h">14</span><span class="r-timer__lbl">Hours</span></div>
+            <div class="r-timer__unit"><span class="r-timer__num" data-cd="m">38</span><span class="r-timer__lbl">Mins</span></div>
+            <div class="r-timer__unit"><span class="r-timer__num" data-cd="s">42</span><span class="r-timer__lbl">Secs</span></div>
+          </div>
+
+          <form class="r-vip-form" id="RVipForm">
+            <label for="RVipEmail" class="sr-only">Email address</label>
+            <input type="email" id="RVipEmail" class="r-input" placeholder="Enter your email for 10% off..." required>
+            <button type="submit" class="r-btn r-btn--ink">Join VIP List</button>
+          </form>
+          <div class="r-vip-msg" id="RVipMsg" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. FEATURED REVIEWS SLIDER -->
+    <section class="r-sec" id="reviews">
+      <div class="r-wrap">
+        <div class="r-sec-head">
+          <div>
+            <h2>Worn &amp; <em>Loved</em> by Our Clients</h2>
+            <p>Verified fit notes from real wardrobes across Paris, New York, and Los Angeles.</p>
+          </div>
+          <div class="r-slider-nav">
+            <button type="button" class="r-circle-btn" id="RRevPrev" aria-label="Previous reviews">&larr;</button>
+            <button type="button" class="r-circle-btn" id="RRevNext" aria-label="Next reviews">&rarr;</button>
+          </div>
+        </div>
+
+        <div class="r-reviews-track" id="RReviewsTrack">
+          <article class="r-review">
+            <div class="r-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote>&ldquo;The dusty-blush silk drapes like a dream and the tonal monogram on the hem feels like bespoke Paris tailoring.&rdquo;</blockquote>
+            <div class="r-review__foot">
+              <span class="r-review__author">Camille R. &middot; Verified</span>
+              <span class="r-review__item">Céleste Silk Slip</span>
+            </div>
+          </article>
+          <article class="r-review">
+            <div class="r-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote>&ldquo;Finally a linen blazer that holds structured shoulders without feeling boxy. Wore it straight off a flight to dinner.&rdquo;</blockquote>
+            <div class="r-review__foot">
+              <span class="r-review__author">Elena M. &middot; Verified</span>
+              <span class="r-review__item">Margaux Blazer</span>
+            </div>
+          </article>
+          <article class="r-review">
+            <div class="r-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote>&ldquo;The ballet cashmere wrap is cloud-soft. Adding my initials in rose-gold thread made it the best birthday gift to myself.&rdquo;</blockquote>
+            <div class="r-review__foot">
+              <span class="r-review__author">Sophia K. &middot; Verified</span>
+              <span class="r-review__item">Élodie Cashmere</span>
+            </div>
+          </article>
+          <article class="r-review">
+            <div class="r-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote>&ldquo;Arrived in blush tissue with my gift note printed cleanly. Zero wrinkles and true-to-size fit across every piece.&rdquo;</blockquote>
+            <div class="r-review__foot">
+              <span class="r-review__author">Hannah L. &middot; Verified</span>
+              <span class="r-review__item">Sérène Mini Tote</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CUSTOM SOCIAL MEDIA SECTION -->
+    <section class="r-sec r-sec--silk" id="social">
+      <div class="r-wrap">
+        <div class="r-sec-head">
+          <div>
+            <h2>Styled in <em>@rosee.atelier</em></h2>
+            <p>Tag your blush looks on Instagram &amp; TikTok to be featured in our weekly community lookbook.</p>
+          </div>
+          <a href="rosee-links.html" class="r-btn r-btn--blush">Open Bio Links Page &rarr;</a>
+        </div>
+
+        <div class="r-social-grid">
+          <a href="rosee-product.html?item=silk-slip" class="r-social-tile">
+            <img src="rosee-demo-images/prod-silk-dress.jpg" alt="Community styling of Céleste Silk Slip">
+            <div class="r-social-tile__over"><strong>@claire.in.paris</strong><span>Shop Céleste Slip &rarr;</span></div>
+          </a>
+          <a href="rosee-product.html?item=linen-blazer" class="r-social-tile">
+            <img src="rosee-demo-images/prod-linen-blazer.jpg" alt="Community styling of Margaux Linen Blazer">
+            <div class="r-social-tile__over"><strong>@noemi.studio</strong><span>Shop Margaux Blazer &rarr;</span></div>
+          </a>
+          <a href="rosee-product.html?item=atelier-bag" class="r-social-tile">
+            <img src="rosee-demo-images/banner-capsule.jpg" alt="Behind the scenes at Rosée showroom">
+            <div class="r-social-tile__over"><strong>@rosee.atelier</strong><span>Inside the Showroom &rarr;</span></div>
+          </a>
+          <a href="rosee-product.html?item=cashmere-set" class="r-social-tile">
+            <img src="rosee-demo-images/prod-cashmere-set.jpg" alt="Community styling of Élodie Cashmere Wrap">
+            <div class="r-social-tile__over"><strong>@margo.daily</strong><span>Shop Cashmere Wrap &rarr;</span></div>
+          </a>
+          <a href="rosee-product.html?item=atelier-bag" class="r-social-tile">
+            <img src="rosee-demo-images/prod-tote-heels.jpg" alt="Flat lay of blush mini tote and heels">
+            <div class="r-social-tile__over"><strong>@lauren.edits</strong><span>Shop Tote &amp; Heels &rarr;</span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="r-footer">
+    <div class="r-wrap">
+      <div class="r-footer__grid">
+        <div>
+          <h3>ROSÉE</h3>
+          <p>A modern blush-editorial Shopify OS 2.0 clothing theme crafted by Polygon Branding — built natively with zero paid apps.</p>
+          <a href="rosee-links.html" class="r-btn r-btn--blush" style="min-height:40px;padding:0 20px;font-size:0.72rem;">Visit Built-In Links Page</a>
+        </div>
+        <div>
+          <h4>Collections</h4>
+          <ul>
+            <li><a href="#new-arrivals">New Arrivals</a></li>
+            <li><a href="rosee-product.html?item=silk-slip">Silk Dresses</a></li>
+            <li><a href="rosee-product.html?item=linen-blazer">Rose Tailoring</a></li>
+            <li><a href="rosee-product.html?item=cashmere-set">Cashmere Knitwear</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Client Care</h4>
+          <ul>
+            <li><a href="rosee-product.html?item=silk-slip">Monogram Personalization</a></li>
+            <li><a href="#capsule-drop">VIP 10% Off Club</a></li>
+            <li><a href="#reviews">Verified Fit Reviews</a></li>
+            <li><a href="rosee-links.html">Social Bio Links</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="rosee-links.html">Instagram &middot; @rosee.atelier</a></li>
+            <li><a href="rosee-links.html">TikTok &middot; @rosee.atelier</a></li>
+            <li><a href="rosee-links.html">Pinterest Lookbooks</a></li>
+            <li><a href="index.html">Back to Shoply Hub</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="r-footer__bottom">
+        <span>&copy; 2026 ROSÉE Atelier &middot; Shopify OS 2.0 Theme by Polygon Branding</span>
+        <span>Demo imagery &amp; products shown for storefront preview</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACKDROP + MOBILE MENU -->
+  <div class="r-backdrop" id="RBackdrop"></div>
+  <nav class="r-mobnav" id="RMobNav" aria-hidden="true" aria-label="Mobile menu">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+      <span class="r-logo" style="font-size:1.5rem;">ROSÉE</span>
+      <button type="button" class="r-close-btn" data-close-drawer aria-label="Close menu">✕</button>
+    </div>
+    <a href="#new-arrivals" data-close-drawer>New Arrivals</a>
+    <a href="#capsules" data-close-drawer>Curated Capsules</a>
+    <a href="rosee-product.html?item=silk-slip">Personalize a Piece</a>
+    <a href="#capsule-drop" data-close-drawer>Countdown Drop</a>
+    <a href="rosee-links.html">Bonus Links Page</a>
+  </nav>
+
+  <!-- SLIDE-OUT CART DRAWER (FREE SHIPPING BAR + PERSONALIZATION + UPSELLS) -->
+  <aside class="r-drawer" id="RCartDrawer" aria-hidden="true" role="dialog" aria-label="Shopping bag">
+    <div class="r-drawer__head">
+      <h2>Your Atelier Bag (<span data-cart-count>0</span>)</h2>
+      <button type="button" class="r-close-btn" data-close-drawer aria-label="Close bag">✕</button>
+    </div>
+    <div class="r-ship-bar" id="RShipBar">
+      <p class="r-ship-bar__txt" id="RShipTxt">Add <strong>$150</strong> more for <strong>Free Express Shipping</strong> ($150+)</p>
+      <div class="r-ship-bar__track"><div class="r-ship-bar__fill" id="RShipFill"></div></div>
+    </div>
+    <div class="r-drawer__body" id="RCartItems"></div>
+    <div class="r-upsells">
+      <h3>Complete the Look &middot; 1-Click Upsells</h3>
+      <div class="r-upsell-list" id="RUpsellList"></div>
+    </div>
+    <div class="r-drawer__foot">
+      <div class="r-sub-row"><span>Subtotal</span><strong id="RCartSub">$0.00</strong></div>
+      <button type="button" class="r-btn r-btn--ink r-btn--full" onclick="alert('In Shopify OS 2.0, this proceeds straight to Shopify Express Checkout with all personalization properties attached!')">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- SLIDE-OUT WISHLIST DRAWER -->
+  <aside class="r-drawer" id="RWishDrawer" aria-hidden="true" role="dialog" aria-label="Saved wishlist">
+    <div class="r-drawer__head">
+      <h2>Saved Wishlist (<span data-wish-count>1</span>)</h2>
+      <button type="button" class="r-close-btn" data-close-drawer aria-label="Close wishlist">✕</button>
+    </div>
+    <div class="r-drawer__body" id="RWishItems"></div>
+  </aside>
+
+  <!-- FLOATING THEME CUSTOMIZER (CUSTOM FONT UPLOAD + BLUSH PALETTE) -->
+  <button type="button" class="r-studio-trigger" id="RStudioBtn"><i></i>Custom Font &amp; Blush</button>
+  <aside class="r-studio-panel" id="RStudioPanel" aria-label="Theme font and palette customizer">
+    <div style="display:flex;justify-content:space-between;align-items:center;">
+      <h3>Theme Studio Preview</h3>
+      <button type="button" id="RStudioClose" aria-label="Close studio" style="font-size:1rem;">✕</button>
+    </div>
+    <div class="r-studio-group">
+      <label>Blush Color Mood</label>
+      <div class="r-swatches">
+        <button type="button" class="r-swatch-btn is-active" data-set-pal="blush"><i class="r-swatch-dot" style="background:#e9d4ce;"></i>Blush</button>
+        <button type="button" class="r-swatch-btn" data-set-pal="petal"><i class="r-swatch-dot" style="background:#ebd2dc;"></i>Petal</button>
+        <button type="button" class="r-swatch-btn" data-set-pal="sand"><i class="r-swatch-dot" style="background:#e6d5c9;"></i>Rose Sand</button>
+      </div>
+    </div>
+    <div class="r-studio-group">
+      <label for="RFontPreset">Display Heading Font</label>
+      <select id="RFontPreset" style="width:100%;height:40px;border-radius:10px;border:1px solid var(--r-line-strong);padding:0 12px;background:#fff;">
+        <option value="'Bodoni Moda', Georgia, serif">Bodoni Moda (Editorial Default)</option>
+        <option value="Georgia, 'Times New Roman', serif">Classic Didone Serif</option>
+        <option value="'Jost', sans-serif">Jost Modern Geometric</option>
+      </select>
+    </div>
+    <div class="r-studio-group">
+      <label for="RFontUpload">Upload Your Own Brand Font (.woff2 / .ttf)</label>
+      <div class="r-upload-box">
+        <span>Test Shopify&rsquo;s built-in Custom Font Upload right here:</span>
+        <input type="file" id="RFontUpload" accept=".woff2,.woff,.ttf,.otf">
+        <small id="RFontStatus" style="color:var(--r-accent-deep);font-weight:600;"></small>
+      </div>
+    </div>
+  </aside>
+
+  <script src="rosee-assets/rosee.js"></script>
+</body>
+</html>

@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Personalize &amp; Shop — ROSÉE 2.0 Shopify OS 2.0 Theme</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400;1,6..96,500&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="rosee-assets/rosee.css">
+</head>
+<body>
+  <div class="r-announce">
+    <div class="r-announce__inner">
+      <button type="button" class="r-announce__btn" id="RAnnPrev" aria-label="Previous announcement">&lsaquo;</button>
+      <div class="r-announce__track">
+        <div class="r-announce__msg is-active">Complimentary Monogram Embroidery &amp; Gift Notes on Every Piece</div>
+        <div class="r-announce__msg">Free Express Shipping Over $150 &mdash; <a href="rosee.html#new-arrivals">Continue Shopping</a></div>
+      </div>
+      <button type="button" class="r-announce__btn" id="RAnnNext" aria-label="Next announcement">&rsaquo;</button>
+    </div>
+  </div>
+
+  <header class="r-header">
+    <div class="r-wrap r-header__bar">
+      <nav class="r-nav" aria-label="Primary navigation">
+        <a href="rosee.html" class="r-nav__link">&larr; Storefront</a>
+        <a href="rosee.html#new-arrivals" class="r-nav__link">New Arrivals</a>
+        <a href="rosee-links.html" class="r-nav__link">Links Page</a>
+      </nav>
+      <a href="rosee.html" class="r-logo">ROSÉE <span>ATELIER</span></a>
+      <div class="r-actions">
+        <button type="button" class="r-icon-btn" id="ROpenWish" aria-label="Open wishlist">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20.5s-7.5-4.8-9.5-9.2C1 8 3 4.8 6.4 4.8c2 0 3.5 1.1 4.6 2.6 1.1-1.5 2.6-2.6 4.6-2.6 3.4 0 5.4 3.2 3.9 6.5-2 4.4-9.5 9.2-9.5 9.2z"/></svg>
+          <span class="r-badge-count" data-wish-count>1</span>
+        </button>
+        <button type="button" class="r-icon-btn r-icon-btn--bag" id="ROpenCart" aria-label="Open bag">
+          <span class="r-hide-sm">Bag</span>
+          <span class="r-badge-count" data-cart-count>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="r-wrap">
+    <div style="padding-top:22px;font-size:0.875rem;color:var(--r-ink-muted);">
+      <a href="rosee.html" style="text-decoration:underline;">Home</a> / <span id="PBread">Céleste Bias Silk Slip Dress</span>
+    </div>
+
+    <section class="r-pdp">
+      <div class="r-pdp__gallery">
+        <div class="r-pdp__thumbs" id="PThumbs"></div>
+        <div class="r-pdp__main"><img id="PMainImg" src="rosee-demo-images/prod-silk-dress.jpg" alt="Selected garment"></div>
+      </div>
+
+      <div class="r-pdp__info">
+        <div>
+          <span class="r-hero__kicker" id="PTag" style="margin-bottom:12px;">Bestseller</span>
+          <h1 id="PTitle">Céleste Bias Silk Slip Dress</h1>
+        </div>
+
+        <div class="r-pdp__price-row">
+          <span class="r-pdp__price" id="PPrice">$168.00</span>
+          <!-- LIVE INVENTORY STATUS (updates dynamically per selected size) -->
+          <span class="r-stock" id="PStock"><i class="r-stock__dot"></i>Only 2 left in S &middot; Selling fast</span>
+        </div>
+
+        <p id="PDesc" style="margin:0;color:var(--r-ink-muted);"></p>
+        <div id="PFabric" style="font-size:0.875rem;font-weight:600;color:var(--r-ink);"></div>
+
+        <div>
+          <div style="display:flex;justify-content:space-between;font-size:0.75rem;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;margin-bottom:8px;">
+            <span>Select Size</span>
+            <span id="PSelectedSizeLbl" style="color:var(--r-accent-deep);">Size S</span>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;" id="PSizeGrid">
+            <button type="button" class="r-size-pill" style="height:44px;" data-psize="XS">XS</button>
+            <button type="button" class="r-size-pill is-active" style="height:44px;" data-psize="S">S</button>
+            <button type="button" class="r-size-pill" style="height:44px;" data-psize="M">M</button>
+            <button type="button" class="r-size-pill" style="height:44px;" data-psize="L">L</button>
+          </div>
+        </div>
+
+        <!-- PRODUCT PERSONALIZATION FIELDS -->
+        <div class="r-pers-box">
+          <h3><span>Atelier Personalization</span><span style="color:var(--r-accent-deep);">Complimentary</span></h3>
+          <div class="r-pers-grid">
+            <div class="r-field">
+              <label for="PMono">Monogram Initials (max 3)</label>
+              <input type="text" id="PMono" maxlength="3" placeholder="e.g. C.R" autocomplete="off">
+            </div>
+            <div class="r-field">
+              <label for="PThread">Embroidery Thread</label>
+              <select id="PThread">
+                <option value="Rose Gold">Rose Gold</option>
+                <option value="Blush Silk">Blush Silk</option>
+                <option value="Espresso Ink">Espresso Ink</option>
+              </select>
+            </div>
+          </div>
+          <div class="r-field">
+            <label for="PNote">Optional Gift Card Message</label>
+            <input type="text" id="PNote" maxlength="90" placeholder="Add a handwritten blush card note...">
+          </div>
+          <div class="r-monogram-preview">
+            <span>Live Monogram Preview:</span>
+            <strong id="PMonoPrev">R.S</strong>
+          </div>
+        </div>
+
+        <div style="display:grid;grid-template-columns:1fr auto;gap:10px;">
+          <button type="button" class="r-btn r-btn--ink r-btn--full" id="PAddBtn">Add to Bag &middot; $168</button>
+          <button type="button" class="r-circle-btn" id="PWishBtn" style="width:48px;height:48px;" aria-label="Save to wishlist">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20.5s-7.5-4.8-9.5-9.2C1 8 3 4.8 6.4 4.8c2 0 3.5 1.1 4.6 2.6 1.1-1.5 2.6-2.6 4.6-2.6 3.4 0 5.4 3.2 3.9 6.5-2 4.4-9.5 9.2-9.5 9.2z"/></svg>
+          </button>
+        </div>
+
+        <!-- PDP PRODUCT UPSELLS -->
+        <div style="padding-top:12px;border-top:1px solid var(--r-line);">
+          <h3 style="font-size:0.75rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--r-ink-muted);margin:0 0 12px;">Pair It With &middot; 1-Click Upsells</h3>
+          <div class="r-upsell-list" id="PPdpUpsells"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="r-backdrop" id="RBackdrop"></div>
+  <aside class="r-drawer" id="RCartDrawer" aria-hidden="true" role="dialog" aria-label="Shopping bag">
+    <div class="r-drawer__head">
+      <h2>Your Atelier Bag (<span data-cart-count>0</span>)</h2>
+      <button type="button" class="r-close-btn" data-close-drawer aria-label="Close bag">✕</button>
+    </div>
+    <div class="r-ship-bar" id="RShipBar">
+      <p class="r-ship-bar__txt" id="RShipTxt"></p>
+      <div class="r-ship-bar__track"><div class="r-ship-bar__fill" id="RShipFill"></div></div>
+    </div>
+    <div class="r-drawer__body" id="RCartItems"></div>
+    <div class="r-upsells">
+      <h3>Complete the Look</h3>
+      <div class="r-upsell-list" id="RUpsellList"></div>
+    </div>
+    <div class="r-drawer__foot">
+      <div class="r-sub-row"><span>Subtotal</span><strong id="RCartSub">$0.00</strong></div>
+      <button type="button" class="r-btn r-btn--ink r-btn--full" onclick="alert('In Shopify OS 2.0, this sends custom monogram properties straight to checkout!')">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <aside class="r-drawer" id="RWishDrawer" aria-hidden="true" role="dialog" aria-label="Saved wishlist">
+    <div class="r-drawer__head">
+      <h2>Saved Wishlist (<span data-wish-count>1</span>)</h2>
+      <button type="button" class="r-close-btn" data-close-drawer aria-label="Close wishlist">✕</button>
+    </div>
+    <div class="r-drawer__body" id="RWishItems"></div>
+  </aside>
+
+  <script src="rosee-assets/rosee.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const params = new URLSearchParams(location.search);
+      const itemId = params.get('item') || 'silk-slip';
+      const prod = window.ROSEE_PRODUCTS.find((p) => p.id === itemId) || window.ROSEE_PRODUCTS[0];
+      let selSize = 'S';
+
+      document.getElementById('PBread').textContent = prod.title;
+      document.getElementById('PTag').textContent = prod.tag;
+      document.getElementById('PTitle').textContent = prod.title;
+      document.getElementById('PPrice').textContent = `$${prod.price}.00`;
+      document.getElementById('PDesc').textContent = prod.desc;
+      document.getElementById('PFabric').textContent = prod.fabric;
+      document.getElementById('PMainImg').src = prod.img;
+      document.getElementById('PAddBtn').textContent = `Add to Bag · $${prod.price}`;
+
+      const thumbs = [prod.img, prod.altImg, 'rosee-demo-images/banner-capsule.jpg'];
+      const thumbWrap = document.getElementById('PThumbs');
+      thumbWrap.innerHTML = thumbs.map((src, i) => `
+        <button type="button" class="r-pdp__thumb ${i === 0 ? 'is-active' : ''}" data-src="${src}">
+          <img src="${src}" alt="${prod.title} view ${i + 1}">
+        </button>`).join('');
+      thumbWrap.querySelectorAll('.r-pdp__thumb').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          thumbWrap.querySelectorAll('.r-pdp__thumb').forEach((b) => b.classList.remove('is-active'));
+          btn.classList.add('is-active');
+          document.getElementById('PMainImg').src = btn.dataset.src;
+        });
+      });
+
+      function updateStock() {
+        const st = prod.stockBySize[selSize] || prod.stockBySize.S;
+        const el = document.getElementById('PStock');
+        el.className = `r-stock ${st.low ? '' : 'r-stock--good'}`;
+        el.innerHTML = `<i class="r-stock__dot"></i>${st.label}`;
+        document.getElementById('PSelectedSizeLbl').textContent = `Size ${selSize}`;
+      }
+      updateStock();
+
+      document.querySelectorAll('[data-psize]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('[data-psize]').forEach((b) => b.classList.remove('is-active'));
+          btn.classList.add('is-active');
+          selSize = btn.dataset.psize;
+          updateStock();
+        });
+      });
+
+      const monoInput = document.getElementById('PMono');
+      const monoPrev = document.getElementById('PMonoPrev');
+      monoInput.addEventListener('input', () => {
+        const clean = monoInput.value.toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 3);
+        monoPrev.textContent = clean ? clean.split('').join('.') : 'R.S';
+      });
+
+      document.getElementById('PAddBtn').addEventListener('click', () => {
+        const monogram = monoInput.value.trim().toUpperCase();
+        const thread = document.getElementById('PThread').value;
+        const note = document.getElementById('PNote').value.trim();
+        const pers = (monogram || note) ? { monogram, thread, note } : null;
+        window.ROSEE.addToCart(prod.id, selSize, pers, true);
+      });
+
+      const wishBtn = document.getElementById('PWishBtn');
+      wishBtn.dataset.wishToggle = prod.id;
+      wishBtn.addEventListener('click', () => window.ROSEE.toggleWishlist(prod.id));
+
+      const others = window.ROSEE_PRODUCTS.filter((p) => p.id !== prod.id).slice(0, 2);
+      const pdpUpsell = document.getElementById('PPdpUpsells');
+      pdpUpsell.innerHTML = others.map((p) => `
+        <div class="r-upsell">
+          <img src="${p.img}" alt="${p.title}">
+          <div><strong>${p.title}</strong><span>$${p.price} &middot; Quick Add Size S</span></div>
+          <button type="button" data-up="${p.id}">+ Add</button>
+        </div>`).join('');
+      pdpUpsell.querySelectorAll('[data-up]').forEach((b) => {
+        b.addEventListener('click', () => window.ROSEE.addToCart(b.dataset.up, 'S', null, true));
+      });
+    });
+  </script>
+</body>
+</html>

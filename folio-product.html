@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Digital Product — FOLIO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="sellable-theme-folio/assets/folio-theme.css">
+</head>
+<body>
+  <div class="f-ann"><span>INSTANT EMAIL DOWNLOAD · LIFETIME UPDATES · <b>25% OFF</b> WHEN BUNDLING 2+</span></div>
+  <header class="f-head"><div class="f-wrap f-head__in"><a href="folio.html" class="f-logo"><span class="f-logo__sq"></span><span>FOLIO</span></a><nav class="f-nav"><a href="folio.html">Home</a><a href="folio-shop.html">All Products</a><a href="folio.html#preset-lab">Preset Lab</a><a href="folio-links.html">Bio Hub</a></nav><div class="f-acts"><button type="button" class="f-chip-btn f-chip-btn--pri" data-fbag-open>Cart <span class="f-cnt" data-fbag-count>0</span></button></div></div></header>
+
+  <main class="f-sec">
+    <div class="f-wrap">
+      <div class="f-lab">
+        <div style="border-radius:14px;overflow:hidden;border:1px solid var(--f-line);background:var(--f-surf);">
+          <img id="FPdpImg" src="folio-demo-images/ebook-mockup.jpg" alt="Digital Product" style="width:100%;aspect-ratio:4/3.6;object-fit:cover;">
+        </div>
+        <div style="display:flex;flex-direction:column;gap:18px;">
+          <span class="f-mono" id="FPdpFmt" style="font-size:11.5px;color:var(--f-accent);font-weight:700;">.PDF · .EPUB · .FIG · INSTANT DOWNLOAD</span>
+          <h1 class="f-title" id="FPdpTitle">Independent Brand Playbook</h1>
+          <p class="f-sub" id="FPdpDesc" style="margin:0;">164-page visual systems handbook covering typography, pricing psychology, landing page architecture &amp; launch checklists.</p>
+          <div>
+            <span class="f-mono" style="display:block;font-size:11px;font-weight:700;color:var(--f-muted);margin-bottom:8px;">CHOOSE LICENSE</span>
+            <div class="f-lic-grid">
+              <button type="button" class="f-lic is-active" data-fpdp-lic="personal"><strong>Personal License</strong><small>1 creator · Unlimited personal</small><strong id="FPdpP1" style="margin-top:4px;font-size:18px;">$49.00</strong></button>
+              <button type="button" class="f-lic" data-fpdp-lic="commercial"><strong>Commercial Team</strong><small>Up to 10 seats · Client projects</small><strong id="FPdpP2" style="margin-top:4px;font-size:18px;">$129.00</strong></button>
+            </div>
+          </div>
+          <button type="button" class="f-btn f-btn--pri f-btn--full" id="FPdpAddBtn">Add Instant Download — $49.00</button>
+          <div style="padding:14px 16px;background:var(--f-surf);border:1px solid var(--f-line);border-radius:10px;display:flex;flex-direction:column;gap:6px;font-size:13px;">
+            <strong>What's Included Immediately After Checkout:</strong>
+            <span>✓ Direct .ZIP download link + email backup</span>
+            <span>✓ Free lifetime access to all future updates</span>
+            <span>✓ Step-by-step installation video walkthrough</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div class="f-drawer" id="FBagDrawer" aria-hidden="true"><div class="f-drawer__bg" data-fbag-close></div><aside class="f-drawer__panel"><div class="f-drawer__head"><h2>Downloads (<span data-fbag-count>0</span>)</h2><button type="button" data-fbag-close style="background:none;border:none;font-size:20px;cursor:pointer;">✕</button></div><div class="f-prog"><div id="FProgTxt">Bundle any <strong>2+ digital products</strong> for <strong>25% OFF</strong></div><div class="f-prog-bar"><span class="f-prog-fill" id="FProgFill" style="width:0%;"></span></div></div><div class="f-drawer__body"><div id="FBagItems" style="display:flex;flex-direction:column;gap:10px;"></div></div><div class="f-drawer__foot"><div style="display:flex;justify-content:space-between;"><span>Total</span><strong id="FBagSub">$0.00</strong></div><button type="button" class="f-btn f-btn--pri f-btn--full">Instant Checkout →</button></div></aside></div>
+
+  <script src="folio-assets/folio.js"></script>
+  <script>
+    (function () {
+      const p = new URLSearchParams(location.search);
+      const id = window.FOLIO_PRODUCTS[p.get('item')] ? p.get('item') : 'handbook';
+      const item = window.FOLIO_PRODUCTS[id];
+      let lic = 'personal';
+      const fmt = (c) => '$' + (c / 100).toFixed(2);
+      document.getElementById('FPdpImg').src = item.img;
+      document.getElementById('FPdpFmt').textContent = item.fmt + ' · ' + item.size;
+      document.getElementById('FPdpTitle').textContent = item.title;
+      document.getElementById('FPdpDesc').textContent = item.desc;
+      document.getElementById('FPdpP1').textContent = fmt(item.price);
+      document.getElementById('FPdpP2').textContent = fmt(item.comm);
+      const sync = () => {
+        const pr = lic === 'commercial' ? item.comm : item.price;
+        document.getElementById('FPdpAddBtn').textContent = `Add Instant Download — ${fmt(pr)}`;
+      };
+      document.querySelectorAll('[data-fpdp-lic]').forEach((b) => b.addEventListener('click', () => {
+        lic = b.dataset.fpdpLic;
+        document.querySelectorAll('[data-fpdp-lic]').forEach((x) => x.classList.toggle('is-active', x === b));
+        sync();
+      }));
+      document.getElementById('FPdpAddBtn').addEventListener('click', () => {
+        const pr = lic === 'commercial' ? item.comm : item.price;
+        window.FOLIO_ADD({
+          title: item.title,
+          variant: `${lic === 'commercial' ? 'Commercial Studio' : 'Personal'} License · ${item.fmt}`,
+          price: pr,
+          img: item.img
+        });
+      });
+      sync();
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ORÉA — Fine Jewelry &amp; Custom Engraving Shopify 2.0 Theme</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="sellable-theme-orea/assets/orea-theme.css">
+</head>
+<body>
+  <!-- ROTATING ANNOUNCEMENT BAR -->
+  <div class="o-announce">
+    <button type="button" class="o-announce__btn" data-oann-prev aria-label="Previous announcement">‹</button>
+    <span id="OAnnText">COMPLIMENTARY VELVET GIFT BOX ON EVERY ORDER · FREE INSURED SHIPPING OVER $150</span>
+    <button type="button" class="o-announce__btn" data-oann-next aria-label="Next announcement">›</button>
+  </div>
+
+  <!-- HEADER -->
+  <header class="o-header">
+    <div class="o-wrap o-header__inner">
+      <div style="display:flex;align-items:center;gap:14px;">
+        <button type="button" class="o-icon-btn o-mob-toggle" data-omob-open aria-label="Open menu">☰</button>
+        <nav class="o-nav" aria-label="Primary navigation">
+          <a href="orea-shop.html">Shop All</a>
+          <a href="#engraving">Engraving</a>
+          <a href="#stack-builder">Build a Stack</a>
+          <a href="orea-links.html">Bio Links</a>
+        </nav>
+      </div>
+      <a href="orea.html" class="o-logo">ORÉA</a>
+      <div class="o-header__right">
+        <button type="button" class="o-icon-btn" data-owish-open aria-label="Saved pieces">
+          <span>♡</span><span class="o-lbl-hide">Saved</span><span class="o-badge-dot" data-owish-count>1</span>
+        </button>
+        <button type="button" class="o-icon-btn" data-obag-open aria-label="Open jewelry bag">
+          <span class="o-lbl-hide">Bag</span><span class="o-badge-dot" data-obag-count>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE NAV -->
+  <div class="o-mobnav" id="OMobNav" aria-hidden="true">
+    <div class="o-mobnav__bg" data-omob-close></div>
+    <aside class="o-mobnav__panel" role="dialog" aria-modal="true" aria-label="Navigation">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span class="o-logo" style="font-size:24px;">ORÉA</span>
+        <button type="button" data-omob-close style="background:none;border:none;font-size:20px;cursor:pointer;">✕</button>
+      </div>
+      <nav class="o-mobnav__links">
+        <a href="orea-shop.html" data-omob-close>Shop Collection</a>
+        <a href="#engraving" data-omob-close>Engraving Studio</a>
+        <a href="#stack-builder" data-omob-close>3-Piece Stack</a>
+        <a href="orea-product.html?item=medallion" data-omob-close>Solaire Medallion</a>
+        <a href="orea-links.html" data-omob-close>Bio Links Page</a>
+      </nav>
+      <button type="button" class="o-btn o-btn--out o-btn--full" style="margin-top:auto;" data-osize-open data-omob-close>Ring &amp; Chain Size Guide</button>
+    </aside>
+  </div>
+
+  <main>
+    <!-- EDITORIAL SPLIT HERO (CLEAN SEPARATED MOBILE STACK) -->
+    <section class="o-hero">
+      <div class="o-hero__grid">
+        <div class="o-hero__media">
+          <img src="orea-demo-images/hero.jpg" alt="Woman wearing layered 18k gold herringbone and brushed medallion necklaces in warm sunlight">
+        </div>
+        <div class="o-hero__body">
+          <span class="o-hero__kicker">MAISON ORÉA · 18K GOLD VERMEIL</span>
+          <h1 class="o-hero__title">Heirloom gold,<br>engraved <em>for you.</em></h1>
+          <p class="o-hero__sub">Waterproof, recycled 2.5-micron 18k gold vermeil cast in small batches—with complimentary in-studio medallion engraving and velvet gift presentation.</p>
+          <div class="o-hero__acts">
+            <a href="#bestsellers" class="o-btn o-btn--pri">Shop Collection</a>
+            <a href="#engraving" class="o-btn o-btn--out">Engrave a Piece</a>
+          </div>
+          <div class="o-hero__meta">
+            <span><strong>2.5μm</strong> 18k Gold Vermeil</span>
+            <span><strong>Free</strong> Studio Engraving</span>
+            <span><strong>2-Year</strong> Tarnish Warranty</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GOLD SILK MARQUEE RIBBON -->
+    <div class="o-ribbon" aria-hidden="true">
+      <div class="o-ribbon__track">
+        <span>2.5-MICRON 18K GOLD VERMEIL</span><span>·</span><span><em>Complimentary Studio Engraving</em></span><span>·</span><span>RECYCLED 925 STERLING CORE</span><span>·</span><span><em>Waterproof &amp; Hypoallergenic</em></span><span>·</span><span>2-YEAR TARNISH WARRANTY</span><span>·</span>
+        <span>2.5-MICRON 18K GOLD VERMEIL</span><span>·</span><span><em>Complimentary Studio Engraving</em></span><span>·</span><span>RECYCLED 925 STERLING CORE</span><span>·</span><span><em>Waterproof &amp; Hypoallergenic</em></span><span>·</span><span>2-YEAR TARNISH WARRANTY</span><span>·</span>
+      </div>
+    </div>
+
+    <!-- SHOP BY CATEGORY -->
+    <section class="o-sec">
+      <div class="o-wrap">
+        <div class="o-sec-head" data-osilk>
+          <div>
+            <h2 class="o-sec-title">Curated by <em>silhouette</em></h2>
+            <p class="o-sec-sub">Everyday fine jewelry designed to layer effortlessly from morning linen to evening silk.</p>
+          </div>
+          <a href="orea-shop.html" class="o-link-under">View Full Archive →</a>
+        </div>
+        <div class="o-cats">
+          <a href="orea-product.html?item=medallion" class="o-cat" data-osilk style="--d:0ms;">
+            <img src="orea-demo-images/pendant.jpg" alt="18k Gold Medallion Necklaces">
+            <span class="o-cat__cap"><span>Necklaces</span><span>→</span></span>
+          </a>
+          <a href="orea-product.html?item=rings" class="o-cat" data-osilk style="--d:90ms;">
+            <img src="orea-demo-images/ring-stack.jpg" alt="Sculpted Gold Stacking Rings">
+            <span class="o-cat__cap"><span>Stacking Rings</span><span>→</span></span>
+          </a>
+          <a href="orea-product.html?item=hoops" class="o-cat" data-osilk style="--d:180ms;">
+            <img src="orea-demo-images/hoops.jpg" alt="Sculptural Gold Hoop Earrings">
+            <span class="o-cat__cap"><span>Earrings</span><span>→</span></span>
+          </a>
+          <a href="orea-product.html?item=cuff" class="o-cat" data-osilk style="--d:270ms;">
+            <img src="orea-demo-images/bracelet.jpg" alt="Minimalist Gold Cuff Bracelets">
+            <span class="o-cat__cap"><span>Bracelets</span><span>→</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BESTSELLERS WITH LIVE METAL FINISH SWATCHES -->
+    <section id="bestsellers" class="o-sec o-sec--tint">
+      <div class="o-wrap">
+        <div class="o-sec-head">
+          <div>
+            <h2 class="o-sec-title">Signature Pieces</h2>
+            <p class="o-sec-sub">Tap any metal swatch to preview 18k Gold Vermeil, Sterling Silver, or 14k Rose Gold live.</p>
+          </div>
+          <button type="button" class="o-btn o-btn--out" data-osize-open>Ring &amp; Chain Size Guide</button>
+        </div>
+
+        <div class="o-grid-4">
+          <article class="o-card" data-ocard="medallion" data-osilk style="--d:0ms;">
+            <div class="o-card__media">
+              <a href="orea-product.html?item=medallion"><img src="orea-demo-images/pendant.jpg" alt="Solaire Engraved Medallion"></a>
+              <span class="o-card__tag">Engravable</span>
+              <button type="button" class="o-wish-btn" data-owish-toggle="medallion" aria-label="Save Solaire Medallion">♡</button>
+            </div>
+            <div class="o-card__body">
+              <div class="o-card__top">
+                <a href="orea-product.html?item=medallion" class="o-card__title">Solaire Medallion</a>
+                <span class="o-card__price" data-oprice>$128.00</span>
+              </div>
+              <div class="o-swatches">
+                <button type="button" class="o-sw o-sw--gold is-active" data-ometal="gold" aria-label="18k Gold"></button>
+                <button type="button" class="o-sw o-sw--silver" data-ometal="silver" aria-label="Sterling Silver"></button>
+                <button type="button" class="o-sw o-sw--rose" data-ometal="rose" aria-label="14k Rose Gold"></button>
+                <span class="o-sw-lbl" data-ometal-lbl>18k Gold Vermeil</span>
+              </div>
+              <button type="button" class="o-card__add" data-ocard-add>Add to Bag</button>
+            </div>
+          </article>
+
+          <article class="o-card" data-ocard="rings" data-osilk style="--d:80ms;">
+            <div class="o-card__media">
+              <a href="orea-product.html?item=rings"><img src="orea-demo-images/ring-stack.jpg" alt="Sculpted Dome Ring Trio"></a>
+              <span class="o-card__tag">Bestseller</span>
+              <button type="button" class="o-wish-btn" data-owish-toggle="rings" aria-label="Save Sculpted Dome Ring Trio">♡</button>
+            </div>
+            <div class="o-card__body">
+              <div class="o-card__top">
+                <a href="orea-product.html?item=rings" class="o-card__title">Sculpted Ring Trio</a>
+                <span class="o-card__price" data-oprice>$112.00</span>
+              </div>
+              <div class="o-swatches">
+                <button type="button" class="o-sw o-sw--gold is-active" data-ometal="gold" aria-label="18k Gold"></button>
+                <button type="button" class="o-sw o-sw--silver" data-ometal="silver" aria-label="Sterling Silver"></button>
+                <button type="button" class="o-sw o-sw--rose" data-ometal="rose" aria-label="14k Rose Gold"></button>
+                <span class="o-sw-lbl" data-ometal-lbl>18k Gold Vermeil</span>
+              </div>
+              <button type="button" class="o-card__add" data-ocard-add>Add to Bag</button>
+            </div>
+          </article>
+
+          <article class="o-card" data-ocard="hoops" data-osilk style="--d:160ms;">
+            <div class="o-card__media">
+              <a href="orea-product.html?item=hoops"><img src="orea-demo-images/hoops.jpg" alt="Louvre Sculptural Hoops"></a>
+              <span class="o-card__tag">Featherlight</span>
+              <button type="button" class="o-wish-btn" data-owish-toggle="hoops" aria-label="Save Louvre Hoops">♡</button>
+            </div>
+            <div class="o-card__body">
+              <div class="o-card__top">
+                <a href="orea-product.html?item=hoops" class="o-card__title">Louvre Hoops</a>
+                <span class="o-card__price" data-oprice>$88.00</span>
+              </div>
+              <div class="o-swatches">
+                <button type="button" class="o-sw o-sw--gold is-active" data-ometal="gold" aria-label="18k Gold"></button>
+                <button type="button" class="o-sw o-sw--silver" data-ometal="silver" aria-label="Sterling Silver"></button>
+                <button type="button" class="o-sw o-sw--rose" data-ometal="rose" aria-label="14k Rose Gold"></button>
+                <span class="o-sw-lbl" data-ometal-lbl>18k Gold Vermeil</span>
+              </div>
+              <button type="button" class="o-card__add" data-ocard-add>Add to Bag</button>
+            </div>
+          </article>
+
+          <article class="o-card" data-ocard="cuff" data-osilk style="--d:240ms;">
+            <div class="o-card__media">
+              <a href="orea-product.html?item=cuff"><img src="orea-demo-images/bracelet.jpg" alt="Travertine Minimal Cuff"></a>
+              <span class="o-card__tag">Waterproof</span>
+              <button type="button" class="o-wish-btn" data-owish-toggle="cuff" aria-label="Save Travertine Cuff">♡</button>
+            </div>
+            <div class="o-card__body">
+              <div class="o-card__top">
+                <a href="orea-product.html?item=cuff" class="o-card__title">Travertine Cuff</a>
+                <span class="o-card__price" data-oprice>$96.00</span>
+              </div>
+              <div class="o-swatches">
+                <button type="button" class="o-sw o-sw--gold is-active" data-ometal="gold" aria-label="18k Gold"></button>
+                <button type="button" class="o-sw o-sw--silver" data-ometal="silver" aria-label="Sterling Silver"></button>
+                <button type="button" class="o-sw o-sw--rose" data-ometal="rose" aria-label="14k Rose Gold"></button>
+                <span class="o-sw-lbl" data-ometal-lbl>18k Gold Vermeil</span>
+              </div>
+              <button type="button" class="o-card__add" data-ocard-add>Add to Bag</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SIGNATURE LIVE ENGRAVING STUDIO -->
+    <section id="engraving" class="o-sec">
+      <div class="o-wrap">
+        <div class="o-engrave" data-osilk>
+          <div class="o-engrave__stage">
+            <div class="o-chain" aria-hidden="true"></div>
+            <div class="o-medallion" id="OEngMedallion">
+              <span class="o-medallion__text" id="OEngPreview">C · M</span>
+              <span class="o-medallion__sub">18K VERMEIL · PARIS</span>
+            </div>
+          </div>
+          <div class="o-engrave__ctrl">
+            <div>
+              <h2 class="o-sec-title">Live Engraving <em>Studio</em></h2>
+              <p class="o-sec-sub">Personalize the Solaire Medallion with initials, a meaningful date, or a monogram—laser-etched free of charge before dispatch.</p>
+            </div>
+            <div>
+              <label class="o-field-lbl" for="OEngInput">1. Your Engraving (Up to 12 Characters)</label>
+              <input type="text" id="OEngInput" class="o-input" maxlength="12" value="C · M" placeholder="e.g. A · L or 06.14">
+            </div>
+            <div>
+              <span class="o-field-lbl">2. Engraving Typography</span>
+              <div class="o-pill-row">
+                <button type="button" class="o-choice is-active" data-eng-font="script">Italic Script</button>
+                <button type="button" class="o-choice" data-eng-font="roman">Roman Serif</button>
+                <button type="button" class="o-choice" data-eng-font="sans">Modern Sans</button>
+              </div>
+            </div>
+            <div>
+              <span class="o-field-lbl">3. Precious Metal</span>
+              <div class="o-pill-row">
+                <button type="button" class="o-choice is-active" data-eng-metal="gold">18k Gold Vermeil</button>
+                <button type="button" class="o-choice" data-eng-metal="silver">Sterling Silver (-$12)</button>
+                <button type="button" class="o-choice" data-eng-metal="rose">14k Rose Gold (+$8)</button>
+              </div>
+            </div>
+            <button type="button" class="o-btn o-btn--pri o-btn--full" id="OEngAddBtn">Add Engraved Medallion — $128.00</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BUILD YOUR 3-PIECE STACK BUNDLE -->
+    <section id="stack-builder" class="o-sec o-sec--tint">
+      <div class="o-wrap">
+        <div class="o-sec-head">
+          <div>
+            <h2 class="o-sec-title">Build Your <em>3-Piece Stack</em></h2>
+            <p class="o-sec-sub">Curate any three ORÉA essentials and unlock 20% off plus complimentary velvet travel presentation.</p>
+          </div>
+        </div>
+
+        <div class="o-stack-bar">
+          <div class="o-stack-slots" id="OStackSlots"></div>
+          <button type="button" class="o-btn o-btn--pri" id="OStackAddBtn" disabled>Pick 3 More to Unlock 20% Off</button>
+        </div>
+
+        <div class="o-grid-4">
+          <div class="o-card">
+            <div class="o-card__media" style="aspect-ratio:1;"><img src="orea-demo-images/pendant.jpg" alt="Solaire Medallion"></div>
+            <div class="o-card__body">
+              <div class="o-card__top"><span class="o-card__title">Solaire Medallion</span><span class="o-card__price">$128</span></div>
+              <button type="button" class="o-card__add" data-ostack-pick="medallion">+ Add to Stack</button>
+            </div>
+          </div>
+          <div class="o-card">
+            <div class="o-card__media" style="aspect-ratio:1;"><img src="orea-demo-images/ring-stack.jpg" alt="Sculpted Ring Trio"></div>
+            <div class="o-card__body">
+              <div class="o-card__top"><span class="o-card__title">Sculpted Ring Trio</span><span class="o-card__price">$112</span></div>
+              <button type="button" class="o-card__add" data-ostack-pick="rings">+ Add to Stack</button>
+            </div>
+          </div>
+          <div class="o-card">
+            <div class="o-card__media" style="aspect-ratio:1;"><img src="orea-demo-images/hoops.jpg" alt="Louvre Hoops"></div>
+            <div class="o-card__body">
+              <div class="o-card__top"><span class="o-card__title">Louvre Hoops</span><span class="o-card__price">$88</span></div>
+              <button type="button" class="o-card__add" data-ostack-pick="hoops">+ Add to Stack</button>
+            </div>
+          </div>
+          <div class="o-card">
+            <div class="o-card__media" style="aspect-ratio:1;"><img src="orea-demo-images/bracelet.jpg" alt="Travertine Cuff"></div>
+            <div class="o-card__body">
+              <div class="o-card__top"><span class="o-card__title">Travertine Cuff</span><span class="o-card__price">$96</span></div>
+              <button type="button" class="o-card__add" data-ostack-pick="cuff">+ Add to Stack</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="o-sec">
+      <div class="o-wrap">
+        <div class="o-sec-head">
+          <h2 class="o-sec-title">Worn &amp; <em>kept forever</em></h2>
+          <span style="font-size:13px;color:var(--o-muted);">4.95 ★ Average across 2,840+ Verified Buyers</span>
+        </div>
+        <div class="o-reviews">
+          <article class="o-rev" data-osilk style="--d:0ms;">
+            <div class="o-rev__stars">★★★★★</div>
+            <p class="o-rev__q">“The live engraving preview matched my medallion down to the millimeter. I haven't taken it off in six months—zero tarnishing.”</p>
+            <div class="o-rev__meta"><strong>Camille R.</strong><span>Solaire Medallion · 18k Gold</span></div>
+          </article>
+          <article class="o-rev">
+            <div class="o-rev__stars">★★★★★</div>
+            <p class="o-rev__q">“Built a 3-piece stack for my sister's wedding gift. The velvet presentation box and handwritten card felt genuinely bespoke.”</p>
+            <div class="o-rev__meta"><strong>Hannah K.</strong><span>3-Piece Stack · Rose Gold</span></div>
+          </article>
+          <article class="o-rev">
+            <div class="o-rev__stars">★★★★★</div>
+            <p class="o-rev__q">“The Louvre Hoops look heavy and sculptural yet feel completely weightless. Instantly elevated my daily uniform.”</p>
+            <div class="o-rev__meta"><strong>Sofia M.</strong><span>Louvre Hoops · 18k Gold</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="o-footer">
+    <div class="o-wrap">
+      <div class="o-footer__grid">
+        <div>
+          <div class="o-logo" style="text-align:left;padding:0;margin-bottom:12px;">ORÉA</div>
+          <p style="font-size:13.5px;opacity:0.74;max-width:34ch;margin:0;">Fine 18k gold vermeil jewelry &amp; bespoke studio engraving. Powered by the ORÉA Shopify OS 2.0 Theme by Polygon Branding.</p>
+        </div>
+        <div>
+          <h4>Maison</h4>
+          <ul>
+            <li><a href="orea-shop.html">Shop All Jewelry</a></li>
+            <li><a href="#engraving">Engraving Studio</a></li>
+            <li><a href="#stack-builder">3-Piece Stack (20% Off)</a></li>
+            <li><a href="orea-links.html">Instagram Bio Links</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Client Care</h4>
+          <ul>
+            <li><a href="#" data-osize-open>Ring &amp; Chain Size Guide</a></li>
+            <li><a href="orea-product.html?item=medallion">2-Year Tarnish Warranty</a></li>
+            <li><a href="orea-product.html?item=rings">Insured Express Shipping</a></li>
+            <li><a href="orea-shop.html">Care &amp; Polishing</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Private Archive</h4>
+          <p style="font-size:13px;opacity:0.74;margin:0 0 12px;">Join for early access to limited small-batch castings &amp; complimentary engraving.</p>
+          <form onsubmit="event.preventDefault(); this.querySelector('button').textContent='Joined ✓';" style="display:flex;gap:8px;">
+            <input type="email" placeholder="Your email" required style="flex:1;min-height:42px;padding:0 14px;border-radius:999px;border:1px solid rgba(250,246,240,0.28);background:rgba(255,255,255,0.06);color:#fff;">
+            <button type="submit" class="o-btn" style="min-height:42px;padding:0 18px;background:var(--o-accent-soft);color:#1e1611;">Join</button>
+          </form>
+        </div>
+      </div>
+      <div class="o-footer__bot">
+        <span>© 2026 ORÉA MAISON · Shopify OS 2.0 Theme by Polygon Branding</span>
+        <span>Zero Paid Apps Required · 14 Page Templates Included</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SLIDE-OUT VELVET JEWELRY BAG DRAWER -->
+  <div class="o-drawer" id="OBagDrawer" aria-hidden="true">
+    <div class="o-drawer__bg" data-obag-close></div>
+    <aside class="o-drawer__panel" role="dialog" aria-modal="true" aria-label="Jewelry Bag">
+      <div class="o-drawer__head">
+        <h2>Your Bag (<span data-obag-count>0</span>)</h2>
+        <button type="button" data-obag-close style="background:none;border:none;font-size:20px;cursor:pointer;">✕</button>
+      </div>
+      <div class="o-ship">
+        <div id="OShipTxt">Add <strong>$150.00</strong> more for Free Insured Shipping</div>
+        <div class="o-ship-track"><span class="o-ship-fill" id="OShipFill" style="width:0%;"></span></div>
+      </div>
+      <div class="o-drawer__body">
+        <div id="OBagItems" style="display:flex;flex-direction:column;gap:12px;"></div>
+        <div class="o-gift-box">
+          <label><input type="checkbox" checked> Complimentary Velvet Gift Box &amp; Ribbon ($0)</label>
+          <textarea rows="2" placeholder="Optional handwritten gift card message..."></textarea>
+        </div>
+        <div>
+          <span class="o-field-lbl" style="margin-bottom:8px;">Complete Your Care Ritual</span>
+          <div class="o-upsell">
+            <img src="orea-demo-images/hoops.jpg" alt="Velvet Polishing Cloth">
+            <div><strong style="display:block;">Gold Polishing Cloth</strong><span style="color:var(--o-muted);">$14.00</span></div>
+            <button type="button" data-oupsell="Microfiber Gold Polishing Cloth" data-oprice="1400" data-oimg="orea-demo-images/hoops.jpg">+ Add</button>
+          </div>
+        </div>
+      </div>
+      <div class="o-drawer__foot">
+        <div style="display:flex;justify-content:space-between;font-size:15px;"><span>Subtotal</span><strong id="OBagSub">$0.00</strong></div>
+        <button type="button" class="o-btn o-btn--pri o-btn--full" onclick="alert('Opens native Shopify Checkout with gift note attached!')">Proceed to Checkout →</button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- SAVED WISHLIST DRAWER -->
+  <div class="o-drawer" id="OWishDrawer" aria-hidden="true">
+    <div class="o-drawer__bg" data-owish-close></div>
+    <aside class="o-drawer__panel" role="dialog" aria-modal="true" aria-label="Saved Pieces">
+      <div class="o-drawer__head">
+        <h2>Jewelry Box (<span data-owish-count>1</span>)</h2>
+        <button type="button" data-owish-close style="background:none;border:none;font-size:20px;cursor:pointer;">✕</button>
+      </div>
+      <div class="o-drawer__body" id="OWishItems"></div>
+    </aside>
+  </div>
+
+  <!-- RING & CHAIN SIZE GUIDE MODAL -->
+  <div class="o-modal" id="OSizeModal" aria-hidden="true">
+    <div class="o-modal__bg" data-osize-close></div>
+    <div class="o-modal__card" role="dialog" aria-modal="true" aria-label="Ring and Chain Size Guide">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+        <h2 style="font-family:var(--o-font-display);font-size:30px;margin:0;">Ring &amp; Chain Size Guide</h2>
+        <button type="button" data-osize-close style="background:none;border:none;font-size:20px;cursor:pointer;">✕</button>
+      </div>
+      <p style="font-size:13.5px;color:var(--o-muted);margin:0 0 16px;">Every ORÉA chain includes a 2" hidden extender for effortless layering across necklines.</p>
+      <table class="o-table">
+        <thead><tr><th>US Ring Size</th><th>Inside Diameter</th><th>Circumference</th><th>Necklace Fit</th></tr></thead>
+        <tbody>
+          <tr><td>Size 5</td><td>15.7 mm</td><td>49.3 mm</td><td>16" — Collar Choker</td></tr>
+          <tr><td>Size 6 (Most Popular)</td><td>16.5 mm</td><td>51.9 mm</td><td>18" — Classic Medallion</td></tr>
+          <tr><td>Size 7</td><td>17.3 mm</td><td>54.4 mm</td><td>20" — Mid Layer</td></tr>
+          <tr><td>Size 8</td><td>18.1 mm</td><td>57.0 mm</td><td>22" — Long Pendant</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- LIVE THEME CUSTOMIZER STUDIO -->
+  <button type="button" class="o-studio-btn" id="OStudioBtn">✦ Theme Studio</button>
+  <div class="o-studio-panel" id="OStudioPanel">
+    <strong style="font-size:12px;letter-spacing:0.14em;text-transform:uppercase;">1-Click Luxury Palettes</strong>
+    <div class="o-pal-grid">
+      <button type="button" class="o-pal-btn is-active" data-opal="alabaster"><span class="o-pal-dot" style="background:#faf6f0;"></span>Alabaster</button>
+      <button type="button" class="o-pal-btn" data-opal="noir"><span class="o-pal-dot" style="background:#12100e;"></span>Velvet Noir</button>
+      <button type="button" class="o-pal-btn" data-opal="rose"><span class="o-pal-dot" style="background:#f5e7e3;"></span>Rose Silk</button>
+      <button type="button" class="o-pal-btn" data-opal="olive"><span class="o-pal-dot" style="background:#e8e8dc;"></span>Olive Stone</button>
+    </div>
+    <div>
+      <span class="o-field-lbl" style="margin-bottom:6px;">Upload Brand Font (.woff2 / .ttf)</span>
+      <input type="file" id="OFontUpload" accept=".woff2,.ttf,.otf" style="font-size:11.5px;width:100%;">
+    </div>
+  </div>
+
+  <script src="orea-assets/orea.js"></script>
+</body>
+</html>
