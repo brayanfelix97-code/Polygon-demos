@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CORE — Luxury Monochrome Pilates Studio &amp; Activewear Shopify 2.0 Theme</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,700;0,6..96,900;1,6..96,700;1,6..96,900&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="core-assets/core.css">
+</head>
+<body>
+  <!-- FLOATING MORPHING HEADER -->
+  <nav class="c-nav" id="CoreNav">
+    <div class="c-nav__inner">
+      <a href="core.html" class="c-logo">CORE</a>
+      <div class="c-nav__right">
+        <div class="c-nav__links">
+          <a href="#philosophy">Philosophy</a>
+          <a href="#boutique">Boutique</a>
+          <a href="#sessions">Sessions</a>
+          <a href="#memberships">Memberships</a>
+          <a href="core-links.html">Bio Links</a>
+        </div>
+        <div class="c-nav__acts">
+          <a href="#memberships" class="c-nav__btn">Join Now</a>
+          <button type="button" class="c-nav__bag" data-cbag-open aria-label="Open Studio Bag">
+            <span>Bag</span><strong data-cbag-count>0</strong>
+          </button>
+          <button type="button" class="c-mob-btn" data-cmob-open aria-label="Open menu">☰</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU DRAWER -->
+  <div class="c-drawer c-drawer--left" id="CMobDrawer" aria-hidden="true">
+    <div class="c-drawer__bg" data-cmob-close></div>
+    <aside class="c-drawer__panel" role="dialog" aria-modal="true" aria-label="Menu">
+      <div class="c-drawer__head">
+        <span class="c-logo" style="font-size:24px;">CORE</span>
+        <button type="button" data-cmob-close style="background:none;border:none;font-size:20px;cursor:pointer;">✕</button>
+      </div>
+      <div class="c-drawer__body" style="gap:18px;font-family:var(--c-font-display);font-size:28px;font-weight:700;">
+        <a href="#philosophy" data-cmob-close>Philosophy</a>
+        <a href="core-shop.html" data-cmob-close>Studio Boutique</a>
+        <a href="#sessions" data-cmob-close>Curated Sessions</a>
+        <a href="#memberships" data-cmob-close>Memberships</a>
+        <a href="core-links.html" data-cmob-close>Bio Links Hub</a>
+        <a href="#contact" data-cmob-close>Concierge</a>
+      </div>
+    </aside>
+  </div>
+
+  <main>
+    <!-- 100VH CINEMATIC MONOCHROME HERO (CLEAN STACKED PHOTO ON MOBILE) -->
+    <section class="c-hero">
+      <div class="c-hero__media">
+        <img src="core-demo-images/c9-unsplash-yoga.jpg" alt="Sculptural monochrome Pilates silhouette in extended lunge stretch">
+      </div>
+      <div class="c-hero__content">
+        <h1 class="c-hero__title c-reveal">Define Your Strength</h1>
+        <p class="c-hero__sub c-reveal">A modern sanctuary for mindful movement. Reformer Pilates sessions, studio memberships, and architectural activewear crafted for clarity and precision.</p>
+        <div class="c-hero__acts c-reveal">
+          <a href="#boutique" class="c-btn c-btn--white">Shop Boutique</a>
+          <a href="#sessions" class="c-btn c-btn--out-white">View Sessions</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDITORIAL PHILOSOPHY SPLIT (1:1 SQUARE STUDIO IMAGE) -->
+    <section class="c-sec c-grid-2" id="philosophy">
+      <div class="c-about c-reveal">
+        <h2>The Science of Movement</h2>
+        <p>At CORE, Pilates is more than exercise—it is an architectural dialogue between breath, alignment, and controlled power. Our flagship sanctuary pairs classical reformer precision with modern anatomical science.</p>
+        <p>Every session is intentional. Every garment and studio object we design is built with editorial restraint to eliminate distraction and return attention to form.</p>
+        <a href="core-shop.html" class="c-btn c-btn--black" style="margin-top:12px;">Explore Studio Objects</a>
+      </div>
+      <img src="core-demo-images/c10-modern-studio.jpg" class="c-about__img c-mono c-reveal" alt="Minimalist luxury Pilates studio lined with birch reformers and arched mirrors">
+    </section>
+
+    <!-- CURATED STUDIO BOUTIQUE (SHOPIFY ACTIVEWEAR & GEAR · 0PX SHARP CARDS) -->
+    <section class="c-sec c-sec--mist" id="boutique">
+      <div class="c-inner">
+        <div class="c-sec-head c-reveal">
+          <h2>Studio <em>Boutique</em></h2>
+          <p>Sculpted activewear, grip socks, and architectural reformer essentials designed in-house for daily practice.</p>
+        </div>
+
+        <div class="c-shop-grid">
+          <article class="c-prod c-reveal" data-cprod="bodysuit">
+            <div class="c-prod__media">
+              <a href="core-product.html?item=bodysuit"><img src="core-demo-images/c6-calm-studio.jpg" class="c-mono" alt="Sculpt Studio Unitard"></a>
+            </div>
+            <div class="c-prod__body">
+              <div class="c-prod__top">
+                <a href="core-product.html?item=bodysuit" class="c-prod__title">Sculpt Studio Unitard</a>
+                <span class="c-prod__price">$98</span>
+              </div>
+              <span class="c-prod__meta">Matte 4-Way Interlock · Jet Black</span>
+              <div class="c-sizes">
+                <button type="button" class="c-sz" data-csz="XS">XS</button>
+                <button type="button" class="c-sz is-active" data-csz="S">S</button>
+                <button type="button" class="c-sz" data-csz="M">M</button>
+                <button type="button" class="c-sz" data-csz="L">L</button>
+              </div>
+              <button type="button" class="c-prod__add" data-cprod-add>Add to Bag</button>
+            </div>
+          </article>
+
+          <article class="c-prod c-reveal" data-cprod="joggers">
+            <div class="c-prod__media">
+              <a href="core-product.html?item=joggers"><img src="core-demo-images/c1-black-mat.jpg" class="c-mono" alt="Atelier Studio Jogger"></a>
+            </div>
+            <div class="c-prod__body">
+              <div class="c-prod__top">
+                <a href="core-product.html?item=joggers" class="c-prod__title">Atelier Studio Jogger</a>
+                <span class="c-prod__price">$112</span>
+              </div>
+              <span class="c-prod__meta">Organic Cotton-Modal · Tapered Fit</span>
+              <div class="c-sizes">
+                <button type="button" class="c-sz" data-csz="XS">XS</button>
+                <button type="button" class="c-sz is-active" data-csz="S">S</button>
+                <button type="button" class="c-sz" data-csz="M">M</button>
+                <button type="button" class="c-sz" data-csz="L">L</button>
+              </div>
+              <button type="button" class="c-prod__add" data-cprod-add>Add to Bag</button>
+            </div>
+          </article>
+
+          <article class="c-prod c-reveal" data-cprod="mat">
+            <div class="c-prod__media">
+              <a href="core-product.html?item=mat"><img src="core-demo-images/c10-modern-studio.jpg" class="c-mono" alt="Architectural 5mm Studio Mat"></a>
+            </div>
+            <div class="c-prod__body">
+              <div class="c-prod__top">
+                <a href="core-product.html?item=mat" class="c-prod__title">Architectural 5mm Mat</a>
+                <span class="c-prod__price">$118</span>
+              </div>
+              <span class="c-prod__meta">Natural Rubber · Zero-Curl Edge</span>
+              <div class="c-sizes">
+                <button type="button" class="c-sz is-active" data-csz="Obsidian">Obsidian</button>
+                <button type="button" class="c-sz" data-csz="Stone">Stone</button>
+              </div>
+              <button type="button" class="c-prod__add" data-cprod-add>Add to Bag</button>
+            </div>
+          </article>
+
+          <article class="c-prod c-reveal" data-cprod="socks">
+            <div class="c-prod__media">
+              <a href="core-product.html?item=socks"><img src="core-demo-images/c2-studio-pose.jpg" class="c-mono" alt="Monochrome Grip Sock Trio"></a>
+            </div>
+            <div class="c-prod__body">
+              <div class="c-prod__top">
+                <a href="core-product.html?item=socks" class="c-prod__title">Grip Sock Trio</a>
+                <span class="c-prod__price">$42</span>
+              </div>
+              <span class="c-prod__meta">3 Pairs · Black, Chalk &amp; Slate</span>
+              <div class="c-sizes">
+                <button type="button" class="c-sz is-active" data-csz="S/M">S/M</button>
+                <button type="button" class="c-sz" data-csz="M/L">M/L</button>
+              </div>
+              <button type="button" class="c-prod__add" data-cprod-add>Add to Bag</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CURATED SESSIONS (3-COL SHARP 4:5 CORE CARDS) -->
+    <section class="c-sec" id="sessions">
+      <div class="c-sec-head c-reveal">
+        <h2>Curated Sessions</h2>
+        <p>Intimate small-group reformer classes and private anatomical mastery inside our sunlit sanctuary.</p>
+      </div>
+      <div class="c-class-grid">
+        <article class="c-class-card c-reveal">
+          <img src="core-demo-images/c6-calm-studio.jpg" class="c-mono" alt="Reformer Classic Pilates Session">
+          <div class="c-class-card__body">
+            <h3>Reformer Classic</h3>
+            <p>The architectural foundation of strength. Focused on spinal alignment, controlled breathing, and deep core stability on custom reformers.</p>
+            <button type="button" class="c-class-link" data-cpass="Reformer Classic — Single Drop-In" data-cmeta="50 Min Studio Session" data-cprice="3800">Reserve Drop-In ($38) →</button>
+          </div>
+        </article>
+        <article class="c-class-card c-reveal">
+          <img src="core-demo-images/c5-sunlit.jpg" class="c-mono" alt="Athletic Flow Pilates Session">
+          <div class="c-class-card__body">
+            <h3>Athletic Flow</h3>
+            <p>Dynamic tempo sequences engineered to elevate heart rate and muscular endurance while preserving classical Pilates precision.</p>
+            <button type="button" class="c-class-link" data-cpass="Athletic Flow — Single Drop-In" data-cmeta="50 Min Dynamic Sculpt" data-cprice="4000">Reserve Drop-In ($40) →</button>
+          </div>
+        </article>
+        <article class="c-class-card c-reveal">
+          <img src="core-demo-images/c7-stretch-gym.jpg" class="c-mono" alt="Private Mastery 1-on-1 Pilates">
+          <div class="c-class-card__body">
+            <h3>Private Mastery</h3>
+            <p>One-on-one reformer and tower sessions tailored exclusively to your posture, athletic performance, or rehabilitation goals.</p>
+            <button type="button" class="c-class-link" data-cpass="Private Mastery — 1:1 Session" data-cmeta="60 Min Private Instructor" data-cprice="12500">Book Private ($125) →</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ICONIC CORE 2PX HAIRLINE-GRID MEMBERSHIP MATRIX -->
+    <section class="c-sec c-sec--mist" id="memberships">
+      <div class="c-inner">
+        <div class="c-sec-head c-reveal">
+          <h2>Start Your Journey</h2>
+          <p>Select an intro pack or monthly studio membership—instant checkout via Shopify with studio boutique privileges.</p>
+        </div>
+
+        <div class="c-matrix c-reveal">
+          <div class="c-tier">
+            <h4>Discovery</h4>
+            <div class="c-tier__val">$45</div>
+            <ul>
+              <li>3 Introduction Classes</li>
+              <li>Private Studio Orientation</li>
+              <li>Monochrome Grip Socks Included</li>
+            </ul>
+            <button type="button" class="c-btn c-btn--out c-btn--full" data-cpass="Discovery 3-Class Pack" data-cmeta="Includes Grip Socks + Orientation" data-cprice="4500">Add Pass to Bag</button>
+          </div>
+
+          <div class="c-tier">
+            <h4>Essential</h4>
+            <div class="c-tier__val">$180</div>
+            <ul>
+              <li>8 Reformer Classes / Month</li>
+              <li>14-Day Priority Booking</li>
+              <li>10% Off CORE Studio Boutique</li>
+            </ul>
+            <button type="button" class="c-btn c-btn--out c-btn--full" data-cpass="Essential Monthly Membership" data-cmeta="8 Classes / Month · 10% Shop Perk" data-cprice="18000">Join Essential</button>
+          </div>
+
+          <div class="c-tier c-tier--inv">
+            <h4>Unlimited</h4>
+            <div class="c-tier__val">$250</div>
+            <ul>
+              <li>Unlimited Studio Classes</li>
+              <li>1 Private Session / Month</li>
+              <li>15% Off Activewear &amp; Workshops</li>
+            </ul>
+            <button type="button" class="c-btn c-btn--white c-btn--full" data-cpass="Unlimited Elite Membership" data-cmeta="Unlimited Classes + 1 Private / Mo" data-cprice="25000">Elite Access</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FULL-BLEED JET BLACK MANIFESTO / TESTIMONIAL BAND -->
+    <section class="c-manifesto">
+      <div class="c-manifesto__in c-reveal">
+        <blockquote>“The most sophisticated studio I have ever practiced in. CORE has completely transformed my understanding of functional strength and quiet luxury.”</blockquote>
+        <div class="c-manifesto__author">— Julianne Hayes, Professional Athlete</div>
+      </div>
+    </section>
+
+    <!-- CONCIERGE & PRIVATE INQUIRY -->
+    <section class="c-sec c-grid-2" id="contact">
+      <div class="c-about c-reveal">
+        <h2>Let's Begin</h2>
+        <p>Questions about private reformer bookings, wholesale grip-sock orders, or choosing your membership tier? Message our studio concierge directly.</p>
+        <div style="display:flex;flex-direction:column;gap:14px;margin-top:30px;font-size:15px;">
+          <div><strong>Studio:</strong> 445 Mindful Way, SoHo, NY</div>
+          <div><strong>Concierge:</strong> +1 (212) 555-CORE</div>
+          <div><strong>Hours:</strong> Mon – Sat, 6am – 9pm</div>
+        </div>
+      </div>
+
+      <form class="c-form c-reveal" id="CoreContactForm">
+        <div class="c-form-row">
+          <div class="c-field">
+            <label for="CFName">First Name</label>
+            <input id="CFName" type="text" placeholder="Sarah" required>
+          </div>
+          <div class="c-field">
+            <label for="CLName">Last Name</label>
+            <input id="CLName" type="text" placeholder="Miller" required>
+          </div>
+        </div>
+        <div class="c-field">
+          <label for="CEmail">Email Address</label>
+          <input id="CEmail" type="email" placeholder="sarah@domain.com" required>
+        </div>
+        <div class="c-field">
+          <label for="CMsg">Inquiry or Private Session Request</label>
+          <textarea id="CMsg" rows="4" placeholder="Tell us your preferred days, level, or boutique sizing question..."></textarea>
+        </div>
+        <button type="submit" class="c-btn c-btn--black c-btn--full">Send Concierge Note</button>
+        <div id="CoreFormStatus" style="display:none;padding:14px 18px;border:1px solid var(--c-ink);font-size:13.5px;font-weight:600;"></div>
+      </form>
+    </section>
+  </main>
+
+  <!-- EXPANSIVE GALLERY FOOTER -->
+  <footer class="c-footer">
+    <div class="c-footer__grid">
+      <div>
+        <div class="c-logo" style="font-size:34px;margin-bottom:18px;">CORE</div>
+        <p style="font-size:14px;color:var(--c-muted);max-width:34ch;margin:0;">Monochrome luxury Pilates sanctuary, class memberships &amp; architectural studio activewear. Shopify OS 2.0 Theme by Polygon Branding.</p>
+      </div>
+      <div>
+        <h5>Boutique</h5>
+        <ul>
+          <li><a href="core-shop.html">Shop All Objects</a></li>
+          <li><a href="core-shop.html?cat=Activewear">Studio Activewear</a></li>
+          <li><a href="core-shop.html?cat=Studio%20Gear">Mats &amp; Grip Socks</a></li>
+          <li><a href="core-product.html?item=bodysuit">Sculpt Unitard</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Studio</h5>
+        <ul>
+          <li><a href="#philosophy">Philosophy</a></li>
+          <li><a href="#sessions">Curated Sessions</a></li>
+          <li><a href="#memberships">Memberships</a></li>
+          <li><a href="core-links.html">Bio Links Hub</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Explore</h5>
+        <ul>
+          <li><a href="#contact">Private Mastery</a></li>
+          <li><a href="index.html">Back to Shoply Hub</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="c-footer__bot">
+      <span>© 2026 CORE Studio · Polygon Branding Shopify OS 2.0 Theme</span>
+      <span>Monochrome Pilates Sanctuary &amp; Boutique</span>
+    </div>
+  </footer>
+
+  <!-- STUDIO BAG DRAWER -->
+  <div class="c-drawer" id="CBagDrawer" aria-hidden="true">
+    <div class="c-drawer__bg" data-cbag-close></div>
+    <aside class="c-drawer__panel" role="dialog" aria-modal="true" aria-label="CORE Studio Bag">
+      <div class="c-drawer__head">
+        <h2>Studio Bag (<span data-cbag-count>0</span>)</h2>
+        <button type="button" data-cbag-close style="background:none;border:none;font-size:20px;cursor:pointer;">✕</button>
+      </div>
+      <div class="c-ship">
+        <div id="CShipTxt">Add <strong>$150.00</strong> for Complimentary Express Shipping</div>
+        <div class="c-ship-track"><span class="c-ship-fill" id="CShipFill"></span></div>
+      </div>
+      <div class="c-drawer__body" id="CBagItems"></div>
+      <div class="c-drawer__foot">
+        <div style="display:flex;justify-content:space-between;font-size:15px;"><span>Subtotal</span><strong id="CBagSub">$0.00</strong></div>
+        <button type="button" class="c-btn c-btn--black c-btn--full" onclick="alert('Demo checkout — connects seamlessly to Shopify Payments, Shop Pay & class bookings!')">Proceed to Checkout →</button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- FLOATING THEME STUDIO -->
+  <button type="button" class="c-studio-btn" id="CStudioBtn">✦ Theme Studio</button>
+  <div class="c-studio-panel" id="CStudioPanel">
+    <strong style="font-size:11px;letter-spacing:0.16em;text-transform:uppercase;">Color Palettes &amp; B&amp;W Mode</strong>
+    <div class="c-pal-grid">
+      <button type="button" class="c-pal-btn is-active" data-cpal="rose"><span class="c-pal-dot" style="background:#9d435a;"></span>Dusty Rose</button>
+      <button type="button" class="c-pal-btn" data-cpal="bw"><span class="c-pal-dot" style="background:linear-gradient(135deg,#0a0a0a 50%,#fff 50%);"></span>Black &amp; White</button>
+      <button type="button" class="c-pal-btn" data-cpal="terracotta"><span class="c-pal-dot" style="background:#a64b37;"></span>Terracotta</button>
+      <button type="button" class="c-pal-btn" data-cpal="sage"><span class="c-pal-dot" style="background:#456649;"></span>Sage Matcha</button>
+    </div>
+    <label style="font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:var(--c-muted);display:flex;flex-direction:column;gap:6px;">
+      Upload Brand Font (.woff2 / .ttf)
+      <input type="file" id="CFontUpload" accept=".woff2,.woff,.ttf,.otf" style="font-size:11px;">
+    </label>
+  </div>
+
+  <script src="core-assets/core.js"></script>
+</body>
+</html>

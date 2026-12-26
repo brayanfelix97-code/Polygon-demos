@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>What's New — FORMÉ Athletics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="forme-assets/forme.css">
+</head>
+<body>
+  <header class="fm-header is-scrolled">
+    <div class="fm-header__in">
+      <a href="forme.html" class="fm-brand"><span class="fm-mark">F</span>FORMÉ</a>
+      <nav class="fm-nav">
+        <a href="forme.html" class="fm-nav__link">Home</a>
+        <a href="forme-shop.html" class="fm-nav__link is-active">What's New</a>
+        <a href="forme.html#fabrics" class="fm-nav__link">Fabrics</a>
+        <a href="forme-links.html" class="fm-nav__link">Bio Links</a>
+      </nav>
+      <div class="fm-header__right">
+        <button type="button" class="fm-icon-act" data-fmbag-open aria-label="Shopping Bag"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="fm-dot-cnt" data-fmbag-count>0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="fm-sec fm-sub-main">
+    <div class="fm-wrap">
+      <div class="fm-sec-head">
+        <div>
+          <h1 class="fm-sec-title">Women's What's New</h1>
+          <p class="fm-sec-sub">Filter high-rise tights, contoured zip jackets, running shorts, and sports bras.</p>
+        </div>
+        <div class="fm-fab-tabs" style="margin:0;">
+          <button type="button" class="fm-fab-tab is-active" data-fmfilter="All">All (8)</button>
+          <button type="button" class="fm-fab-tab" data-fmfilter="Leggings">Leggings</button>
+          <button type="button" class="fm-fab-tab" data-fmfilter="Jackets">Jackets</button>
+          <button type="button" class="fm-fab-tab" data-fmfilter="Bras & Tops">Bras &amp; Tops</button>
+          <button type="button" class="fm-fab-tab" data-fmfilter="Shorts">Shorts</button>
+        </div>
+      </div>
+      <div class="fm-grid-4" id="FmShopGrid"></div>
+    </div>
+  </main>
+
+  <div class="fm-drawer" id="FmBagDrawer" aria-hidden="true">
+    <div class="fm-drawer__bg" data-fmbag-close></div>
+    <aside class="fm-drawer__panel">
+      <div class="fm-drawer__head"><h2>My Bag (<span data-fmbag-count>0</span>)</h2><button type="button" data-fmbag-close style="background:none;border:none;font-size:20px;cursor:pointer;">✕</button></div>
+      <div class="fm-ship"><div id="FmShipTxt"></div><div class="fm-ship-track"><span class="fm-ship-fill" id="FmShipFill"></span></div></div>
+      <div class="fm-drawer__body" id="FmBagItems"></div>
+      <div class="fm-drawer__foot"><div style="display:flex;justify-content:space-between;"><span>Subtotal</span><strong id="FmBagSub">$0.00</strong></div><button type="button" class="fm-btn fm-btn--red fm-btn--full" onclick="alert('Demo checkout')">Checkout</button></div>
+    </aside>
+  </div>
+
+  <script src="forme-assets/forme.js"></script>
+  <script>
+    (function(){
+      const grid = document.getElementById('FmShopGrid');
+      const all = Object.values(window.FORME_PRODUCTS || {});
+      const qs = new URLSearchParams(location.search);
+      const initCat = qs.get('cat') || 'All';
+      const query = (qs.get('q') || '').toLowerCase();
+      function draw(cat) {
+        let list = cat === 'All' ? all : all.filter(p => p.cat === cat);
+        if (query) list = list.filter(p => (p.title + ' ' + p.sub + ' ' + p.cat).toLowerCase().includes(query));
+        grid.innerHTML = list.map(p => `
+          <article class="fm-card">
+            <div class="fm-card__media">
+              <a href="forme-product.html?item=${p.id}">
+                <img src="${p.img}" alt="${p.title}">
+                <img src="${p.altImg}" class="fm-alt" alt="${p.title} alternate">
+              </a>
+              <span class="fm-tag">${p.badge}</span>
+            </div>
+            <div class="fm-card__body">
+              <div class="fm-card__top">
+                <a href="forme-product.html?item=${p.id}" class="fm-card__title">${p.title}</a>
+                <span class="fm-card__price">$${(p.price/100).toFixed(0)}</span>
+              </div>
+              <span class="fm-card__sub">${p.sub}</span>
+              <button type="button" class="fm-btn fm-btn--out" style="min-height:38px;margin-top:8px;font-size:11px;" data-fmadd-id="${p.id}">Quick Add (Size 4)</button>
+            </div>
+          </article>
+        `).join('');
+      }
+      document.querySelectorAll('[data-fmfilter]').forEach(btn => {
+        btn.classList.toggle('is-active', btn.dataset.fmfilter === initCat);
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('[data-fmfilter]').forEach(x => x.classList.toggle('is-active', x === btn));
+          draw(btn.dataset.fmfilter);
+        });
+      });
+      draw(initCat);
+    })();
+  </script>
+</body>
+</html>

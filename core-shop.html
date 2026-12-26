@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Studio Boutique — CORE Pilates</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,700;0,6..96,900;1,6..96,700;1,6..96,900&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="core-assets/core.css">
+</head>
+<body>
+  <nav class="c-nav c-nav--solid">
+    <div class="c-nav__inner">
+      <a href="core.html" class="c-logo">CORE</a>
+      <div class="c-nav__right">
+        <div class="c-nav__links">
+          <a href="core.html">Sanctuary</a>
+          <a href="core-shop.html" class="is-active">Boutique</a>
+          <a href="core.html#memberships">Memberships</a>
+          <a href="core-links.html">Bio Links</a>
+        </div>
+        <button type="button" class="c-nav__bag" data-cbag-open><span>Bag</span><strong data-cbag-count>0</strong></button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="c-sec" style="padding-top:138px;">
+    <div class="c-sec-head">
+      <h2>Studio <em>Boutique</em></h2>
+      <p>Filter monochrome activewear and architectural reformer essentials.</p>
+      <div style="display:flex;justify-content:center;gap:10px;margin-top:28px;flex-wrap:wrap;">
+        <button type="button" class="c-sz is-active" style="flex:none;padding:10px 22px;" data-cfilter="All">All Objects (6)</button>
+        <button type="button" class="c-sz" style="flex:none;padding:10px 22px;" data-cfilter="Activewear">Activewear</button>
+        <button type="button" class="c-sz" style="flex:none;padding:10px 22px;" data-cfilter="Studio Gear">Studio Gear</button>
+      </div>
+    </div>
+    <div class="c-shop-grid" style="grid-template-columns:repeat(3,minmax(0,1fr));" id="CShopGrid"></div>
+  </main>
+
+  <div class="c-drawer" id="CBagDrawer" aria-hidden="true">
+    <div class="c-drawer__bg" data-cbag-close></div>
+    <aside class="c-drawer__panel">
+      <div class="c-drawer__head"><h2>Studio Bag (<span data-cbag-count>0</span>)</h2><button type="button" data-cbag-close style="background:none;border:none;font-size:20px;cursor:pointer;">✕</button></div>
+      <div class="c-ship"><div id="CShipTxt"></div><div class="c-ship-track"><span class="c-ship-fill" id="CShipFill"></span></div></div>
+      <div class="c-drawer__body" id="CBagItems"></div>
+      <div class="c-drawer__foot"><div style="display:flex;justify-content:space-between;"><span>Subtotal</span><strong id="CBagSub">$0.00</strong></div><button type="button" class="c-btn c-btn--black c-btn--full" onclick="alert('Demo checkout')">Checkout →</button></div>
+    </aside>
+  </div>
+
+  <script src="core-assets/core.js"></script>
+  <script>
+    (function(){
+      const grid = document.getElementById('CShopGrid');
+      const all = Object.values(window.CORE_PRODUCTS || {});
+      const initCat = new URLSearchParams(location.search).get('cat') || 'All';
+      function draw(cat) {
+        const list = cat === 'All' ? all : all.filter(p => p.cat === cat);
+        grid.innerHTML = list.map(p => `
+          <article class="c-prod">
+            <div class="c-prod__media">
+              <a href="core-product.html?item=${p.id}"><img src="${p.img}" class="c-mono" alt="${p.title}"></a>
+            </div>
+            <div class="c-prod__body">
+              <div class="c-prod__top">
+                <a href="core-product.html?item=${p.id}" class="c-prod__title">${p.title}</a>
+                <span class="c-prod__price">$${(p.price/100).toFixed(0)}</span>
+              </div>
+              <span class="c-prod__meta">${p.meta}</span>
+              <button type="button" class="c-prod__add" data-cadd-id="${p.id}">Add to Bag</button>
+            </div>
+          </article>
+        `).join('');
+      }
+      document.querySelectorAll('[data-cfilter]').forEach(btn => {
+        btn.classList.toggle('is-active', btn.dataset.cfilter === initCat);
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('[data-cfilter]').forEach(x => x.classList.toggle('is-active', x === btn));
+          draw(btn.dataset.cfilter);
+        });
+      });
+      draw(initCat);
+    })();
+  </script>
+</body>
+</html>

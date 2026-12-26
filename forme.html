@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>FORMÉ ATHLETICS — Technical Sportswear &amp; Activewear Shopify 2.0 Theme</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="forme-assets/forme.css">
+</head>
+<body>
+  <!-- FLOATING ROUNDED TRANSLUCENT HEADER (SITS OVER FULL-SCREEN HERO) -->
+  <header class="fm-header" id="FmHeader">
+    <div class="fm-header__in">
+      <div style="display:flex;align-items:center;gap:14px;">
+        <button type="button" class="fm-mob-toggle" data-fmmob-open aria-label="Open menu">☰</button>
+        <a href="forme.html" class="fm-brand"><span class="fm-mark">F</span>FORMÉ</a>
+      </div>
+
+      <nav class="fm-nav" aria-label="Primary navigation">
+        <div class="fm-nav__item"><button type="button" class="fm-nav__link" data-fmmega-open>Women</button></div>
+        <div class="fm-nav__item"><button type="button" class="fm-nav__link" data-fmmega-open>Leggings</button></div>
+        <div class="fm-nav__item"><button type="button" class="fm-nav__link" data-fmmega-open>Jackets</button></div>
+        <div class="fm-nav__item"><a href="forme-shop.html" class="fm-nav__link">What's New</a></div>
+        <div class="fm-nav__item"><a href="#activities" class="fm-nav__link">Activities</a></div>
+        <div class="fm-nav__item"><a href="forme-links.html" class="fm-nav__link">Bio Links</a></div>
+      </nav>
+
+      <div class="fm-header__right">
+        <form class="fm-search" id="FmSearchForm">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input type="search" id="FmSearchInput" placeholder="Search leggings, jackets...">
+        </form>
+        <button type="button" class="fm-icon-act" data-fmwish-open aria-label="Saved items">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 20.5s-7.5-4.7-9.5-9A5.4 5.4 0 0 1 12 6.2a5.4 5.4 0 0 1 9.5 5.3c-2 4.3-9.5 9-9.5 9Z"/></svg>
+          <span class="fm-dot-cnt" data-fmwish-count>1</span>
+        </button>
+        <button type="button" class="fm-icon-act" data-fmbag-open aria-label="Shopping Bag">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="fm-dot-cnt" data-fmbag-count>0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- ROUNDED FROSTED MEGA MENU -->
+    <div class="fm-mega" id="FmMegaMenu">
+      <div class="fm-mega__grid">
+        <div>
+          <h4>Shop By Product</h4>
+          <ul>
+            <li><a href="forme-shop.html?cat=Leggings">High-Rise Leggings (25" &amp; 28")</a></li>
+            <li><a href="forme-shop.html?cat=Jackets">Cropped Zip Jackets &amp; Hoodies</a></li>
+            <li><a href="forme-shop.html?cat=Bras%20%26%20Tops">Sports Bras &amp; Studio Tanks</a></li>
+            <li><a href="forme-shop.html?cat=Shorts">Running &amp; Training Shorts</a></li>
+            <li><a href="forme-shop.html">View All New Arrivals →</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Shop By Activity</h4>
+          <ul>
+            <li><a href="forme-shop.html">Running &amp; Marathon Pace</a></li>
+            <li><a href="forme-shop.html">Yoga &amp; Reformer Pilates</a></li>
+            <li><a href="forme-shop.html">Strength &amp; HIIT Training</a></li>
+            <li><a href="forme-shop.html">Casual Travel &amp; Lounge</a></li>
+          </ul>
+        </div>
+        <a href="forme-product.html?item=definezip" class="fm-mega-card">
+          <img src="forme-demo-images/hero-run-road.jpg" alt="DefineSculpt Cropped Zip Jacket">
+          <strong>The DefineSculpt™ Zip Edit →</strong>
+        </a>
+        <a href="forme-product.html?item=aligntight" class="fm-mega-card">
+          <img src="forme-demo-images/reformer-2.jpg" alt="AirSculpt High-Rise Tight">
+          <strong>Weightless AirSculpt™ Sets →</strong>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE MENU DRAWER -->
+  <div class="fm-drawer fm-drawer--left" id="FmMobDrawer" aria-hidden="true">
+    <div class="fm-drawer__bg" data-fmmob-close></div>
+    <aside class="fm-drawer__panel">
+      <div class="fm-drawer__head">
+        <span class="fm-brand"><span class="fm-mark">F</span>FORMÉ</span>
+        <button type="button" data-fmmob-close class="fm-close-x">✕</button>
+      </div>
+      <div class="fm-drawer__body fm-mob-links">
+        <a href="forme-shop.html" data-fmmob-close>Shop What's New</a>
+        <a href="forme-shop.html?cat=Leggings" data-fmmob-close>Leggings &amp; Tights</a>
+        <a href="forme-shop.html?cat=Jackets" data-fmmob-close>Jackets &amp; Layers</a>
+        <a href="forme-shop.html?cat=Bras%20%26%20Tops" data-fmmob-close>Sports Bras &amp; Tops</a>
+        <a href="#fabrics" data-fmmob-close>Technical Fabrics</a>
+        <a href="forme-links.html" data-fmmob-close>Bio Links Hub</a>
+      </div>
+    </aside>
+  </div>
+
+  <main>
+    <!-- BIG FULL-BLEED HERO IMAGE SLIDER SHOWCASING THE CLOTHES (CLEAN STACK ON MOBILE) -->
+    <section class="fm-slider" aria-label="Featured Athletic Campaigns">
+      <div class="fm-slider__track">
+        <!-- SLIDE 1: RUNNING & PACE -->
+        <article class="fm-slide is-active">
+          <div class="fm-slide__media">
+            <img src="forme-demo-images/hero-sprint.jpg" class="fm-flip-x" alt="Athlete sprinting on rooftop wearing black high-support running bra and sculpting tights">
+            <div class="fm-slide__scrim"></div>
+          </div>
+          <div class="fm-wrap fm-slide__wrap">
+            <div class="fm-slide__card">
+              <span class="fm-slide__kicker">NEW DROP · RUNNING &amp; TRAINING</span>
+              <h1 class="fm-slide__title">Built for the pace.</h1>
+              <p class="fm-slide__sub">Zero-bounce running bras and SwiftDry™ high-rise tights engineered to stay cool, matte, and locked in at every mile.</p>
+              <div class="fm-slide__acts">
+                <a href="forme-shop.html" class="fm-btn fm-btn--white">Shop What's New</a>
+                <a href="forme-product.html?item=sprintset" class="fm-btn fm-btn--ghost-white">Shop Run Kit</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- SLIDE 2: SECOND-SKIN STUDIO SETS -->
+        <article class="fm-slide">
+          <div class="fm-slide__media">
+            <img src="forme-demo-images/beige-mat.jpg" alt="Women wearing weightless neutral matching yoga and Pilates activewear sets in studio">
+            <div class="fm-slide__scrim"></div>
+          </div>
+          <div class="fm-wrap fm-slide__wrap">
+            <div class="fm-slide__card">
+              <span class="fm-slide__kicker">AIRSCULPT™ · SECOND-SKIN SOFTNESS</span>
+              <h2 class="fm-slide__title">Feel weightless. Move free.</h2>
+              <p class="fm-slide__sub">Buttery brushed studio leggings and seamless matching bras crafted with zero front seam for yoga and reformer flows.</p>
+              <div class="fm-slide__acts">
+                <a href="forme-shop.html?cat=Leggings" class="fm-btn fm-btn--white">Shop Studio Sets</a>
+                <a href="#fabrics" class="fm-btn fm-btn--ghost-white">Explore Fabrics</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- SLIDE 3: TRAINING & SCULPT -->
+        <article class="fm-slide">
+          <div class="fm-slide__media">
+            <img src="forme-demo-images/reformer-3.jpg" alt="Woman training on wooden reformer wearing high-compression leggings and athletic top">
+            <div class="fm-slide__scrim"></div>
+          </div>
+          <div class="fm-wrap fm-slide__wrap">
+            <div class="fm-slide__card">
+              <span class="fm-slide__kicker">HOLDMAX™ · HIGH COMPRESSION</span>
+              <h2 class="fm-slide__title">Engineered to train hard.</h2>
+              <p class="fm-slide__sub">High-compression training tights and contoured cropped zip jackets designed to hold their shape wash after wash.</p>
+              <div class="fm-slide__acts">
+                <a href="forme-shop.html" class="fm-btn fm-btn--white">Shop Training</a>
+                <a href="forme-product.html?item=holdmax" class="fm-btn fm-btn--ghost-white">Shop HoldMax™</a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Slider Controls -->
+      <div class="fm-slider__ctrl">
+        <div class="fm-dots">
+          <button type="button" class="fm-dot is-active" data-fmslide-dot="0" aria-label="Slide 1"></button>
+          <button type="button" class="fm-dot" data-fmslide-dot="1" aria-label="Slide 2"></button>
+          <button type="button" class="fm-dot" data-fmslide-dot="2" aria-label="Slide 3"></button>
+        </div>
+        <button type="button" class="fm-arrow" data-fmslide-prev aria-label="Previous slide">‹</button>
+        <button type="button" class="fm-arrow" data-fmslide-next aria-label="Next slide">›</button>
+      </div>
+    </section>
+
+    <!-- LULULEMON-STYLE "WHAT'S NEW" PRODUCT GRID WITH COLOR DOT SWATCHES (+4) & NUMERIC QUICK-SIZE -->
+    <section id="whats-new" class="fm-sec">
+      <div class="fm-wrap">
+        <div class="fm-sec-head">
+          <div>
+            <h2 class="fm-sec-title">What's New</h2>
+            <p class="fm-sec-sub">Tap a color dot to preview finishes, or hover any piece to quick-add your numeric size (2–10).</p>
+          </div>
+          <a href="forme-shop.html" class="fm-link-line">Shop All New Arrivals →</a>
+        </div>
+
+        <div class="fm-grid-4">
+          <article class="fm-card" data-fmcard="aligntight" data-fmreveal style="--d:0ms;">
+            <div class="fm-card__media">
+              <a href="forme-product.html?item=aligntight">
+                <img src="forme-demo-images/reformer-2.jpg" alt="AirSculpt High-Rise Tight 25 inch">
+                <img src="forme-demo-images/beige-hold.jpg" class="fm-alt" alt="Alternate view">
+              </a>
+              <span class="fm-tag">Bestseller</span>
+              <button type="button" class="fm-wish" data-fmwish-toggle="aligntight" aria-label="Save">♡</button>
+              <div class="fm-qsize">
+                <span class="fm-qsize__lbl">Quick Add Size</span>
+                <div class="fm-qsize__row">
+                  <button type="button" class="fm-qsize__btn" data-fmqsz="2">2</button>
+                  <button type="button" class="fm-qsize__btn" data-fmqsz="4">4</button>
+                  <button type="button" class="fm-qsize__btn" data-fmqsz="6">6</button>
+                  <button type="button" class="fm-qsize__btn" data-fmqsz="8">8</button>
+                  <button type="button" class="fm-qsize__btn" data-fmqsz="10">10</button>
+                </div>
+              </div>
+            </div>
+            <div class="fm-card__body">
+              <div class="fm-swatches">
+                <button type="button" class="fm-sw is-active" data-fmcol="Glacier Blue" data-fmtint="" style="background:#9eb5c9;" aria-label="Glacier Blue"></button>
+                <button type="button" class="fm-sw" data-fmcol="Obsidian Black" data-fmtint="tint-slate" style="background:#1c1c1c;" aria-label="Obsidian Black"></button>
+                <button type="button" class="fm-sw" data-fmcol="Crimson Berry" data-fmtint="tint-crimson" style="background:#9e2a3b;" aria-label="Crimson Berry"></button>
+                <button type="button" class="fm-sw" data-fmcol="Evergreen" data-fmtint="tint-forest" style="background:#2d4f3c;" aria-label="Evergreen"></button>
+                <span class="fm-sw-more">+4</span>
+              </div>
+              <div class="fm-card__top">
+                <a href="forme-product.html?item=aligntight" class="fm-card__title">AirSculpt™ High-Rise Tight 25"</a>
+                <span class="fm-card__price">$98</span>
+              </div>
+              <span class="fm-card__sub">Yoga &amp; Pilates · Buttery Soft</span>
+            </div>
+          </article>
+
+          <article class="fm-card" data-fmcard="definezip" data-fmreveal style="--d:80ms;">
+            <div class="fm-card__media">
+              <a href="forme-product.html?item=definezip">
+                <img src="forme-demo-images/hero-run-road.jpg" alt="DefineSculpt Cropped Zip Jacket">
+                <img src="forme-demo-images/reformer-2.jpg" class="fm-alt" alt="Alternate view">
+              </a>
+              <span class="fm-tag">New</span>
+              <button type="button" class="fm-wish" data-fmwish-toggle="definezip" aria-label="Save">♡</button>
+              <div class="fm-qsize">
+                <span class="fm-qsize__lbl">Quick Add Size</span>
+                <div class="fm-qsize__row">
+                  <button type="button" class="fm-qsize__btn" data-fmqsz="2">2</button>
+                  <button type="button" class="fm-qsize__btn" data-fmqsz="4">4</button>
+                  <button type="button" class="fm-qsize__btn" data-fmqsz="6">6</button>
+                  <button type="button" class="fm-qsize__btn" data-fmqsz="8">8</button>
+                  <button type="button" class="fm-qsize__btn" data-fmqsz="10">10</button>
+                </div>
+              </div>
+            </div>
+            <div class="fm-card__body">
+              <div class="fm-swatches">
+                <button type="button" class="fm-sw is-active" data-fmcol="Heathered Graphite" data-fmtint="" style="background:#3e4145;" aria-label="Graphite"></button>
+                <button type="button" class="fm-sw" data-fmcol="Bone Oat" data-fmtint="tint-oat" style="background:#e2d8cc;" aria-label="Bone Oat"></button>
+                <button type="button" class="fm-sw" data-fmcol="Crimson" data-fmtint="tint-crimson" style="background:#c8102e;" aria-label="Crimson"></button>
+                <button type="button" class="fm-sw" data-fmcol="Forest" data-fmtint="tint-forest" style="background:#244435;" aria-label="Forest"></button>
+                <span class="fm-sw-more">+5</span>
+              </div>
+              <div class="fm-card__top">
+                <a href="forme-product.html?item=definezip" class="fm-card__title">DefineSculpt™ Cropped Zip Jacket</a>
+                <span class="fm-card__price">$118</span>
+              </div>
+              <span class="fm-card__sub">Training &amp; Casual · Contoured Fit</span>
+            </div>
+          </article>
+
+          <article class="fm-card" data-fmcard="trackshort" data-fmreveal style="--d:160ms;">
+            <div class="fm-card__media">
+              <a href="forme-product.html?item=trackshort">
+                <img src="forme-demo-images/hero-track.jpg" alt="SwiftStride High-Rise Track Short 4 inch">
+                <img src="forme-demo-images/hero-sprint.jpg" class="fm-alt" alt="Alternate view">
+              </a>
+              <span class="fm-tag">Run Essential</span>
+              <button type="button" class="fm-wish" data-fmwish-toggle="trackshort" aria-label="Save">♡</button>
+              <div class="fm-qsize">
+                <span class="fm-qsize__lbl">Quick Add Size</span>
+                <div class="fm-qsize__row">
+                  <button type="button" class="fm-qsize__btn" data-fmqsz="2">2</button>
+                  <button type="button" class="fm-qsize__btn" data-fmqsz="4">4</button>
+                  <button type="button" class="fm-qsize__btn" data-fmqsz="6">6</button>
+                  <button type="button" class="fm-qsize__btn" data-fmqsz="8">8</button>
+                  <button type="button" class="fm-qsize__btn" data-fmqsz="10">10</button>
+                </div>
+              </div>
+            </div>
+            <div class="fm-card__body">
+              <div class="fm-swatches">
+                <button type="button" class="fm-sw is-active" data-fmcol="Cobalt / Black" data-fmtint="" style="background:#1c4796;" aria-label="Cobalt"></button>
+                <button type="button" class="fm-sw" data-fmcol="Jet Black" data-fmtint="tint-slate" style="background:#121212;" aria-label="Jet Black"></button>
+                <button type="button" class="fm-sw" data-fmcol="Crimson" data-fmtint="tint-crimson" style="background:#c8102e;" aria-label="Crimson"></button>
+                <span class="fm-sw-more">+3</span>
+              </div>
+              <div class="fm-card__top">
+                <a href="forme-product.html?item=trackshort" class="fm-card__title">SwiftStride™ Track Short 4"</a>
+                <span class="fm-card__price">$68</span>
+              </div>
+              <span class="fm-card__sub">Running · Built-In Liner</span>
+            </div>
+          </article>
+
+          <article class="fm-card" data-fmcard="holdmax" data-fmreveal style="--d:240ms;">
+            <div class="fm-card__media">
+              <a href="forme-product.html?item=holdmax">
+                <img src="forme-demo-images/pilates-reformer-adv.jpg" alt="HoldMax Training Legging 28 inch">
+                <img src="forme-demo-images/stretch-1.jpg" class="fm-alt" alt="Alternate view">
+              </a>
+              <span class="fm-tag">Fast-Dry</span>
+              <button type="button" class="fm-wish" data-fmwish-toggle="holdmax" aria-label="Save">♡</button>
+              <div class="fm-qsize">
+                <span class="fm-qsize__lbl">Quick Add Size</span>
+                <div class="fm-qsize__row">
+                  <button type="button" class="fm-qsize__btn" data-fmqsz="2">2</button>
+                  <button type="button" class="fm-qsize__btn" data-fmqsz="4">4</button>
+                  <button type="button" class="fm-qsize__btn" data-fmqsz="6">6</button>
+                  <button type="button" class="fm-qsize__btn" data-fmqsz="8">8</button>
+                  <button type="button" class="fm-qsize__btn" data-fmqsz="10">10</button>
+                </div>
+              </div>
+            </div>
+            <div class="fm-card__body">
+              <div class="fm-swatches">
+                <button type="button" class="fm-sw is-active" data-fmcol="True Black" data-fmtint="" style="background:#111111;" aria-label="True Black"></button>
+                <button type="button" class="fm-sw" data-fmcol="Forest Pine" data-fmtint="tint-forest" style="background:#214536;" aria-label="Forest Pine"></button>
+                <button type="button" class="fm-sw" data-fmcol="Deep Berry" data-fmtint="tint-crimson" style="background:#8f2d56;" aria-label="Deep Berry"></button>
+                <span class="fm-sw-more">+6</span>
+              </div>
+              <div class="fm-card__top">
+                <a href="forme-product.html?item=holdmax" class="fm-card__title">HoldMax™ Training Legging 28"</a>
+                <span class="fm-card__price">$108</span>
+              </div>
+              <span class="fm-card__sub">Training &amp; Sculpt · High Compression</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- LULULEMON SIGNATURE 2-UP EDITORIAL CAMPAIGN BANNERS -->
+    <section class="fm-sec" style="padding-top:10px;">
+      <div class="fm-wrap">
+        <div class="fm-two-up">
+          <article class="fm-camp" data-fmreveal style="--d:0ms;">
+            <a href="forme-shop.html?cat=Jackets" class="fm-camp__img">
+              <img src="forme-demo-images/hero-run-road.jpg" alt="Contoured zip athletic jackets and cozy layers">
+            </a>
+            <div>
+              <h3>Layers that move with you.</h3>
+              <p>Contoured DefineSculpt™ zip jackets and breathable fleece hoodies built for warm-ups, errands, and flights.</p>
+              <a href="forme-shop.html?cat=Jackets" class="fm-btn fm-btn--out">Shop Jackets &amp; Layers</a>
+            </div>
+          </article>
+
+          <article class="fm-camp" data-fmreveal style="--d:120ms;">
+            <a href="forme-shop.html?cat=Leggings" class="fm-camp__img">
+              <img src="forme-demo-images/beige-hold.jpg" alt="Weightless high-rise studio leggings and seamless sports bra">
+            </a>
+            <div>
+              <h3>Buttery soft. Zero front seam.</h3>
+              <p>Our iconic AirSculpt™ high-rise tights stretch four ways and recover cleanly through every class.</p>
+              <a href="forme-shop.html?cat=Leggings" class="fm-btn fm-btn--out">Shop High-Rise Leggings</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHOP BY ACTIVITY 4-TILE STRIP -->
+    <section id="activities" class="fm-sec fm-sec--gray">
+      <div class="fm-wrap">
+        <div class="fm-sec-head">
+          <div>
+            <h2 class="fm-sec-title">Shop by Activity</h2>
+            <p class="fm-sec-sub">Technical apparel engineered specifically for how you move.</p>
+          </div>
+          <a href="forme-shop.html" class="fm-link-line">Explore All Collections →</a>
+        </div>
+        <div class="fm-act-grid">
+          <a href="forme-shop.html" class="fm-act">
+            <img src="forme-demo-images/hero-sprint.jpg" alt="Running Activewear">
+            <div class="fm-act__cap"><span>Running</span><span>→</span></div>
+          </a>
+          <a href="forme-shop.html" class="fm-act">
+            <img src="forme-demo-images/stretch-1.jpg" alt="Yoga and Pilates Apparel">
+            <div class="fm-act__cap"><span>Yoga &amp; Pilates</span><span>→</span></div>
+          </a>
+          <a href="forme-shop.html" class="fm-act">
+            <img src="forme-demo-images/hero-train.jpg" alt="Strength Training Apparel">
+            <div class="fm-act__cap"><span>Training</span><span>→</span></div>
+          </a>
+          <a href="forme-shop.html" class="fm-act">
+            <img src="forme-demo-images/pilates-balance.jpg" alt="Casual Lounge and Travel">
+            <div class="fm-act__cap"><span>Casual &amp; Travel</span><span>→</span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNICAL FABRIC FEEL COMPARE LAB -->
+    <section id="fabrics" class="fm-sec">
+      <div class="fm-wrap">
+        <div class="fm-fab-bar">
+          <div>
+            <span class="fm-kicker-red">TECHNICAL FABRIC LAB</span>
+            <h2 class="fm-sec-title" style="margin-top:6px;">Choose your fabric feel.</h2>
+            <div class="fm-fab-tabs">
+              <button type="button" class="fm-fab-tab is-active" data-fmfab="airsculpt">AirSculpt™</button>
+              <button type="button" class="fm-fab-tab" data-fmfab="swiftdry">SwiftDry™</button>
+              <button type="button" class="fm-fab-tab" data-fmfab="holdmax">HoldMax™</button>
+            </div>
+            <h3 id="FmFabName" class="fm-fab-name">AirSculpt™ Weightless Knit</h3>
+            <p id="FmFabDesc" class="fm-fab-desc">Buttery soft, brushed matte interlock engineered for yoga, Pilates, and low-impact studio flows. Feels virtually weightless with 4-way recovery.</p>
+            <div class="fm-meters">
+              <div>
+                <div class="fm-meter-lbl"><span>Compression</span><span>Support</span></div>
+                <div class="fm-meter-track"><span class="fm-meter-fill" id="FmMeterComp" style="--w:0.48;"></span></div>
+              </div>
+              <div>
+                <div class="fm-meter-lbl"><span>Fast-Dry Tech</span><span>Sweat-Wicking</span></div>
+                <div class="fm-meter-track"><span class="fm-meter-fill" id="FmMeterDry" style="--w:0.82;"></span></div>
+              </div>
+              <div>
+                <div class="fm-meter-lbl"><span>4-Way Stretch</span><span>Recovery</span></div>
+                <div class="fm-meter-track"><span class="fm-meter-fill" id="FmMeterStretch" style="--w:0.98;"></span></div>
+              </div>
+            </div>
+          </div>
+          <div class="fm-fab-img">
+            <img id="FmFabImg" src="forme-demo-images/beige-mat.jpg" alt="FORMÉ Technical Fabric Performance">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FULL-WIDTH SET PROMO BANNER -->
+    <section class="fm-sec" style="padding-top:0;">
+      <div class="fm-wrap">
+        <div class="fm-set-banner">
+          <div>
+            <span class="fm-kicker-light">LIMITED PERFORMANCE BUNDLE</span>
+            <h2>Pair any Tight + Sports Bra &amp; save 15%.</h2>
+            <p>Mix and match across AirSculpt™, SwiftDry™, and HoldMax™ collections—discount applies automatically in your bag.</p>
+          </div>
+          <button type="button" class="fm-btn fm-btn--white" data-fmadd-id="aligntight">Shop Matching Sets →</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="fm-footer">
+    <div class="fm-wrap">
+      <div class="fm-footer__grid">
+        <div>
+          <a href="forme.html" class="fm-brand" style="margin-bottom:14px;"><span class="fm-mark">F</span>FORMÉ</a>
+          <p class="fm-foot-copy">Technical performance sportswear, high-rise tights, and contoured studio layers. Shopify OS 2.0 Theme by Polygon Branding.</p>
+        </div>
+        <div>
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="forme-shop.html">What's New</a></li>
+            <li><a href="forme-shop.html?cat=Leggings">High-Rise Leggings</a></li>
+            <li><a href="forme-shop.html?cat=Jackets">Zip Jackets &amp; Hoodies</a></li>
+            <li><a href="forme-shop.html?cat=Bras%20%26%20Tops">Sports Bras &amp; Tops</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Community</h4>
+          <ul>
+            <li><a href="#activities">Run &amp; Studio Club</a></li>
+            <li><a href="#fabrics">Technical Fabric Guide</a></li>
+            <li><a href="forme-links.html">Instagram Bio Links</a></li>
+            <li><a href="index.html">Back to Shoply Hub</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Join FORMÉ Club</h4>
+          <p class="fm-foot-copy" style="margin-bottom:12px;">Early access to Tuesday drops, complimentary hemming &amp; 10% off your first order.</p>
+          <form onsubmit="event.preventDefault();this.querySelector('button').textContent='✓ Joined';" style="display:flex;gap:8px;">
+            <input type="email" required placeholder="Email address" style="flex:1;min-height:42px;padding:0 12px;border:1px solid var(--fm-line-strong);border-radius:4px;background:#fff;">
+            <button type="submit" class="fm-btn fm-btn--black" style="min-height:42px;padding:0 16px;">Join</button>
+          </form>
+        </div>
+      </div>
+      <div class="fm-footer__bot">
+        <span>© 2026 FORMÉ Athletics · Polygon Branding Shopify OS 2.0 Theme</span>
+        <span>Free Express Shipping Over $150 · Free Returns · Built-In Bio Links</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SLIDE-OUT BAG DRAWER -->
+  <div class="fm-drawer" id="FmBagDrawer" aria-hidden="true">
+    <div class="fm-drawer__bg" data-fmbag-close></div>
+    <aside class="fm-drawer__panel" role="dialog" aria-modal="true" aria-label="Shopping Bag">
+      <div class="fm-drawer__head">
+        <h2>My Bag (<span data-fmbag-count>0</span>)</h2>
+        <button type="button" data-fmbag-close class="fm-close-x">✕</button>
+      </div>
+      <div class="fm-ship">
+        <div id="FmShipTxt">Add <strong>$150.00</strong> for Free Express Shipping</div>
+        <div class="fm-ship-track"><span class="fm-ship-fill" id="FmShipFill"></span></div>
+      </div>
+      <div class="fm-drawer__body" id="FmBagItems"></div>
+      <div class="fm-drawer__foot">
+        <div class="fm-sub-row"><span>Estimated Subtotal</span><strong id="FmBagSub">$0.00</strong></div>
+        <button type="button" class="fm-btn fm-btn--red fm-btn--full" onclick="alert('Demo checkout — connects seamlessly to Shopify Payments, Shop Pay & Apple Pay!')">Checkout</button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- WISHLIST DRAWER -->
+  <div class="fm-drawer" id="FmWishDrawer" aria-hidden="true">
+    <div class="fm-drawer__bg" data-fmwish-close></div>
+    <aside class="fm-drawer__panel" role="dialog" aria-modal="true" aria-label="Saved Items">
+      <div class="fm-drawer__head">
+        <h2>Wish List</h2>
+        <button type="button" data-fmwish-close class="fm-close-x">✕</button>
+      </div>
+      <div class="fm-drawer__body" id="FmWishItems"></div>
+    </aside>
+  </div>
+
+  <!-- FLOATING THEME STUDIO -->
+  <button type="button" class="fm-studio-btn" id="FmStudioBtn">✦ Theme Studio</button>
+  <div class="fm-studio-panel" id="FmStudioPanel">
+    <strong class="fm-studio-lbl">1-Click Brand Accents</strong>
+    <div class="fm-pal-grid">
+      <button type="button" class="fm-pal-btn is-active" data-fmpal="crimson"><span class="fm-pal-dot" style="background:#c8102e;"></span>Athletic Red</button>
+      <button type="button" class="fm-pal-btn" data-fmpal="onyx"><span class="fm-pal-dot" style="background:#000000;"></span>Onyx Black</button>
+      <button type="button" class="fm-pal-btn" data-fmpal="berry"><span class="fm-pal-dot" style="background:#8f2d56;"></span>Ballet Berry</button>
+      <button type="button" class="fm-pal-btn" data-fmpal="forest"><span class="fm-pal-dot" style="background:#1e4d3b;"></span>Forest Pine</button>
+    </div>
+    <label class="fm-upload-lbl">
+      Upload Brand Font (.woff2 / .ttf)
+      <input type="file" id="FmFontUpload" accept=".woff2,.woff,.ttf,.otf">
+    </label>
+  </div>
+
+  <script src="forme-assets/forme.js"></script>
+</body>
+</html>
