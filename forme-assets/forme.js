@@ -115,26 +115,36 @@
   }
 
   // =========================================================================
-  // INTERACTIVE MEGA MENU
+  // INTERACTIVE MEGA MENU (WITH HOVER BRIDGE + INTENT CLOSE DELAY)
   // =========================================================================
   const mega = document.getElementById('FmMegaMenu');
   const navTriggers = document.querySelectorAll('[data-fmmega-open]');
   const headerEl = document.querySelector('.fm-header');
+  let megaCloseTimer = null;
+  const cancelMegaClose = () => { if (megaCloseTimer) { clearTimeout(megaCloseTimer); megaCloseTimer = null; } };
+  const scheduleMegaClose = () => {
+    cancelMegaClose();
+    megaCloseTimer = setTimeout(() => {
+      mega?.classList.remove('is-open');
+      navTriggers.forEach((b) => b.classList.remove('is-active'));
+    }, 150);
+  };
   navTriggers.forEach((btn) => {
     btn.addEventListener('mouseenter', () => {
+      cancelMegaClose();
       navTriggers.forEach((b) => b.classList.toggle('is-active', b === btn));
       mega?.classList.add('is-open');
     });
     btn.addEventListener('click', () => {
+      cancelMegaClose();
       const wasOpen = mega?.classList.contains('is-open') && btn.classList.contains('is-active');
       navTriggers.forEach((b) => b.classList.toggle('is-active', !wasOpen && b === btn));
       mega?.classList.toggle('is-open', !wasOpen);
     });
   });
-  headerEl?.addEventListener('mouseleave', () => {
-    mega?.classList.remove('is-open');
-    navTriggers.forEach((b) => b.classList.remove('is-active'));
-  });
+  headerEl?.addEventListener('mouseenter', cancelMegaClose);
+  mega?.addEventListener('mouseenter', cancelMegaClose);
+  headerEl?.addEventListener('mouseleave', scheduleMegaClose);
 
   // =========================================================================
   // DRAWERS (BAG, WISHLIST, MOBILE MENU)

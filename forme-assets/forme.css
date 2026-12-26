@@ -134,6 +134,15 @@ button, input, select { font: inherit; color: inherit; }
   box-shadow: 0 28px 56px rgba(0, 0, 0, 0.16);
   display: none; padding: 30px 32px 34px;
 }
+/* Invisible hover bridge spanning the gap between floating pill header and mega menu */
+.fm-mega::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -18px;
+  height: 18px;
+}
 .fm-mega.is-open { display: block; }
 .fm-mega__grid { display: grid; grid-template-columns: 0.9fr 0.9fr 1fr 1fr; gap: 28px; }
 .fm-mega h4 {
