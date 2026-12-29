@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Shop All — SOLAIA Resort &amp; Monogram</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Sans:wght@400;500;600;700&family=Sacramento&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="solaia-assets/solaia.css">
+</head>
+<body>
+  <header class="sl-header" id="SlHeader">
+    <div class="sl-header__in">
+      <div style="display:flex;align-items:center;gap:10px;">
+        <button type="button" class="sl-mob-toggle" data-slmob-open aria-label="Open Menu">☰</button>
+        <a href="solaia.html" class="sl-brand"><span class="sl-brand__palm">✦</span>SOLAIA</a>
+      </div>
+      <nav class="sl-nav">
+        <a href="solaia.html" class="sl-nav__link">Home</a>
+        <a href="solaia-shop.html" class="sl-nav__link is-active">Shop All</a>
+        <a href="solaia.html#monogram-studio" class="sl-nav__link">Monogram Studio</a>
+        <a href="solaia-links.html" class="sl-nav__link">Bio Links</a>
+      </nav>
+      <div class="sl-header__right">
+        <button type="button" class="sl-icon-btn" data-slbag-open aria-label="Shopping Bag">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="sl-badge-cnt" data-slbag-count>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="sl-sec sl-sub-main">
+    <div class="sl-awning-top sl-awning-top--sub" aria-hidden="true"></div>
+    <div class="sl-wrap">
+      <div class="sl-sec-bar">
+        <h2>Shop Resort &amp; Monogram Collection</h2>
+        <div class="sl-tabs" id="SlFilterTabs">
+          <button type="button" class="sl-tab is-active" data-slcat="all">All (8)</button>
+          <button type="button" class="sl-tab" data-slcat="Totes & Bags">Totes &amp; Bags</button>
+          <button type="button" class="sl-tab" data-slcat="Sun Hats">Sun Hats</button>
+          <button type="button" class="sl-tab" data-slcat="Poolside">Poolside</button>
+          <button type="button" class="sl-tab" data-slcat="Gifts & Goodies">Gifts &amp; Goodies</button>
+        </div>
+      </div>
+      <div class="sl-grid-4" id="SlShopGrid"></div>
+    </div>
+  </main>
+
+  <div class="sl-drawer sl-drawer--mob-drop" id="SlBagDrawer" aria-hidden="true">
+    <div class="sl-drawer__bg" data-slbag-close></div>
+    <aside class="sl-drawer__panel">
+      <div class="sl-drawer__head"><h2>Sunshine Bag (<span data-slbag-count>0</span>)</h2><button type="button" class="sl-close-x" data-slbag-close>✕</button></div>
+      <div class="sl-ship"><div id="SlShipTxt"></div><div class="sl-ship-track"><span class="sl-ship-fill" id="SlShipFill"></span></div></div>
+      <div class="sl-drawer__body" id="SlBagItems"></div>
+      <div class="sl-drawer__foot"><div class="sl-sub-row"><span>Subtotal</span><strong id="SlBagSub">$0.00</strong></div><button type="button" class="sl-btn sl-btn--blush sl-btn--full" onclick="alert('Demo checkout')">Checkout</button></div>
+    </aside>
+  </div>
+
+  <div class="sl-drawer sl-drawer--left sl-drawer--mob-drop" id="SlMobDrawer" aria-hidden="true">
+    <div class="sl-drawer__bg" data-slmob-close></div>
+    <aside class="sl-drawer__panel">
+      <div class="sl-drawer__head"><h2>Explore SOLAIA</h2><button type="button" class="sl-close-x" data-slmob-close>✕</button></div>
+      <div class="sl-drawer__body sl-mob-links">
+        <a href="solaia.html" data-slmob-close><span>Home</span><span>→</span></a>
+        <a href="solaia-shop.html" data-slmob-close><span>Shop All</span><span>→</span></a>
+        <a href="solaia.html#monogram-studio" data-slmob-close><span>Monogram Studio</span><span>→</span></a>
+        <a href="solaia-links.html" data-slmob-close><span>Bio Links Hub</span><span>→</span></a>
+      </div>
+    </aside>
+  </div>
+
+  <script src="solaia-assets/solaia.js"></script>
+  <script>
+    (function () {
+      const grid = document.getElementById('SlShopGrid');
+      const items = Object.values(window.SOLAIA_PRODUCTS || {});
+      const initialCat = new URLSearchParams(location.search).get('cat') || 'all';
+      function draw(cat) {
+        const list = cat === 'all' ? items : items.filter((p) => p.cat === cat);
+        grid.innerHTML = list.map((p) => `
+          <article class="sl-card">
+            <div class="sl-card__media">
+              <a href="solaia-product.html?item=${p.id}">
+                <img src="${p.img}" alt="${p.title}">
+                <img src="${p.altImg}" class="sl-alt" alt="${p.title} alternate">
+              </a>
+              <span class="sl-tag">${p.badge}</span>
+            </div>
+            <div class="sl-card__body">
+              <a href="solaia-product.html?item=${p.id}" class="sl-card__title">${p.title}</a>
+              <div class="sl-card__sub">${p.sub}</div>
+              <div class="sl-card__foot">
+                <span class="sl-card__price">$${(p.price / 100).toFixed(0)}</span>
+                <button type="button" class="sl-card__add" data-sladd-id="${p.id}">Quick Add</button>
+              </div>
+            </div>
+          </article>
+        `).join('');
+      }
+      document.querySelectorAll('[data-slcat]').forEach((b) => {
+        b.classList.toggle('is-active', b.dataset.slcat === initialCat);
+        b.addEventListener('click', () => {
+          document.querySelectorAll('[data-slcat]').forEach((x) => x.classList.toggle('is-active', x === b));
+          draw(b.dataset.slcat);
+        });
+      });
+      draw(initialCat);
+    })();
+  </script>
+</body>
+</html>

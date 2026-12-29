@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Personalize — SOLAIA Resort &amp; Monogram</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Sans:wght@400;500;600;700&family=Sacramento&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="solaia-assets/solaia.css">
+</head>
+<body>
+  <header class="sl-header" id="SlHeader">
+    <div class="sl-header__in">
+      <div style="display:flex;align-items:center;gap:10px;">
+        <button type="button" class="sl-mob-toggle" data-slmob-open aria-label="Open Menu">☰</button>
+        <a href="solaia.html" class="sl-brand"><span class="sl-brand__palm">✦</span>SOLAIA</a>
+      </div>
+      <nav class="sl-nav">
+        <a href="solaia.html" class="sl-nav__link">Home</a>
+        <a href="solaia-shop.html" class="sl-nav__link">Shop All</a>
+        <a href="solaia.html#monogram-studio" class="sl-nav__link">Monogram Studio</a>
+        <a href="solaia-links.html" class="sl-nav__link">Bio Links</a>
+      </nav>
+      <div class="sl-header__right">
+        <button type="button" class="sl-icon-btn" data-slbag-open aria-label="Shopping Bag">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="sl-badge-cnt" data-slbag-count>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="sl-sec sl-sub-main">
+    <div class="sl-awning-top sl-awning-top--sub" aria-hidden="true"></div>
+    <div class="sl-wrap">
+      <div class="sl-mono-studio">
+        <div class="sl-mono-stage">
+          <img id="SlPdpImg" src="solaia-demo-images/u-tote-2.jpg" alt="SOLAIA Product">
+          <span class="sl-mono-pill-note">Complimentary Monogram</span>
+          <div class="sl-mono-overlay" aria-live="polite">
+            <svg id="SlMonoSvg" width="180" height="124" viewBox="0 0 180 124"></svg>
+          </div>
+        </div>
+
+        <div class="sl-mono-ctrl">
+          <div>
+            <span class="sl-mono-lbl" id="SlPdpSub">Heavyweight Canvas · Custom Embroidery</span>
+            <h1 id="SlPdpTitle" style="font-family:var(--sl-font-display);font-size:clamp(2.2rem,3.6vw,3.1rem);line-height:1.04;margin:4px 0 8px;">Sydney Monogram Canvas Tote</h1>
+            <div id="SlPdpPrice" style="font-size:20px;font-weight:700;">$78 USD</div>
+          </div>
+          <p id="SlPdpDesc" style="margin:0;color:var(--sl-muted);"></p>
+
+          <div>
+            <span class="sl-mono-lbl">Monogram Style</span>
+            <div class="sl-style-grid">
+              <button type="button" class="sl-style-btn is-active" data-slstyle="circle"><strong>◯</strong><span>Circle</span></button>
+              <button type="button" class="sl-style-btn" data-slstyle="classic"><strong>ABC</strong><span>Classic</span></button>
+              <button type="button" class="sl-style-btn" data-slstyle="script"><strong>Abc</strong><span>Script</span></button>
+              <button type="button" class="sl-style-btn" data-slstyle="diamond"><strong>◇</strong><span>Diamond</span></button>
+              <button type="button" class="sl-style-btn" data-slstyle="stacked"><strong>aBc</strong><span>Stacked</span></button>
+              <button type="button" class="sl-style-btn" data-slstyle="palm"><strong>✦</strong><span>Palm</span></button>
+            </div>
+          </div>
+
+          <div>
+            <span class="sl-mono-lbl">Thread Color: <strong id="SlThreadLbl">Blush Rose</strong></span>
+            <div class="sl-thread-row">
+              <button type="button" class="sl-thread is-active" data-slthread="#d8839f" data-slthread-name="Blush Rose" style="background:#d8839f;"></button>
+              <button type="button" class="sl-thread" data-slthread="#5d8ec2" data-slthread-name="Pool Blue" style="background:#5d8ec2;"></button>
+              <button type="button" class="sl-thread" data-slthread="#243a5e" data-slthread-name="Coastal Navy" style="background:#243a5e;"></button>
+              <button type="button" class="sl-thread" data-slthread="#e07a68" data-slthread-name="Coral Reef" style="background:#e07a68;"></button>
+              <button type="button" class="sl-thread" data-slthread="#648c73" data-slthread-name="Palm Sage" style="background:#648c73;"></button>
+              <button type="button" class="sl-thread" data-slthread="#b68d40" data-slthread-name="Champagne Gold" style="background:#b68d40;"></button>
+              <button type="button" class="sl-thread" data-slthread="#9d3b66" data-slthread-name="Bougainvillea" style="background:#9d3b66;"></button>
+              <button type="button" class="sl-thread" data-slthread="#3c2f32" data-slthread-name="Espresso" style="background:#3c2f32;"></button>
+            </div>
+          </div>
+
+          <div>
+            <label for="SlMonoInput" class="sl-mono-lbl">Name or Initials to Personalize</label>
+            <input id="SlMonoInput" class="sl-mono-input" type="text" maxlength="3" value="SBL" placeholder="SBL">
+          </div>
+
+          <button type="button" id="SlPdpAddBtn" class="sl-btn sl-btn--blush sl-btn--full">Add to Bag — $78</button>
+          <a href="solaia-shop.html" class="sl-btn sl-btn--sky sl-btn--full">Continue Shopping Resort Edit</a>
+
+          <div class="sl-bundle-box">
+            <span class="sl-mono-lbl" style="margin:0;">Make It a Bundle</span>
+            <div class="sl-bundle-row">
+              <img src="solaia-demo-images/u-pool-hat.jpg" alt="Riviera Sun Hat">
+              <div class="sl-bundle-row__info"><strong>Riviera Embroidered Sun Hat</strong><span>$58 · UPF 50+ Raffia</span></div>
+              <button type="button" class="sl-card__add" data-sladd-id="vacayhat">+ Add</button>
+            </div>
+            <div class="sl-bundle-row">
+              <img src="solaia-demo-images/u-flatlay-1.jpg" alt="Malibu Cabana Set">
+              <div class="sl-bundle-row__info"><strong>Malibu Cabana Towel Set</strong><span>$92 · Powder Blue</span></div>
+              <button type="button" class="sl-card__add" data-sladd-id="cabana">+ Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div class="sl-drawer sl-drawer--mob-drop" id="SlBagDrawer" aria-hidden="true">
+    <div class="sl-drawer__bg" data-slbag-close></div>
+    <aside class="sl-drawer__panel">
+      <div class="sl-drawer__head"><h2>Sunshine Bag (<span data-slbag-count>0</span>)</h2><button type="button" class="sl-close-x" data-slbag-close>✕</button></div>
+      <div class="sl-ship"><div id="SlShipTxt"></div><div class="sl-ship-track"><span class="sl-ship-fill" id="SlShipFill"></span></div></div>
+      <div class="sl-drawer__body" id="SlBagItems"></div>
+      <div class="sl-drawer__foot"><div class="sl-sub-row"><span>Subtotal</span><strong id="SlBagSub">$0.00</strong></div><button type="button" class="sl-btn sl-btn--blush sl-btn--full" onclick="alert('Demo checkout')">Checkout</button></div>
+    </aside>
+  </div>
+
+  <div class="sl-drawer sl-drawer--left sl-drawer--mob-drop" id="SlMobDrawer" aria-hidden="true">
+    <div class="sl-drawer__bg" data-slmob-close></div>
+    <aside class="sl-drawer__panel">
+      <div class="sl-drawer__head"><h2>Explore SOLAIA</h2><button type="button" class="sl-close-x" data-slmob-close>✕</button></div>
+      <div class="sl-drawer__body sl-mob-links">
+        <a href="solaia.html" data-slmob-close><span>Home</span><span>→</span></a>
+        <a href="solaia-shop.html" data-slmob-close><span>Shop All</span><span>→</span></a>
+        <a href="solaia.html#monogram-studio" data-slmob-close><span>Monogram Studio</span><span>→</span></a>
+        <a href="solaia-links.html" data-slmob-close><span>Bio Links Hub</span><span>→</span></a>
+      </div>
+    </aside>
+  </div>
+
+  <script src="solaia-assets/solaia.js"></script>
+  <script>
+    (function () {
+      const id = new URLSearchParams(location.search).get('item') || 'sydney';
+      const p = (window.SOLAIA_PRODUCTS && window.SOLAIA_PRODUCTS[id]) || window.SOLAIA_PRODUCTS.sydney;
+      document.getElementById('SlPdpTitle').textContent = p.title;
+      document.getElementById('SlPdpSub').textContent = p.sub;
+      document.getElementById('SlPdpDesc').textContent = p.desc;
+      document.getElementById('SlPdpImg').src = p.img;
+      const tot = '$' + (p.price / 100).toFixed(0);
+      document.getElementById('SlPdpPrice').textContent = `${tot} USD`;
+      document.getElementById('SlPdpAddBtn').textContent = `Add to Bag — ${tot}`;
+      document.getElementById('SlPdpAddBtn').addEventListener('click', () => {
+        const init = (document.getElementById('SlMonoInput')?.value || 'SBL').toUpperCase().slice(0, 3);
+        const col = document.getElementById('SlThreadLbl')?.textContent || 'Blush Rose';
+        window.SOLAIA_ADD({ title: p.title, variant: `Monogram "${init}" · ${col}`, price: p.price, img: p.img });
+      });
+    })();
+  </script>
+</body>
+</html>
